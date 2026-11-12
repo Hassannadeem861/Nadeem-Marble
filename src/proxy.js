@@ -24,6 +24,14 @@ export function proxy(request) {
   const locale = hasLocale(saved) ? saved : defaultLocale;
   const url = request.nextUrl.clone();
   url.pathname = `/${locale}${pathname === "/" ? "" : pathname}`;
+  // Without a saved language (always the case for crawlers) the target never
+  // changes, so redirect permanently and let Google index /en instead of "/".
+  // no-store stops browsers caching it past a later language choice.
+  if (!saved) {
+    const response = NextResponse.redirect(url, 308);
+    response.headers.set("Cache-Control", "no-store");
+    return response;
+  }
   return NextResponse.redirect(url);
 }
 

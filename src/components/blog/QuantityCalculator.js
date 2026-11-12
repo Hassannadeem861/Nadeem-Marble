@@ -31,13 +31,18 @@ export function QuantityCalculator({ labels }) {
   const [price, setPrice] = useState("");
 
   const size = TILE_SIZES.find((item) => item.id === sizeId);
-  const area = Math.max(0, Number(length) || 0) * Math.max(0, Number(width) || 0);
-  const tileArea = unit === "ft" ? size.sqft : size.sqm;
+  const metric = unit === "m";
+  // Inches are converted to square feet (144 sq in = 1 sq ft); metres stay in m².
+  const area = (Math.max(0, Number(length) || 0) * Math.max(0, Number(width) || 0)) / (unit === "in" ? 144 : 1);
+  const tileArea = metric ? size.sqm : size.sqft;
   const tiles = area > 0 ? Math.ceil((area / tileArea) * (1 + wastage / 100)) : 0;
-  const areaUnit = unit === "ft" ? labels.sqft : labels.sqm;
+  // Marble is often sold by area rather than by piece, so show the area to order too.
+  const orderArea = area * (1 + wastage / 100);
+  const areaUnit = metric ? labels.sqm : labels.sqft;
+  const lengthUnit = { ft: labels.feet, in: labels.inches, m: labels.metres }[unit];
 
   // The price is always per square foot, so metric areas are converted first.
-  const toSqft = (value) => (unit === "ft" ? value : value * SQFT_PER_SQM);
+  const toSqft = (value) => (metric ? value * SQFT_PER_SQM : value);
   const rate = price.trim() === "" ? NaN : Number(price);
   const showCost = Number.isFinite(rate) && rate > 0 && area > 0;
   const areaCost = toSqft(area) * rate;
@@ -53,9 +58,10 @@ export function QuantityCalculator({ labels }) {
 
       <fieldset className="mt-6">
         <legend className="text-sm font-semibold text-charcoal">{labels.unit}</legend>
-        <div className="mt-2 flex gap-2">
+        <div className="mt-2 flex flex-wrap gap-2">
           {[
             ["ft", labels.feet],
+            ["in", labels.inches],
             ["m", labels.metres],
           ].map(([value, label]) => (
             <button
@@ -81,7 +87,7 @@ export function QuantityCalculator({ labels }) {
         ].map(([field, label, value, setValue]) => (
           <div key={field} className="flex flex-col gap-2">
             <label htmlFor={`${id}-${field}`} className="text-sm font-semibold text-charcoal">
-              {label} ({unit === "ft" ? labels.feet : labels.metres})
+              {label} ({lengthUnit})
             </label>
             <Input
               id={`${id}-${field}`}
@@ -157,6 +163,12 @@ export function QuantityCalculator({ labels }) {
           <dt className="text-xs font-semibold text-muted-foreground">{labels.area}</dt>
           <dd className="mt-1 font-display text-3xl text-charcoal">
             <span lang="en" dir="ltr">{number.format(area)}</span> <span className="text-base">{areaUnit}</span>
+          </dd>
+        </div>
+        <div>
+          <dt className="text-xs font-semibold text-muted-foreground">{labels.orderArea}</dt>
+          <dd className="mt-1 font-display text-3xl text-charcoal">
+            <span lang="en" dir="ltr">{number.format(orderArea)}</span> <span className="text-base">{areaUnit}</span>
           </dd>
         </div>
         <div>

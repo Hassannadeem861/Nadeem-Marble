@@ -251,14 +251,15 @@ export const guidePosts = [
     slug: "calculate-tiles-and-marble-quantity",
     category: "planning",
     published: "2026-10-15",
-    updated: "2026-10-20",
-    readingMinutes: 5,
+    updated: "2026-11-12",
+    readingMinutes: 7,
     cover: "installTrowel",
-    relatedServices: ["2d-3d-surface-modelling", "tile-installation"],
+    relatedServices: ["marble-flooring", "tile-installation", "2d-3d-surface-modelling"],
     title: { en: "Tile & Marble Quantity Calculator: How Much to Order", ur: "ٹائل اور ماربل مقدار کیلکولیٹر: کتنا منگوائیں" },
+    seoTitle: { en: "Marble & Tile Calculator: Square Feet, Quantity and Cost", ur: "ماربل اور ٹائل کیلکولیٹر: مربع فٹ اور مقدار کا آسان حساب" },
     excerpt: {
-      en: "How to calculate how many tiles or how many square feet of marble to order for a floor, with a step-by-step method, a worked example and a free calculator.",
-      ur: "فرش کے لیے کتنی ٹائلیں یا کتنے مربع فٹ ماربل منگوانا ہے، اس کا حساب کیسے لگائیں: مرحلہ وار طریقہ، ایک مثال اور مفت کیلکولیٹر۔",
+      en: "Free marble and tile calculator: work out square feet from feet, inches or metres, how many tiles or how much marble to order with wastage, and the cost from your own rate.",
+      ur: "مفت کیلکولیٹر: فٹ، انچ یا میٹر سے مربع فٹ نکالیں، اور جانیں کہ ضیاع سمیت کتنی ٹائلیں یا کتنے مربع فٹ ماربل منگوانا ہے۔ آسان مثالوں کے ساتھ۔",
     },
     content: {
       en: [
@@ -269,7 +270,7 @@ export const guidePosts = [
         { h2: "Step 2: Work out the area of one tile" },
         { p: "Multiply the tile's length by its width. A 24x24 inch tile is 2 ft x 2 ft, which is 4 square feet. A 60x60 cm tile is 0.36 square metres." },
         { h2: "Step 3: Divide and add wastage" },
-        { p: "Divide the floor area by the tile area, then add an allowance for cuts and breakages: about 10% for straight layouts and 15% or more for diagonal and herringbone patterns. Round up to whole tiles, and then to whole boxes using the coverage printed on the box." },
+        { p: "Divide the floor area by the tile area, then add an allowance for cuts and breakages. There is no single correct figure: around 10% is a common starting point for a straight layout in a simple room, while diagonal and herringbone patterns, irregular rooms and large tiles need more. Round up to whole tiles, and then to whole boxes using the coverage printed on the box." },
         { h2: "Worked example" },
         {
           ul: [
@@ -279,9 +280,20 @@ export const guidePosts = [
             "Add 10% wastage: 45 x 1.10 = 49.5, so order 50 tiles",
           ],
         },
+        { h2: "Feet and inches to square feet" },
+        { p: "Rooms are often measured in feet and inches. Turn the inches into a fraction of a foot (divide by 12) before multiplying: 12 ft 6 in is 12.5 ft and 10 ft 3 in is 10.25 ft, so the area is 12.5 x 10.25 = 128.1 sq ft. If you measured everything in inches, multiply length by width and divide by 144, because one square foot is 12 x 12 = 144 square inches: 150 in x 123 in = 18,450 sq in, and 18,450 / 144 = 128.1 sq ft. One square metre is about 10.76 sq ft. The calculator above accepts feet, inches or metres." },
         { h2: "Marble and skirting" },
         { p: "Marble is often priced and sold by area, so order the floor area plus a wastage allowance, and keep spare pieces from the same batch for future repairs. For skirting, measure the room's perimeter and subtract door openings." },
-        { p: "For an exact figure, Nadeem Marbles measures the site and models the layout in 2D/3D, which shows every cut and the precise quantity needed." },
+        {
+          ul: [
+            "Lounge: 14 ft x 16 ft = 224 sq ft",
+            "With 10% wastage: 224 x 1.10 = 246.4, so ask for about 247 sq ft of marble",
+            "Skirting: perimeter 2 x (14 + 16) = 60 ft, minus a 3 ft door = 57 running feet",
+          ],
+        },
+        { h2: "Quantity is not price" },
+        { p: "A calculator tells you how much material to order, not what it will cost. Rates change with the type of stone or tile, its grade, thickness, finish and size, and between suppliers, so ask for a current rate per square foot. Multiply that rate by the area to order (with wastage), not the bare floor area. Fixing labour, cement and sand, polishing, skirting and transport are usually quoted separately." },
+        { p: "For an exact figure, Nadeem Marbles measures the site and models the layout in 2D/3D, which shows every cut and the precise quantity needed. See our [marble flooring](/services/marble-flooring), [marble installation](/services/marble-installation) and [tile installation](/services/tile-installation) services, check the [floor tile sizes guide](/blog/floor-tile-sizes-guide), or [send us your measurements](/contact) for a site visit in Karachi." },
       ],
       ur: [
         { p: "بہت کم ٹائل یا ماربل منگوانے سے مختلف بیچ کا مٹیریل لگ سکتا ہے؛ بہت زیادہ منگوانے سے پیسے ضائع ہوتے ہیں۔ ایک آسان حساب آپ کو قریب لے آتا ہے، اور پیمائش شدہ لے آؤٹ اسے درست کر دیتا ہے۔" },
@@ -291,7 +303,7 @@ export const guidePosts = [
         { h2: "مرحلہ 2: ایک ٹائل کا رقبہ نکالیں" },
         { p: "ٹائل کی لمبائی کو چوڑائی سے ضرب دیں۔ 24x24 انچ کی ٹائل 2 فٹ x 2 فٹ یعنی 4 مربع فٹ ہے۔ 60x60 سینٹی میٹر کی ٹائل 0.36 مربع میٹر ہے۔" },
         { h2: "مرحلہ 3: تقسیم کریں اور ضیاع شامل کریں" },
-        { p: "فرش کے رقبے کو ٹائل کے رقبے سے تقسیم کریں، پھر کٹنگ اور ٹوٹ پھوٹ کی گنجائش شامل کریں: سیدھے لے آؤٹ کے لیے تقریباً 10٪ اور ترچھے یا ہیرنگ بون کے لیے 15٪ یا زیادہ۔ مکمل ٹائلوں تک اوپر گول کریں، پھر ڈبے پر لکھی کوریج کے مطابق مکمل ڈبوں تک۔" },
+        { p: "فرش کے رقبے کو ٹائل کے رقبے سے تقسیم کریں، پھر کٹنگ اور ٹوٹ پھوٹ کی گنجائش شامل کریں۔ اس کا کوئی ایک درست فیصد نہیں: سادہ کمرے میں سیدھے لے آؤٹ کے لیے عموماً 10٪ کے قریب سے شروع کیا جاتا ہے، جبکہ ترچھے یا ہیرنگ بون پیٹرن، بے قاعدہ کمرے اور بڑی ٹائلوں میں زیادہ ضیاع ہوتا ہے۔ مکمل ٹائلوں تک اوپر گول کریں، پھر ڈبے پر لکھی کوریج کے مطابق مکمل ڈبوں تک۔" },
         { h2: "مثال" },
         {
           ul: [
@@ -301,9 +313,20 @@ export const guidePosts = [
             "10٪ ضیاع شامل کریں: 45 x 1.10 = 49.5، یعنی 50 ٹائلیں منگوائیں",
           ],
         },
+        { h2: "فٹ اور انچ سے مربع فٹ کیسے نکالیں" },
+        { p: "کمرے اکثر فٹ اور انچ میں ناپے جاتے ہیں۔ ضرب دینے سے پہلے انچ کو 12 سے تقسیم کر کے فٹ میں بدلیں: 12 فٹ 6 انچ یعنی 12.5 فٹ، اور 10 فٹ 3 انچ یعنی 10.25 فٹ۔ اب 12.5 x 10.25 = 128.1 مربع فٹ۔ اگر پوری پیمائش انچ میں ہے تو لمبائی اور چوڑائی ضرب دے کر 144 سے تقسیم کریں، کیونکہ ایک مربع فٹ میں 12 x 12 = 144 مربع انچ ہوتے ہیں: 150 انچ x 123 انچ = 18,450 مربع انچ، اور 18,450 ÷ 144 = 128.1 مربع فٹ۔ ایک مربع میٹر تقریباً 10.76 مربع فٹ ہوتا ہے۔ اوپر والا کیلکولیٹر فٹ، انچ اور میٹر تینوں میں کام کرتا ہے۔" },
         { h2: "ماربل اور اسکرٹنگ" },
         { p: "ماربل اکثر رقبے کے حساب سے بکتا ہے، اس لیے فرش کا رقبہ اور ضیاع کی گنجائش منگوائیں، اور مستقبل کی مرمت کے لیے ایک ہی بیچ کے اضافی ٹکڑے رکھیں۔ اسکرٹنگ کے لیے کمرے کا گھیر ناپیں اور دروازوں کی جگہ منہا کریں۔" },
-        { p: "درست تعداد کے لیے ندیم ماربلز سائٹ کی پیمائش کرتا ہے اور لے آؤٹ کو 2D/3D میں ماڈل کرتا ہے، جو ہر کٹنگ اور درست مقدار دکھاتا ہے۔" },
+        {
+          ul: [
+            "لاؤنج: 14 فٹ x 16 فٹ = 224 مربع فٹ",
+            "10٪ ضیاع سمیت: 224 x 1.10 = 246.4، یعنی تقریباً 247 مربع فٹ ماربل منگوائیں",
+            "اسکرٹنگ: گھیر 2 x (14 + 16) = 60 فٹ، 3 فٹ کا دروازہ نکال کر 57 رننگ فٹ",
+          ],
+        },
+        { h2: "مقدار اور قیمت الگ چیزیں ہیں" },
+        { p: "کیلکولیٹر بتاتا ہے کہ کتنا مٹیریل منگوانا ہے، یہ نہیں کہ کتنے کا پڑے گا۔ ریٹ پتھر یا ٹائل کی قسم، گریڈ، موٹائی، فنش اور سائز کے ساتھ بدلتا ہے اور ہر دکان کا ریٹ الگ ہوتا ہے، اس لیے تازہ فی مربع فٹ ریٹ معلوم کریں۔ اس ریٹ کو صرف فرش کے رقبے سے نہیں بلکہ ضیاع سمیت منگوانے والے رقبے سے ضرب دیں۔ فکسنگ کی مزدوری، سیمنٹ بجری، پالش، اسکرٹنگ اور ترسیل کا خرچ عموماً الگ بتایا جاتا ہے۔" },
+        { p: "درست تعداد کے لیے ندیم ماربلز سائٹ کی پیمائش کرتا ہے اور لے آؤٹ کو 2D/3D میں ماڈل کرتا ہے، جو ہر کٹنگ اور درست مقدار دکھاتا ہے۔ ہماری [ماربل فلورنگ](/services/marble-flooring)، [ماربل کی تنصیب](/services/marble-installation) اور [ٹائل کی تنصیب](/services/tile-installation) سروسز دیکھیں، [فرش ٹائل کے سائز](/blog/floor-tile-sizes-guide) کی گائیڈ پڑھیں، یا کراچی میں سائٹ وزٹ کے لیے [اپنی پیمائش ہمیں بھیجیں](/contact)۔" },
       ],
     },
   },
