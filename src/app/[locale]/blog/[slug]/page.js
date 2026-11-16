@@ -56,6 +56,7 @@ function renderInline(text, locale) {
 
 function ArticleBlock({ block, calculatorLabels, locale }) {
   if (block.h2) return <h2>{block.h2}</h2>;
+  if (block.h3) return <h3>{block.h3}</h3>;
   if (block.calculator) return <QuantityCalculator labels={calculatorLabels} />;
   if (block.table)
     return (

@@ -29,6 +29,14 @@ export const serviceMenuGroups = [
     ],
   },
   {
+    title: { en: "Construction", ur: "تعمیر" },
+    items: [
+      { slug: "house-construction-and-finishing", text: { en: "Chonai, plaster, tiles and marble in one plan", ur: "چنائی، پلستر، ٹائل اور ماربل ایک منصوبے میں" } },
+      { slug: "brick-masonry", text: { en: "Brick walls built straight, level and to plan", ur: "نقشے کے مطابق سیدھی اور ہموار اینٹوں کی دیواریں" } },
+      { slug: "wall-plastering", text: { en: "Flat cement plaster ready for paint or tiles", ur: "رنگ یا ٹائل کے لیے ہموار سیمنٹ پلستر" } },
+    ],
+  },
+  {
     title: { en: "Design & planning", ur: "ڈیزائن اور منصوبہ بندی" },
     items: [
       { slug: "2d-3d-surface-modelling", text: { en: "See your floor in 2D/3D before work starts", ur: "کام سے پہلے فرش 2D/3D میں دیکھیں" } },

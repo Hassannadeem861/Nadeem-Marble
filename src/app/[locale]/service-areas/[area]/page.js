@@ -12,6 +12,7 @@ import { PhoneMockups } from "@/components/shared/PhoneMockups";
 import { ProcessSteps } from "@/components/shared/ProcessSteps";
 import { SplitHeading } from "@/components/shared/SplitHeading";
 import { areaPages, areaPageSlug, getAreaPage } from "@/data/areaPages";
+import { getPost } from "@/data/blogPosts";
 import { serviceAreas } from "@/data/serviceAreas";
 import { verifiedServices } from "@/data/services";
 import { telHref, whatsappHref } from "@/data/site";
@@ -19,6 +20,9 @@ import { getDictionary } from "@/lib/dictionaries";
 import { format } from "@/lib/format";
 import { localizePath, pick } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
+
+// Planning guides linked from every area page, so visitors can plan before a site visit.
+const AREA_GUIDES = ["calculate-tiles-and-marble-quantity", "types-of-marble-in-pakistan", "floor-tile-sizes-guide"];
 
 export function generateStaticParams() {
   return areaPages.map((page) => ({ area: page.slug }));
@@ -213,6 +217,22 @@ export default async function AreaPage({ params }) {
             >
               {copy.allAreasLink}
             </Link>
+            <h3 className="mt-10 text-xl text-charcoal">{copy.guidesTitle}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              {copy.guidesText}
+            </p>
+            <ul className="mt-4 flex flex-col gap-2">
+              {AREA_GUIDES.map((slug) => (
+                <li key={slug}>
+                  <Link
+                    href={localizePath(locale, `/blog/${slug}`)}
+                    className="inline-flex min-h-10 items-center text-sm font-semibold text-charcoal underline decoration-gold underline-offset-4 hover:decoration-2"
+                  >
+                    {pick(getPost(slug).title, locale)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

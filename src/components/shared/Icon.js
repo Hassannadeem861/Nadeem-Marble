@@ -1,5 +1,6 @@
 import {
   Box,
+  BrickWall,
   Building2,
   ChefHat,
   MessageCircle,
@@ -12,6 +13,7 @@ import {
   Home,
   LayoutGrid,
   Package,
+  PaintRoller,
   PanelsTopLeft,
   PenTool,
   Ruler,
@@ -21,7 +23,7 @@ import {
 } from "lucide-react";
 
 // Data files reference icons by name; this map keeps the bundle to the icons used.
-const icons = { Box, Building2, ChefHat, Clock, Droplets, Footprints, Gem, Grid3x3, Hammer, Home, LayoutGrid, MessageCircle, Package, PanelsTopLeft, PenTool, Ruler, Sparkles, Square, Users };
+const icons = { Box, BrickWall, Building2, ChefHat, Clock, Droplets, Footprints, Gem, Grid3x3, Hammer, Home, LayoutGrid, MessageCircle, Package, PaintRoller, PanelsTopLeft, PenTool, Ruler, Sparkles, Square, Users };
 
 export function Icon({ name, className }) {
   const Component = icons[name] ?? Square;

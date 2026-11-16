@@ -941,6 +941,210 @@ export const serviceLandings = {
       ],
     },
   },
+  // Construction services (confirmed November 2026). `process: false` hides the
+  // tile-focused process steps (they include 2D/3D modelling of finishes).
+  "brick-masonry": {
+    process: false,
+    seo: {
+      title: { en: "Brick Masonry (Chonai) Work in Karachi", ur: "کراچی میں اینٹوں کی چنائی کا کام" },
+      description: {
+        en: "Brick masonry (chonai) for houses in Karachi: walls marked out to the plan, laid level and plumb, with openings in the right place and ready for plaster.",
+        ur: "کراچی میں گھروں کے لیے اینٹوں کی چنائی: نقشے کے مطابق نشان دہی، ہموار اور سیدھی دیواریں، درست جگہ پر دروازے کھڑکیاں، اور پلستر کے لیے تیار۔",
+      },
+    },
+    problems: {
+      en: [
+        "Walls that lean or bow, which forces thick plaster later",
+        "Uneven or half-filled mortar joints that weaken the wall",
+        "Corners that are not square, so tiles and skirting will not line up",
+        "Door and window openings in the wrong place or the wrong size",
+        "Courses that drift out of level along a long wall",
+      ],
+      ur: [
+        "جھکی یا ابھری ہوئی دیواریں، جن پر بعد میں موٹا پلستر کرنا پڑتا ہے",
+        "ناہموار یا آدھے بھرے جوڑ جو دیوار کو کمزور کرتے ہیں",
+        "ٹیڑھے کونے، جن کی وجہ سے ٹائلیں اور اسکرٹنگ سیدھی نہیں بیٹھتیں",
+        "دروازوں اور کھڑکیوں کی غلط جگہ یا غلط ناپ",
+        "لمبی دیوار پر ردّوں کا لیول سے ہٹ جانا",
+      ],
+    },
+    considerations: {
+      en: [
+        "Have the approved plan ready, with wall positions and door and window sizes marked.",
+        "Agree the brick or block type and the mortar mix before work starts.",
+        "Check wall straightness with a level or line as the courses go up, not only at the end.",
+        "Fix the positions of electrical and plumbing chases early, so walls are not broken open later.",
+        "Leave masonry to set properly before plaster begins.",
+      ],
+      ur: [
+        "منظور شدہ نقشہ تیار رکھیں جس پر دیواروں کی جگہ اور دروازوں کھڑکیوں کے ناپ لکھے ہوں۔",
+        "کام شروع ہونے سے پہلے اینٹ یا بلاک کی قسم اور مسالے کی ترکیب طے کر لیں۔",
+        "دیوار کا سیدھا پن آخر میں نہیں، ردّے اوپر جاتے ہوئے لیول یا ڈوری سے چیک کرتے رہیں۔",
+        "بجلی اور پانی کی لائنوں کی جگہیں پہلے طے کریں تاکہ بعد میں دیواریں نہ توڑنی پڑیں۔",
+        "پلستر شروع کرنے سے پہلے چنائی کو اچھی طرح جمنے دیں۔",
+      ],
+    },
+    faqs: [
+      {
+        q: { en: "What does chonai mean?", ur: "چنائی کا کیا مطلب ہے؟" },
+        a: {
+          en: "Chonai is the everyday word for brick masonry: building walls by laying bricks in rows (courses) bonded with cement mortar. It is the stage that gives a house its walls and room layout, before plaster and finishing.",
+          ur: "چنائی کا مطلب ہے سیمنٹ کے مسالے سے اینٹوں کو قطاروں (ردّوں) میں جوڑ کر دیواریں بنانا۔ یہی وہ مرحلہ ہے جس سے گھر کی دیواریں اور کمروں کی ترتیب بنتی ہے، پلستر اور فنشنگ سے پہلے۔",
+        },
+      },
+      {
+        q: { en: "Is brick masonry the same as grey structure?", ur: "کیا چنائی اور گرے اسٹرکچر ایک ہی چیز ہیں؟" },
+        a: {
+          en: "Not exactly. Grey structure usually means the whole shell of the house before finishing, which includes the structure, masonry and often plaster. Brick masonry is one part of it: the walls. Nadeem Marbles does the masonry and plaster, not structural design or concrete frame work.",
+          ur: "بالکل نہیں۔ گرے اسٹرکچر عموماً فنشنگ سے پہلے گھر کے پورے ڈھانچے کو کہتے ہیں، جس میں ڈھانچا، چنائی اور اکثر پلستر شامل ہوتا ہے۔ چنائی اس کا ایک حصہ ہے: دیواریں۔ ندیم ماربلز چنائی اور پلستر کا کام کرتا ہے، ڈھانچے کا ڈیزائن یا کنکریٹ فریم کا کام نہیں۔",
+        },
+      },
+      {
+        q: { en: "Do you also plaster the walls you build?", ur: "کیا آپ اپنی بنائی ہوئی دیواروں پر پلستر بھی کرتے ہیں؟" },
+        a: {
+          en: "Yes. Wall plastering is part of our work, and doing both means the walls are built with the plaster stage in mind.",
+          ur: "جی ہاں۔ دیواروں کا پلستر ہمارے کام میں شامل ہے، اور دونوں کام ایک ساتھ ہونے سے دیواریں پلستر کو مدِنظر رکھ کر بنتی ہیں۔",
+        },
+      },
+    ],
+    relatedPosts: ["house-construction-sequence-karachi", "wall-plastering-guide", "calculate-tiles-and-marble-quantity"],
+  },
+  "wall-plastering": {
+    process: false,
+    seo: {
+      title: { en: "Wall Plastering Services in Karachi", ur: "کراچی میں دیواروں کے پلستر کا کام" },
+      description: {
+        en: "Wall plastering in Karachi for houses: walls cleaned and wetted, level guides set and cement plaster finished flat, ready for paint, tiles or marble.",
+        ur: "کراچی میں گھروں کی دیواروں کا پلستر: دیوار کی صفائی اور تری، لیول کے نشان، اور سیمنٹ کا ہموار پلستر، رنگ، ٹائل یا ماربل کے لیے تیار۔",
+      },
+    },
+    problems: {
+      en: [
+        "Hollow-sounding patches where plaster has not bonded to the wall",
+        "Fine cracks from plaster drying too fast",
+        "Wavy walls that show under paint and light",
+        "Uneven corners and edges around doors and windows",
+        "Plaster applied over dust or a dry wall, which later comes loose",
+      ],
+      ur: [
+        "کھوکھلی آواز والے حصے جہاں پلستر دیوار سے نہیں جڑا",
+        "پلستر کے بہت جلد سوکھنے سے باریک دراڑیں",
+        "لہردار دیواریں جو رنگ اور روشنی میں نظر آتی ہیں",
+        "دروازوں اور کھڑکیوں کے گرد ٹیڑھے کونے اور کنارے",
+        "دھول یا سوکھی دیوار پر لگا پلستر جو بعد میں اکھڑ جاتا ہے",
+      ],
+    },
+    considerations: {
+      en: [
+        "Finish electrical and plumbing chases in the wall before plastering.",
+        "Agree which walls will be painted and which will take tiles or marble; the finish needed is different.",
+        "Plaster needs curing: keep it damp as advised so it does not dry too quickly.",
+        "Check the wall with a straight edge before paint or tiles go on.",
+      ],
+      ur: [
+        "پلستر سے پہلے دیوار میں بجلی اور پانی کی لائنوں کا کام مکمل کریں۔",
+        "طے کریں کہ کن دیواروں پر رنگ ہوگا اور کن پر ٹائل یا ماربل؛ دونوں کے لیے فنش الگ ہوتا ہے۔",
+        "پلستر کو ترائی چاہیے: ہدایت کے مطابق نم رکھیں تاکہ جلدی نہ سوکھے۔",
+        "رنگ یا ٹائل سے پہلے سیدھی پٹی رکھ کر دیوار چیک کریں۔",
+      ],
+    },
+    faqs: [
+      {
+        q: { en: "Why does new plaster crack?", ur: "نیا پلستر کیوں چٹختا ہے؟" },
+        a: {
+          en: "Fine surface cracks usually come from plaster drying too quickly, especially in Karachi's heat, or from a mix that is too rich or too wet. Wetting the wall first and curing the plaster afterwards reduce the risk. Wider cracks can point to movement in the wall and should be checked.",
+          ur: "باریک سطحی دراڑیں عموماً پلستر کے بہت جلد سوکھنے سے آتی ہیں، خاص طور پر کراچی کی گرمی میں، یا بہت زیادہ سیمنٹ یا پانی والے مسالے سے۔ پہلے دیوار کو گیلا کرنا اور بعد میں ترائی کرنا خطرہ کم کرتا ہے۔ چوڑی دراڑیں دیوار میں حرکت کی نشانی ہو سکتی ہیں اور انہیں چیک کروانا چاہیے۔",
+        },
+      },
+      {
+        q: { en: "Can tiles or marble go straight onto plaster?", ur: "کیا ٹائل یا ماربل سیدھا پلستر پر لگ سکتا ہے؟" },
+        a: {
+          en: "Yes, if the plaster is sound, dry enough and flat. A wavy wall makes tiles and marble hard to set evenly, which is why we plaster with the later finish in mind.",
+          ur: "جی ہاں، اگر پلستر مضبوط، مناسب حد تک خشک اور ہموار ہو۔ لہردار دیوار پر ٹائل اور ماربل برابر لگانا مشکل ہوتا ہے، اسی لیے ہم آگے کے فنش کو مدِنظر رکھ کر پلستر کرتے ہیں۔",
+        },
+      },
+      {
+        q: { en: "Can old, cracked plaster be repaired?", ur: "کیا پرانا، ٹوٹا ہوا پلستر ٹھیک ہو سکتا ہے؟" },
+        a: {
+          en: "Often, yes. Loose or hollow plaster is cut back to a sound edge and replastered. Send us photos of the wall and we can discuss what it needs.",
+          ur: "اکثر ہاں۔ ڈھیلا یا کھوکھلا پلستر مضبوط کنارے تک کاٹ کر دوبارہ پلستر کیا جاتا ہے۔ دیوار کی تصاویر بھیجیں تو ہم بتا سکتے ہیں کہ کیا کام چاہیے۔",
+        },
+      },
+    ],
+    relatedPosts: ["wall-plastering-guide", "house-construction-sequence-karachi", "hollow-tiles-causes-and-repair"],
+  },
+  "house-construction-and-finishing": {
+    process: false,
+    seo: {
+      title: { en: "House Construction & Finishing in Karachi", ur: "کراچی میں گھر کی تعمیر اور فنشنگ" },
+      description: {
+        en: "House construction and finishing in Karachi: brick masonry (chonai), wall plastering, tile and marble installation, planned so each stage is ready for the next.",
+        ur: "کراچی میں گھر کی تعمیر اور فنشنگ: اینٹوں کی چنائی، دیواروں کا پلستر، ٹائل اور ماربل کی تنصیب، اس ترتیب سے کہ ہر مرحلہ اگلے کے لیے تیار ہو۔",
+      },
+    },
+    optionsTitle: { en: "The stages we cover", ur: "ہمارے کام کے مراحل" },
+    options: [
+      {
+        title: { en: "1. Brick masonry (chonai)", ur: "1. اینٹوں کی چنائی" },
+        text: {
+          en: "Walls are built to the plan, level and plumb, with openings for doors and windows.",
+          ur: "نقشے کے مطابق ہموار اور سیدھی دیواریں، دروازوں اور کھڑکیوں کی جگہ کے ساتھ۔",
+        },
+      },
+      {
+        title: { en: "2. Wall plastering", ur: "2. دیواروں کا پلستر" },
+        text: {
+          en: "Once services are chased into the walls, they are plastered flat inside and out.",
+          ur: "دیواروں میں بجلی اور پانی کی لائنیں لگنے کے بعد اندر اور باہر ہموار پلستر۔",
+        },
+      },
+      {
+        title: { en: "3. Tile installation", ur: "3. ٹائل کی تنصیب" },
+        text: {
+          en: "Floors, bathrooms and kitchens are tiled on a level base, with the layout set out first.",
+          ur: "پہلے لے آؤٹ طے کر کے ہموار بنیاد پر فرش، باتھ روم اور کچن میں ٹائلیں۔",
+        },
+      },
+      {
+        title: { en: "4. Marble installation", ur: "4. ماربل کی تنصیب" },
+        text: {
+          en: "Marble floors, stairs and feature walls are fixed and finished.",
+          ur: "ماربل کے فرش، سیڑھیاں اور نمایاں دیواریں لگا کر فنش کی جاتی ہیں۔",
+        },
+      },
+    ],
+    considerations: {
+      en: [
+        "Our scope is masonry, plaster, tiles and marble. Structural design, electrical and plumbing work need their own qualified people.",
+        "Keep one approved plan for everyone on site, so walls, openings and floor levels match.",
+        "Choose tiles and marble early; floor levels and wall finishes depend on them.",
+        "Allow each stage to set or cure before the next one starts.",
+      ],
+      ur: [
+        "ہمارا کام چنائی، پلستر، ٹائل اور ماربل ہے۔ ڈھانچے کا ڈیزائن، بجلی اور پلمبنگ کے لیے ان کے اپنے ماہر افراد چاہییں۔",
+        "سائٹ پر سب کے لیے ایک ہی منظور شدہ نقشہ رکھیں تاکہ دیواریں، کھلی جگہیں اور فرش کے لیول ملیں۔",
+        "ٹائل اور ماربل جلد چن لیں؛ فرش کے لیول اور دیواروں کا فنش انہی پر منحصر ہے۔",
+        "ہر مرحلے کو اگلا شروع ہونے سے پہلے جمنے یا ترائی کا وقت دیں۔",
+      ],
+    },
+    faqs: [
+      {
+        q: { en: "Do you build complete houses?", ur: "کیا آپ پورا گھر بناتے ہیں؟" },
+        a: {
+          en: "We handle brick masonry, plastering, tiles and marble, which covers the walls and most of the finishing. Structural design, concrete frame, electrical and plumbing work are not part of our service.",
+          ur: "ہم اینٹوں کی چنائی، پلستر، ٹائل اور ماربل کا کام کرتے ہیں، جس میں دیواریں اور زیادہ تر فنشنگ آ جاتی ہے۔ ڈھانچے کا ڈیزائن، کنکریٹ فریم، بجلی اور پلمبنگ ہماری سروس میں شامل نہیں۔",
+        },
+      },
+      {
+        q: { en: "Can you take on only the finishing of a house?", ur: "کیا آپ صرف گھر کی فنشنگ کا کام لے سکتے ہیں؟" },
+        a: {
+          en: "Yes. You can hire us for any of these stages on its own, for example plaster, tiles and marble on a house whose walls are already built.",
+          ur: "جی ہاں۔ آپ ان میں سے کوئی بھی مرحلہ الگ سے کروا سکتے ہیں، مثلاً ایسے گھر میں پلستر، ٹائل اور ماربل جس کی دیواریں پہلے سے بنی ہوں۔",
+        },
+      },
+    ],
+    relatedPosts: ["house-construction-sequence-karachi", "wall-plastering-guide", "types-of-marble-in-pakistan"],
+  },
 };
 
 export function getServiceLanding(slug) {

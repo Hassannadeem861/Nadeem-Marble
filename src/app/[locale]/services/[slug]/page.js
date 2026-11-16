@@ -118,7 +118,7 @@ export default async function ServicePage({ params }) {
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
-            {landing ? (
+            {landing?.problems ? (
               <>
                 <h2 className="mt-12 text-3xl text-charcoal">{dict.services.problemsTitle}</h2>
                 <BulletList items={pick(landing.problems, locale)} />
@@ -128,15 +128,19 @@ export default async function ServicePage({ params }) {
             <BulletList items={pick(service.includes, locale)} />
             {landing ? (
               <>
-                <h2 className="mt-12 text-3xl text-charcoal">{dict.services.optionsTitle}</h2>
-                <div className="mt-6 grid gap-px overflow-hidden rounded-sm border border-border bg-border sm:grid-cols-2">
-                  {landing.options.map((option) => (
-                    <div key={option.title.en} className="bg-ivory p-6">
-                      <h3 className="text-xl text-charcoal">{pick(option.title, locale)}</h3>
-                      <p className="mt-2 text-[0.95rem] leading-relaxed text-muted-foreground">{pick(option.text, locale)}</p>
+                {landing.options ? (
+                  <>
+                    <h2 className="mt-12 text-3xl text-charcoal">{pick(landing.optionsTitle, locale) ?? dict.services.optionsTitle}</h2>
+                    <div className="mt-6 grid gap-px overflow-hidden rounded-sm border border-border bg-border sm:grid-cols-2">
+                      {landing.options.map((option) => (
+                        <div key={option.title.en} className="bg-ivory p-6">
+                          <h3 className="text-xl text-charcoal">{pick(option.title, locale)}</h3>
+                          <p className="mt-2 text-[0.95rem] leading-relaxed text-muted-foreground">{pick(option.text, locale)}</p>
+                        </div>
+                      ))}
                     </div>
-                  ))}
-                </div>
+                  </>
+                ) : null}
                 <h2 className="mt-12 text-3xl text-charcoal">{dict.services.considerationsTitle}</h2>
                 <BulletList items={pick(landing.considerations, locale)} />
               </>
@@ -170,7 +174,7 @@ export default async function ServicePage({ params }) {
         </section>
       ) : null}
 
-      {landing ? <ProcessSteps locale={locale} eyebrow={dict.home.process.eyebrow} title={dict.home.process.title} /> : null}
+      {landing && landing.process !== false ? <ProcessSteps locale={locale} eyebrow={dict.home.process.eyebrow} title={dict.home.process.title} /> : null}
 
       {guides.length ? (
         <section aria-labelledby="guides-heading" className="py-16 md:py-24">

@@ -560,6 +560,8 @@ const en = {
     aroundTop: "Around",
     nearbyTitle: "Also covered nearby",
     allAreasLink: "See all the areas we cover",
+    guidesTitle: "Before we visit",
+    guidesText: "We measure the site before work starts. These guides help you plan the material and the look first.",
     servicesTop: "Our services",
     servicesAccent: "in {area}",
     ctaTop: "Need tile or marble work",

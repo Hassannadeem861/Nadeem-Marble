@@ -204,6 +204,12 @@
     margin-top: 2.75rem;
     margin-bottom: 0.75rem;
   }
+  .prose-article h3 {
+    font-size: 1.3rem;
+    line-height: 1.3;
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
   .prose-article p + p {
     margin-top: 1.1rem;
   }
@@ -222,7 +228,7 @@
     font-size: 1.125rem;
     line-height: 2.3;
   }
-  html[lang="ur"] .prose-article h2 {
+  html[lang="ur"] .prose-article :is(h2, h3) {
     line-height: 1.9;
   }
 }

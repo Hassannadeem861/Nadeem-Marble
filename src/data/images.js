@@ -84,6 +84,20 @@ export const images = {
     alt: { en: "Covered porch and tiled terrace of a modern house beside a lawn", ur: "جدید گھر کا ڈھکا ہوا پورچ اور لان کے ساتھ ٹائل والا ٹیرس" },
     credit: pexels("Max Vakhtbovych", "porch-of-a-house-with-furniture-7546776"),
   },
+  brickMasonry: {
+    src: "/images/stock/brick-masonry-wall.webp",
+    width: 1600,
+    height: 1067,
+    alt: { en: "Mason laying a course of bricks on a wall at a construction site", ur: "تعمیراتی سائٹ پر دیوار پر اینٹوں کا ردّا لگاتا ہوا مستری" },
+    credit: pexels("Yura Forrat", "brick-workers-at-construction-site-11429199"),
+  },
+  wallPlastering: {
+    src: "/images/stock/wall-plastering-trowel.webp",
+    width: 1067,
+    height: 1600,
+    alt: { en: "Worker applying cement plaster to a block wall with a trowel", ur: "کرنی سے بلاک کی دیوار پر سیمنٹ کا پلستر لگاتا ہوا کاریگر" },
+    credit: pexels("Trần Hồng Công", "a-man-working-at-a-construction-site-10383588"),
+  },
   marbleStaircase: {
     src: "/images/stock/marble-staircase-grand.webp",
     width: 1600,
