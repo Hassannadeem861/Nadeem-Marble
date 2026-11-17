@@ -228,6 +228,7 @@ const en = {
     process: {
       eyebrow: "Our process",
       title: "How a project runs, step by step.",
+      text: "Select a step to see what happens at each stage, from your first message to the handover.",
     },
     commitments: {
       eyebrow: "How we work",

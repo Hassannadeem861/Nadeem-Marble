@@ -46,3 +46,5 @@ next-env.d.ts
 seo-tools/credentials.json
 seo-tools/token.json
 seo-tools/node_modules
+# Private sales research (contains business contacts)
+lead-generation/

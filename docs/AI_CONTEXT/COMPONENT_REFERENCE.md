@@ -27,6 +27,13 @@ Props verified from the function signatures. Server components unless noted "cli
 | LegalPage | locale, dict, path, title, document | Privacy / Terms |
 | PhoneMockups | labels, areas, area | CSS-only two-phone mockup (area pages) |
 | PillarsGrid, ProcessSteps, Commitments | locale (+ eyebrow/title/text) | Data from `company.js` |
+
+## Home process section (`components/home`)
+| Component | Props | Notes |
+|---|---|---|
+| ProcessShowcase | locale, eyebrow, title, text | Home page only (other pages keep `ProcessSteps`). Same `processSteps` data, shown as tabs with an animated illustration per step |
+| ProcessTabs (client) | locale, dir, steps | Auto-advances while on screen, stops on click, no motion for reduced-motion users |
+| processVisuals/*Visual (client) | playing, locale | One per step, drawn on a 560 x 460 stage that ProcessTabs scales; text in `data/processShowcase.js` (en/ur). Styles in plain `processVisuals.css` with a `pv-` prefix, because `next.config.mjs` sends every `.css` file (including `.module.css`) through the Tailwind loader, so CSS modules do not work in this project |
 | Reveal (client) | children, className, stagger, as | GSAP reveal |
 | Icon | name, className | Lucide by name |
 | Logo, LogoMark | locale?, onDark, className | |

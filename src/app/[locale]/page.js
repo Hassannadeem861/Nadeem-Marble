@@ -6,6 +6,7 @@ import { ServiceCard } from "@/components/cards/ServiceCard";
 import { HomeHero } from "@/components/home/HomeHero";
 import { MarbleFeature } from "@/components/home/MarbleFeature";
 import { MaterialGallery } from "@/components/home/MaterialGallery";
+import { ProcessShowcase } from "@/components/home/ProcessShowcase";
 import { SectorsSection } from "@/components/home/SectorsSection";
 import { EventsSection } from "@/components/proof/EventsSection";
 import { FaqSection } from "@/components/proof/FaqSection";
@@ -15,7 +16,6 @@ import { WhyChooseSection } from "@/components/proof/WhyChooseSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CtaBand } from "@/components/shared/CtaBand";
 import { PillarsGrid } from "@/components/shared/PillarsGrid";
-import { ProcessSteps } from "@/components/shared/ProcessSteps";
 import { Reveal } from "@/components/shared/Reveal";
 import { SectionHeading, SectionHeadingWithLink } from "@/components/shared/SectionHeading";
 import { blogPosts } from "@/data/blogPosts";
@@ -110,7 +110,7 @@ export default async function HomePage({ params }) {
       </section>
 
       <TestimonialsSection locale={locale} dict={dict} />
-      <ProcessSteps locale={locale} eyebrow={home.process.eyebrow} title={home.process.title} />
+      <ProcessShowcase locale={locale} eyebrow={home.process.eyebrow} title={home.process.title} text={home.process.text} />
       <EventsSection locale={locale} dict={dict} />
 
       <section aria-labelledby="articles-heading" className="border-t border-border py-20 md:py-28">

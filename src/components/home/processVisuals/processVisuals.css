@@ -1,0 +1,709 @@
+/* Animated process visuals. Each one is drawn on a fixed 560 x 460 stage that
+   ProcessShowcase scales to the panel, so sizes here are stage pixels.
+   Plain CSS imported by ProcessTabs (this project runs every .css file through
+   the Tailwind loader, so CSS modules are not available); classes carry a pv-
+   prefix to avoid clashes, and the file only loads with this section. Colours come from the brand tokens in globals.css. */
+
+/* gold bar under the open step showing time until the next one opens */
+.pv-progress {
+  display: block;
+  height: 100%;
+  background: var(--brand-gold);
+  transform-origin: left;
+  animation: pv-progressFill linear both;
+}
+
+[dir="rtl"] .pv-progress { transform-origin: right; }
+
+@keyframes pv-progressFill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.pv-fade {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.pv-fade.pv-on { opacity: 1; }
+
+/* ---------- 1. consultation chat ---------- */
+
+.pv-chat {
+  position: absolute;
+  inset: 16px 90px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 7px solid #11171c;
+  border-radius: 30px;
+  background: #efe7dd;
+  box-shadow: 0 24px 50px rgb(0 0 0 / 0.35);
+}
+
+.pv-chatHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #075e54;
+  color: #fff;
+}
+
+.pv-chatHead b { display: block; font-size: 14px; }
+.pv-chatHead small { font-size: 11px; opacity: 0.8; }
+
+.pv-chatLogo {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--brand-charcoal);
+  color: var(--brand-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.pv-chatBody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 12px;
+}
+
+.pv-msg {
+  position: relative;
+  max-width: 82%;
+  padding: 8px 10px 16px;
+  border-radius: 10px;
+  color: var(--brand-charcoal);
+  font-size: 13px;
+  line-height: 1.45;
+  opacity: 0;
+  transform: translateY(10px) scale(0.96);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.pv-msg.pv-on { opacity: 1; transform: none; }
+.pv-msg p { margin: 0; }
+
+.pv-msgOut {
+  align-self: flex-end;
+  background: #d9fdd3;
+  border-start-end-radius: 2px;
+  transform-origin: 100% 0;
+}
+
+.pv-msgIn {
+  align-self: flex-start;
+  background: #fff;
+  border-start-start-radius: 2px;
+  transform-origin: 0 0;
+}
+
+.pv-msgTicks {
+  position: absolute;
+  inset-inline-end: 8px;
+  bottom: 3px;
+  color: #53bdeb;
+  font-size: 10px;
+  letter-spacing: -2px;
+}
+
+.pv-msgIn .pv-msgTicks { display: none; }
+
+.pv-msgPhotos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.pv-msgPhoto {
+  position: relative;
+  height: 78px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #cfd8cf;
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.pv-msgPhoto.pv-on { opacity: 1; transform: none; }
+
+.pv-typing {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-bottom: 8px;
+  font-size: 11px;
+  color: var(--brand-grey-ink);
+}
+
+.pv-typing i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #9aa3a0;
+  animation: pv-typingDot 1s ease-in-out infinite;
+}
+
+.pv-typing i:nth-child(2) { animation-delay: 0.15s; }
+.pv-typing i:nth-child(3) { animation-delay: 0.3s; }
+.pv-typing span { margin-inline-start: 6px; }
+
+@keyframes pv-typingDot {
+  0%, 100% { transform: translateY(0); opacity: 0.5; }
+  50% { transform: translateY(-4px); opacity: 1; }
+}
+
+/* ---------- 2. measurement blueprint ---------- */
+
+.pv-blueprint {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  background-color: #1f2a33;
+  background-image:
+    linear-gradient(rgb(197 160 82 / 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(197 160 82 / 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--brand-ivory);
+}
+
+.pv-blueprintSvg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.pv-wall {
+  fill: none;
+  stroke: var(--brand-ivory);
+  stroke-width: 6;
+  stroke-linecap: square;
+  stroke-dasharray: 1;
+}
+
+.pv-door {
+  fill: none;
+  stroke: var(--brand-mist);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.pv-door.pv-on { opacity: 1; }
+
+.pv-tapeCase { fill: var(--brand-gold); }
+
+.pv-tapeStrip {
+  fill: #e9c46a;
+  stroke: var(--brand-gold-deep);
+  stroke-width: 1;
+}
+
+.pv-dimLine {
+  fill: none;
+  stroke: var(--brand-gold);
+  stroke-width: 2;
+}
+
+.pv-bpLabel,
+.pv-bpDim {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.pv-bpLabel {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--brand-mist);
+}
+
+.pv-bpDim {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--brand-gold);
+  color: var(--brand-charcoal);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pv-areaCard {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 150px;
+  padding: 10px 16px;
+  border: 1px solid rgb(197 160 82 / 0.6);
+  border-radius: 10px;
+  background: rgb(28 37 45 / 0.92);
+  opacity: 0;
+  transform: translate(-50%, 10px);
+  transition: opacity 0.4s, transform 0.4s;
+}
+
+.pv-areaCard.pv-on { opacity: 1; transform: translate(-50%, 0); }
+.pv-areaCard small { font-size: 12px; color: var(--brand-mist); }
+.pv-areaCard b { font-size: 26px; color: var(--brand-gold); }
+.pv-areaCard span { font-size: 11px; color: var(--brand-mist); }
+
+.pv-bpNote {
+  position: absolute;
+  inset-inline-start: 18px;
+  bottom: 14px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--brand-mist);
+  opacity: 0.8;
+}
+
+/* ---------- 3. design 2D / 3D ---------- */
+
+.pv-design {
+  position: absolute;
+  inset: 0;
+  color: var(--brand-ivory);
+}
+
+.pv-designBar {
+  position: absolute;
+  inset: 16px 18px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.pv-segment {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid rgb(197 160 82 / 0.5);
+  border-radius: 999px;
+}
+
+.pv-segment span {
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+.pv-segment span.pv-on { background: var(--brand-gold); color: var(--brand-charcoal); }
+
+.pv-patternPill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgb(247 245 240 / 0.08);
+  color: var(--brand-mist);
+}
+
+.pv-patternPill b { color: var(--brand-ivory); }
+
+.pv-floor {
+  position: absolute;
+  left: 114px;
+  top: 70px;
+  display: grid;
+  grid-template-columns: repeat(6, 52px);
+  gap: 4px;
+  padding: 4px;
+  background: #3a444d;
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 1.2s;
+}
+
+.pv-floor3d {
+  transform: perspective(1000px) rotateX(55deg) rotateZ(-35deg) scale(0.95);
+  box-shadow: -30px 40px 40px rgb(0 0 0 / 0.45);
+}
+
+.pv-tile {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  overflow: hidden;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.pv-tile.pv-on { opacity: 1; transform: none; }
+
+.pv-tileTexture {
+  transform: scale(2.4);
+  animation: pv-textureIn 0.45s ease both;
+}
+
+@keyframes pv-textureIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.pv-swatches {
+  position: absolute;
+  inset: auto 0 16px;
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+
+.pv-swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 92px;
+  text-align: center;
+}
+
+.pv-swatchChip {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  border-radius: 50%;
+  outline: 2px solid transparent;
+  outline-offset: 3px;
+  transition: outline-color 0.3s, transform 0.3s;
+}
+
+.pv-swatch.pv-on .pv-swatchChip { outline-color: var(--brand-gold); transform: scale(1.08); }
+
+.pv-swatchName {
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--brand-mist);
+  transition: color 0.3s;
+}
+
+.pv-swatch.pv-on .pv-swatchName { color: var(--brand-ivory); }
+
+/* ---------- 4. installation ---------- */
+
+.pv-install {
+  position: absolute;
+  inset: 0;
+  color: var(--brand-ivory);
+}
+
+.pv-installFloor {
+  position: absolute;
+  left: 28px;
+  top: 96px;
+  width: 320px;
+  height: 255px;
+}
+
+.pv-bed {
+  position: absolute;
+  inset: -6px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(90deg, #8d939a 0 7px, #6f757c 7px 13px);
+}
+
+.pv-trowel {
+  position: absolute;
+  top: -14px;
+  width: 16px;
+  height: 283px;
+  margin-left: -8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #cfd5da, #9aa3ab);
+  box-shadow: 0 6px 14px rgb(0 0 0 / 0.4);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.pv-trowel.pv-on { opacity: 1; }
+
+.pv-laidTile {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+  opacity: 0;
+  transform: translateY(-14px) scale(1.15);
+  transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pv-laidTile.pv-on { opacity: 1; transform: none; }
+
+.pv-spacer {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  background:
+    linear-gradient(var(--brand-gold), var(--brand-gold)) center / 12px 3px no-repeat,
+    linear-gradient(var(--brand-gold), var(--brand-gold)) center / 3px 12px no-repeat;
+  opacity: 0;
+  transform: scale(0.3);
+  transition: opacity 0.25s, transform 0.25s;
+}
+
+.pv-spacer.pv-on { opacity: 1; transform: none; }
+
+.pv-stringLine {
+  position: absolute;
+  left: -12px;
+  right: -12px;
+  height: 2px;
+  margin-top: -1px;
+  background: repeating-linear-gradient(90deg, #e9c46a 0 8px, transparent 8px 12px);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.7s ease;
+}
+
+.pv-stringLine.pv-on { transform: none; }
+
+.pv-level {
+  position: absolute;
+  left: 10px;
+  top: -52px;
+  width: 220px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: linear-gradient(#e2b950, #c5a052);
+  box-shadow: 0 8px 18px rgb(0 0 0 / 0.4);
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+
+.pv-level.pv-on { opacity: 1; }
+
+.pv-vial {
+  position: relative;
+  width: 56px;
+  height: 16px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #1c252d;
+  border-radius: 8px;
+  background: #d9f99d;
+}
+
+.pv-vial::before,
+.pv-vial::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  width: 1.5px;
+  background: #1c252d;
+}
+
+.pv-vial::before { left: 18px; }
+.pv-vial::after { right: 18px; }
+
+.pv-vial i {
+  width: 12px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.pv-photoCard {
+  position: absolute;
+  right: 22px;
+  top: 40px;
+  width: 170px;
+  height: 128px;
+  overflow: hidden;
+  border: 6px solid var(--brand-ivory);
+  border-radius: 6px;
+  box-shadow: 0 16px 30px rgb(0 0 0 / 0.4);
+  opacity: 0;
+  transform: rotate(6deg) translateY(10px);
+  transition: opacity 0.5s, transform 0.5s;
+}
+
+.pv-photoCard.pv-on { opacity: 1; transform: rotate(3deg); }
+
+.pv-checks {
+  position: absolute;
+  right: 22px;
+  top: 214px;
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pv-checks li,
+.pv-checklist li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--brand-mist);
+  transition: color 0.3s;
+}
+
+.pv-checks li span,
+.pv-checklist li span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid rgb(197 160 82 / 0.5);
+  border-radius: 50%;
+  color: transparent;
+  font-size: 12px;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.pv-checks li.pv-on,
+.pv-checklist li.pv-on { color: var(--brand-ivory); }
+
+.pv-checks li.pv-on span,
+.pv-checklist li.pv-on span {
+  background: var(--brand-gold);
+  color: var(--brand-charcoal);
+  transform: scale(1.1);
+}
+
+/* ---------- 5. finishing ---------- */
+
+.pv-finish {
+  position: absolute;
+  inset: 0;
+  color: var(--brand-ivory);
+}
+
+.pv-finishFloor {
+  position: absolute;
+  left: 28px;
+  top: 96px;
+  display: grid;
+  grid-template-columns: repeat(5, 58px);
+  gap: 6px;
+  padding: 6px;
+  overflow: hidden;
+  background: #39434c;
+  transition: background-color 2s ease;
+}
+
+.pv-finishFloor.pv-grouted { background: #ddd5c6; }
+
+/* edge trim draws around the floor */
+.pv-finishFloor::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 3px solid var(--brand-gold);
+  clip-path: inset(0 100% 100% 0);
+  transition: clip-path 0.9s ease;
+  pointer-events: none;
+}
+
+.pv-finishFloor.pv-edged::after { clip-path: inset(0); }
+
+.pv-finishTile {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  overflow: hidden;
+}
+
+.pv-float {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 74px;
+  height: 34px;
+  border-radius: 8px;
+  background: linear-gradient(#f1ede4, #c9c1b2);
+  box-shadow: 0 8px 16px rgb(0 0 0 / 0.35);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.pv-float.pv-on {
+  opacity: 1;
+  animation: pv-floatSweep 2.2s ease-in-out both;
+}
+
+@keyframes pv-floatSweep {
+  0% { transform: translate(10px, 20px) rotate(-8deg); }
+  25% { transform: translate(250px, 70px) rotate(6deg); }
+  50% { transform: translate(20px, 130px) rotate(-6deg); }
+  75% { transform: translate(250px, 190px) rotate(8deg); }
+  100% { transform: translate(120px, 230px) rotate(0deg); }
+}
+
+.pv-shine {
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(115deg, transparent 40%, rgb(255 255 255 / 0.55) 50%, transparent 60%);
+  transform: translateX(-100%);
+  pointer-events: none;
+}
+
+.pv-shine.pv-on { animation: pv-shineSweep 1.4s ease-in-out both; }
+
+@keyframes pv-shineSweep {
+  to { transform: translateX(100%); }
+}
+
+.pv-checklist {
+  position: absolute;
+  right: 22px;
+  top: 110px;
+  width: 164px;
+  padding: 16px;
+  border: 1px solid rgb(197 160 82 / 0.35);
+  border-radius: 12px;
+  background: rgb(28 37 45 / 0.7);
+  transition: border-color 0.4s, box-shadow 0.4s;
+}
+
+.pv-checklist.pv-done {
+  border-color: var(--brand-gold);
+  box-shadow: 0 0 0 4px rgb(197 160 82 / 0.15);
+}
+
+.pv-checklist b {
+  display: block;
+  margin-bottom: 12px;
+  font-family: var(--font-display);
+  font-size: 19px;
+  color: var(--brand-ivory);
+}
+
+.pv-checklist ul {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pv-typing i,
+  .pv-progress,
+  .pv-tileTexture,
+  .pv-float.pv-on,
+  .pv-shine.pv-on {
+    animation: none;
+  }
+}
