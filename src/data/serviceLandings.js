@@ -1078,7 +1078,7 @@ export const serviceLandings = {
     seo: {
       title: { en: "House Construction & Finishing in Karachi", ur: "کراچی میں گھر کی تعمیر اور فنشنگ" },
       description: {
-        en: "House construction and finishing in Karachi: brick masonry (chonai), wall plastering, tile and marble installation, planned so each stage is ready for the next.",
+        en: "House construction and finishing in Karachi: brick masonry, plastering, tiles and marble, planned so each stage is ready for the next.",
         ur: "کراچی میں گھر کی تعمیر اور فنشنگ: اینٹوں کی چنائی، دیواروں کا پلستر، ٹائل اور ماربل کی تنصیب، اس ترتیب سے کہ ہر مرحلہ اگلے کے لیے تیار ہو۔",
       },
     },

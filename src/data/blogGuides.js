@@ -298,7 +298,7 @@ export const guidePosts = [
     title: { en: "Tile & Marble Quantity Calculator: How Much to Order", ur: "ٹائل اور ماربل مقدار کیلکولیٹر: کتنا منگوائیں" },
     seoTitle: { en: "Marble & Tile Calculator: Square Feet, Quantity and Cost", ur: "ماربل اور ٹائل کیلکولیٹر: مربع فٹ اور مقدار کا آسان حساب" },
     excerpt: {
-      en: "Free marble and tile calculator: work out square feet from feet, inches or metres, how many tiles or how much marble to order with wastage, and the cost from your own rate.",
+      en: "Free marble and tile calculator: get square feet from feet, inches or metres, and how many tiles or how much marble to order with wastage.",
       ur: "مفت کیلکولیٹر: فٹ، انچ یا میٹر سے مربع فٹ نکالیں، اور جانیں کہ ضیاع سمیت کتنی ٹائلیں یا کتنے مربع فٹ ماربل منگوانا ہے۔ آسان مثالوں کے ساتھ۔",
     },
     content: {
@@ -1107,6 +1107,16 @@ export const guidePosts = [
         },
         { h2: "Car porch" },
         { p: "Choose thick, strong tiles made for outdoor or vehicle use, with a textured finish. Thin wall tiles and polished marble are not suitable. Every tile needs a full bed underneath, because a car's weight quickly cracks a tile with a hollow gap under it; see [hollow-sounding tiles](/blog/hollow-tiles-causes-and-repair). The floor also needs a slope so water runs off." },
+        { h3: "Choosing heavy-duty tiles for a car porch" },
+        {
+          ul: [
+            "Ask for tiles sold for outdoor or parking use. Full-body (through-body) porcelain or vitrified tiles have the same colour all the way through, so chips show less.",
+            "Thickness matters: thin indoor floor tiles can crack under a car's weight. Outdoor porcelain pavers around 20 mm thick are made for this kind of load; for thinner tiles, check with the supplier that they are meant for vehicles.",
+            "Choose a textured or matt anti-skid finish. Some makers state a slip rating, such as R11, which is worth asking about.",
+            "The base matters as much as the tile: a solid concrete base and a full bed of adhesive under every tile, with no hollow spots.",
+          ],
+        },
+        { p: "See our [tile installation](/services/tile-installation) service for how we set out and fix floor tiles." },
         { h2: "Terrace and balcony" },
         { p: "Matt or textured outdoor tiles keep their grip when wet, and lighter colours stay cooler in the sun. If there are rooms below, the waterproofing under the tiles matters as much as the tiles themselves. Leave movement gaps around the edges of larger areas." },
         { h2: "Rooftop" },
@@ -1129,6 +1139,16 @@ export const guidePosts = [
         },
         { h2: "کار پورچ" },
         { p: "باہر یا گاڑیوں کے لیے بنی موٹی اور مضبوط ٹائلیں کھردرے فنش کے ساتھ چنیں۔ پتلی دیواری ٹائلیں اور پالش شدہ ماربل موزوں نہیں۔ ہر ٹائل کے نیچے پورا مسالہ ضروری ہے، کیونکہ گاڑی کا وزن نیچے سے کھوکھلی ٹائل کو جلد توڑ دیتا ہے؛ [کھوکھلی آواز والی ٹائلیں](/blog/hollow-tiles-causes-and-repair) دیکھیں۔ فرش میں ڈھلوان بھی ضروری ہے تاکہ پانی بہہ جائے۔" },
+        { h3: "کار پورچ کے لیے ہیوی ڈیوٹی ٹائلیں کیسے چنیں" },
+        {
+          ul: [
+            "ایسی ٹائلیں مانگیں جو باہر یا پارکنگ کے لیے بکتی ہوں۔ فُل باڈی پورسلین یا وٹریفائیڈ ٹائلوں کا رنگ اندر تک ایک جیسا ہوتا ہے، اس لیے کنارہ ٹوٹنے پر کم نظر آتا ہے۔",
+            "موٹائی اہم ہے: اندر کی پتلی فرشی ٹائلیں گاڑی کے وزن سے ٹوٹ سکتی ہیں۔ تقریباً 20 ملی میٹر موٹے آؤٹ ڈور پورسلین پیورز اسی طرح کے وزن کے لیے بنتے ہیں؛ پتلی ٹائلوں کے لیے دکاندار سے تصدیق کریں کہ وہ گاڑیوں کے لیے ہیں۔",
+            "کھردرا یا میٹ اینٹی اسکڈ فنش چنیں۔ کچھ کمپنیاں پھسلن کی ریٹنگ (جیسے R11) لکھتی ہیں، اس کے بارے میں ضرور پوچھیں۔",
+            "بنیاد اتنی ہی اہم ہے جتنی ٹائل: مضبوط کنکریٹ کی بنیاد، اور ہر ٹائل کے نیچے پورا مسالہ، بغیر کسی کھوکھلی جگہ کے۔",
+          ],
+        },
+        { p: "فرش کی ٹائلیں ہم کیسے ترتیب دے کر لگاتے ہیں، یہ ہماری [ٹائل کی تنصیب](/services/tile-installation) سروس میں دیکھیں۔" },
         { h2: "ٹیرس اور بالکونی" },
         { p: "باہر کی میٹ یا کھردری ٹائلیں گیلی ہو کر بھی گرفت رکھتی ہیں، اور ہلکے رنگ دھوپ میں ٹھنڈے رہتے ہیں۔ اگر نیچے کمرے ہوں تو ٹائلوں کے نیچے واٹر پروفنگ اتنی ہی اہم ہے جتنی خود ٹائلیں۔ بڑی جگہوں کے کناروں پر حرکت کی گنجائش چھوڑیں۔" },
         { h2: "چھت" },
@@ -1291,6 +1311,19 @@ export const guidePosts = [
         },
         { h2: "Joint width" },
         { p: "The right joint width depends on the tile size and its edges. Tiles with straight, machine-cut edges allow narrow joints; handmade or uneven tiles need wider ones. Spacers keep the joints the same width across the floor." },
+        { h2: "Marble gum vs epoxy grout" },
+        { p: "In Pakistan, \"marble gum\" usually means a two-part polyester resin used by marble fixers. It is mixed with a small amount of hardener, often tinted to match the stone, and pressed into marble joints, chips and small cracks. It sets quickly and can then be ground and polished with the marble, so the joint blends into a polished floor." },
+        { p: "Epoxy grout is a different product: a resin grout made for the joints between tiles. It resists water and stains very well, which is why it suits showers, kitchens and wudu areas." },
+        {
+          ul: [
+            "Marble floors that will be ground and polished: marble gum is commonly used for the joints, chips and small repairs.",
+            "Ceramic and porcelain tiles, especially in wet areas: epoxy grout, or a good cement grout, is made for these joints.",
+            "Light-coloured marble: polyester resin can darken or yellow on some light stones, so test the colour on a spare piece first.",
+            "Neither is a structural glue: both fill and seal joints and small defects, but a loose or hollow tile needs re-fixing, not just filling.",
+            "Mixing ratios and working times differ between brands, so follow the label.",
+          ],
+        },
+        { p: "For marble floors, see [how to maintain marble flooring](/blog/how-to-maintain-marble-flooring) and our [marble polishing and restoration](/services/marble-polishing-and-restoration) service." },
         { h2: "Common grout problems" },
         {
           ul: [
@@ -1327,6 +1360,19 @@ export const guidePosts = [
         },
         { h2: "جوڑ کی چوڑائی" },
         { p: "جوڑ کی درست چوڑائی ٹائل کے سائز اور کناروں پر منحصر ہے۔ سیدھے، مشین سے کٹے کناروں والی ٹائلوں میں تنگ جوڑ ممکن ہیں؛ ہاتھ سے بنی یا ناہموار ٹائلوں کو چوڑے جوڑ چاہییں۔ اسپیسرز پورے فرش میں جوڑ یکساں رکھتے ہیں۔" },
+        { h2: "ماربل گم یا ایپوکسی گراؤٹ؟" },
+        { p: "پاکستان میں \"ماربل گم\" عموماً پولی ایسٹر ریزن کو کہتے ہیں جو ماربل لگانے والے کاریگر استعمال کرتے ہیں۔ اس میں تھوڑا سا ہارڈنر ملایا جاتا ہے، اکثر پتھر کے رنگ سے ملانے کے لیے رنگ بھی ڈالا جاتا ہے، اور اسے ماربل کے جوڑوں، ٹوٹے کناروں اور باریک دراڑوں میں بھرا جاتا ہے۔ یہ جلد جم جاتا ہے اور پھر ماربل کے ساتھ گھسائی اور پالش ہو جاتا ہے، اس لیے پالش شدہ فرش میں جوڑ تقریباً چھپ جاتا ہے۔" },
+        { p: "ایپوکسی گراؤٹ الگ چیز ہے: یہ ٹائلوں کے جوڑوں کے لیے بنا ریزن گراؤٹ ہے۔ یہ پانی اور داغ کو بہت اچھی طرح روکتا ہے، اسی لیے شاور، کچن اور وضو کی جگہ کے لیے موزوں ہے۔" },
+        {
+          ul: [
+            "ماربل کا فرش جس کی گھسائی اور پالش ہونی ہو: جوڑوں، ٹوٹے کناروں اور چھوٹی مرمت کے لیے عموماً ماربل گم استعمال ہوتا ہے۔",
+            "سیرامک اور پورسلین ٹائلیں، خاص طور پر گیلی جگہوں پر: ان کے جوڑوں کے لیے ایپوکسی گراؤٹ یا اچھا سیمنٹ گراؤٹ بنا ہے۔",
+            "ہلکے رنگ کا ماربل: پولی ایسٹر ریزن کچھ ہلکے پتھروں پر گہرا یا پیلا پڑ سکتا ہے، اس لیے پہلے کسی فالتو ٹکڑے پر رنگ آزما لیں۔",
+            "دونوں میں سے کوئی بھی ڈھانچے کو جوڑنے والا گوند نہیں: یہ جوڑ اور چھوٹے نقص بھرتے ہیں، مگر ڈھیلی یا کھوکھلی ٹائل کو دوبارہ لگانا پڑتا ہے، صرف بھرنا کافی نہیں۔",
+            "ہر برانڈ کا ملانے کا تناسب اور جمنے کا وقت الگ ہوتا ہے، اس لیے ڈبے پر لکھی ہدایت پر عمل کریں۔",
+          ],
+        },
+        { p: "ماربل کے فرش کے لیے [ماربل فرش کی دیکھ بھال](/blog/how-to-maintain-marble-flooring) اور ہماری [ماربل پالش اور بحالی](/services/marble-polishing-and-restoration) سروس دیکھیں۔" },
         { h2: "گراؤٹ کے عام مسائل" },
         {
           ul: [
