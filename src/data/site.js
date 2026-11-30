@@ -31,6 +31,7 @@ export const site = {
   ],
   foundingYear: null,
   socialProfiles: ["https://www.facebook.com/profile.php?id=61595722965428"],
+  instagramProfiles: ["https://www.instagram.com/nadeemmarbles?utm_source=qr&jplx=eXl6d2RnaHBueGJo"],
   // Google Business Profile (owner-supplied link) and its map pin, as Google Maps shows it.
   googleBusiness: {
     shareUrl: "https://maps.app.goo.gl/sVjQrGdRx7nybseh7",
