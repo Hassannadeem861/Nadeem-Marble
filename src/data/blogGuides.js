@@ -1879,7 +1879,7 @@ export const guidePosts = [
           ],
         },
         { h2: "Bringing it together" },
-        { p: "You do not need to be a builder to follow this sequence. Keep one approved plan on site, check each stage before the next begins and settle tile and marble choices early. Nadeem Marbles handles [brick masonry](/services/brick-masonry), [wall plastering](/services/wall-plastering), tiles and marble, and can plan these stages together under [house construction and finishing](/services/house-construction-and-finishing). [Contact us](/contact) to discuss your house in Karachi." },
+        { p: "You do not need to be a builder to follow this sequence. Keep one approved plan on site, check each stage before the next begins and settle tile and marble choices early. Nadeem Marbles handles [brick masonry](/services/brick-masonry), [wall plastering](/services/wall-plastering), tiles and marble, and can plan these stages together under [house construction and finishing](/services/house-construction-and-finishing). [Contact us](/contact) to discuss your house in Karachi, or read what affects [brickwork and plaster cost](/blog/brickwork-and-plaster-cost-karachi)." },
       ],
       ur: [
         { p: "مکمل گھر کے زیادہ تر مسائل کسی پچھلے مرحلے سے جڑے ہوتے ہیں۔ ٹیڑھی دیوار پلستر کو موٹا کر دیتی ہے، ناہموار پلستر پر ٹائل لگانا مشکل ہوتا ہے، اور غیر ہموار فرش کی بنیاد برسوں ماربل میں نظر آتی ہے۔ کام کی ترتیب اور ہر مرحلہ اگلے کو کیا دیتا ہے، یہ سمجھ لیں تو مسائل اسی وقت پکڑے جا سکتے ہیں جب ان کا حل سستا ہو۔" },
@@ -1906,7 +1906,7 @@ export const guidePosts = [
           ],
         },
         { h2: "خلاصہ" },
-        { p: "یہ ترتیب سمجھنے کے لیے مستری ہونا ضروری نہیں۔ سائٹ پر ایک منظور شدہ نقشہ رکھیں، اگلا مرحلہ شروع ہونے سے پہلے پچھلا چیک کریں، اور ٹائل اور ماربل کا انتخاب جلد کر لیں۔ ندیم ماربلز [اینٹوں کی چنائی](/services/brick-masonry)، [دیواروں کا پلستر](/services/wall-plastering)، ٹائل اور ماربل کا کام کرتا ہے، اور [گھر کی تعمیر اور فنشنگ](/services/house-construction-and-finishing) کے تحت ان مراحل کی ایک ساتھ منصوبہ بندی کر سکتا ہے۔ کراچی میں اپنے گھر کے بارے میں بات کرنے کے لیے [ہم سے رابطہ کریں](/contact)۔" },
+        { p: "یہ ترتیب سمجھنے کے لیے مستری ہونا ضروری نہیں۔ سائٹ پر ایک منظور شدہ نقشہ رکھیں، اگلا مرحلہ شروع ہونے سے پہلے پچھلا چیک کریں، اور ٹائل اور ماربل کا انتخاب جلد کر لیں۔ ندیم ماربلز [اینٹوں کی چنائی](/services/brick-masonry)، [دیواروں کا پلستر](/services/wall-plastering)، ٹائل اور ماربل کا کام کرتا ہے، اور [گھر کی تعمیر اور فنشنگ](/services/house-construction-and-finishing) کے تحت ان مراحل کی ایک ساتھ منصوبہ بندی کر سکتا ہے۔ کراچی میں اپنے گھر کے بارے میں بات کرنے کے لیے [ہم سے رابطہ کریں](/contact)، یا [چنائی اور پلستر کی لاگت](/blog/brickwork-and-plaster-cost-karachi) کے بارے میں پڑھیں۔" },
       ],
     },
   },
@@ -1958,7 +1958,7 @@ export const guidePosts = [
         { h2: "Plaster under tiles and marble" },
         { p: "Where walls will be tiled or clad in marble, flatness matters more than a smooth finish, because tiles show every wave along their edges. Telling the plasterer which walls will be tiled helps them finish each wall for its final use. Our [hollow tiles guide](/blog/hollow-tiles-causes-and-repair) explains how a poor base causes problems later." },
         { h2: "Summary" },
-        { p: "Good plaster comes from a clean, wet wall, level guides, steady finishing and proper curing, and from doing it at the right point in the build. Nadeem Marbles provides [wall plastering](/services/wall-plastering) and [brick masonry](/services/brick-masonry) in Karachi, along with tile and marble work. [Send us details or photos](/contact) of your walls to discuss the job." },
+        { p: "Good plaster comes from a clean, wet wall, level guides, steady finishing and proper curing, and from doing it at the right point in the build. Nadeem Marbles provides [wall plastering](/services/wall-plastering) and [brick masonry](/services/brick-masonry) in Karachi, along with tile and marble work. [Send us details or photos](/contact) of your walls to discuss the job. For what affects the price, see [brickwork and plaster cost in Karachi](/blog/brickwork-and-plaster-cost-karachi)." },
       ],
       ur: [
         { p: "پلستر سیمنٹ کی وہ تہہ ہے جو اینٹ یا بلاک کی دیواروں پر لگائی جاتی ہے۔ یہ چنائی کے خلا بند کرتی ہے، اسے موسم سے بچاتی ہے اور رنگ، ٹائل یا ماربل کے لیے ہموار سطح دیتی ہے۔ اچھا پلستر نظر میں نہیں آتا؛ خراب پلستر دراڑوں، کھوکھلے حصوں اور روشنی پڑنے پر لہردار دیواروں کی صورت میں سامنے آتا ہے۔" },
@@ -1988,7 +1988,7 @@ export const guidePosts = [
         { h2: "ٹائل اور ماربل کے نیچے پلستر" },
         { p: "جن دیواروں پر ٹائل یا ماربل لگنا ہو وہاں چکنے فنش سے زیادہ ہموار ہونا اہم ہے، کیونکہ ٹائل کے کنارے ہر لہر دکھاتے ہیں۔ پلستر کرنے والے کو بتا دیں کہ کن دیواروں پر ٹائل لگے گی تاکہ وہ ہر دیوار اس کے استعمال کے مطابق فنش کرے۔ کمزور بنیاد بعد میں کیا مسائل پیدا کرتی ہے، یہ [کھوکھلی ٹائلوں کی گائیڈ](/blog/hollow-tiles-causes-and-repair) میں دیکھیں۔" },
         { h2: "خلاصہ" },
-        { p: "اچھا پلستر صاف اور گیلی دیوار، لیول کے نشان، برابر فنشنگ اور درست ترائی سے بنتا ہے، اور تعمیر کے صحیح مرحلے پر کرنے سے۔ ندیم ماربلز کراچی میں [دیواروں کا پلستر](/services/wall-plastering) اور [اینٹوں کی چنائی](/services/brick-masonry) کے ساتھ ٹائل اور ماربل کا کام بھی کرتا ہے۔ کام پر بات کرنے کے لیے اپنی دیواروں کی [تفصیل یا تصاویر بھیجیں](/contact)۔" },
+        { p: "اچھا پلستر صاف اور گیلی دیوار، لیول کے نشان، برابر فنشنگ اور درست ترائی سے بنتا ہے، اور تعمیر کے صحیح مرحلے پر کرنے سے۔ ندیم ماربلز کراچی میں [دیواروں کا پلستر](/services/wall-plastering) اور [اینٹوں کی چنائی](/services/brick-masonry) کے ساتھ ٹائل اور ماربل کا کام بھی کرتا ہے۔ کام پر بات کرنے کے لیے اپنی دیواروں کی [تفصیل یا تصاویر بھیجیں](/contact)۔ لاگت کس چیز سے بدلتی ہے، یہ [کراچی میں چنائی اور پلستر کی لاگت](/blog/brickwork-and-plaster-cost-karachi) میں دیکھیں۔" },
       ],
     },
   },
@@ -2069,6 +2069,146 @@ export const guidePosts = [
         { p: "ملتے جلتے قدموں اور متضاد کنارے یا بارڈر سے ڈیزائن کو سیڑھیوں تک لے جائیں، مگر جہاں پاؤں گیلے ہو سکتے ہوں وہاں ہونڈ یا کھردرا فنش رکھیں۔ گرفت اور فنش کے لیے [سیڑھیوں کے لیے بہترین ماربل](/blog/best-marble-for-stairs-pakistan) اور [کار پورچ اور ٹیرس کے فرش](/blog/porch-terrace-roof-tiles) والی گائیڈز دیکھیں۔" },
         { h2: "لگنے سے پہلے ڈیزائن دیکھیں" },
         { p: "جو ڈیزائن نمونے میں اچھا لگے وہ پورے کمرے میں بھاری لگ سکتا ہے۔ ندیم ماربلز [سطح کے ڈیزائن](/services/surface-design) کے ذریعے بارڈر، لائنیں اور انلے کی منصوبہ بندی کر سکتا ہے اور پتھر کٹنے سے پہلے فرش [2D/3D](/services/2d-3d-surface-modelling) میں دکھا سکتا ہے۔ آپ ہمارے [روم ویژولائزر](/room-visualizer) میں فنش آزما سکتے ہیں، یا کراچی میں اپنے گھر کے ڈیزائن پر بات کرنے کے لیے [کمرے کا سائز بھیجیں](/contact)۔" },
+      ],
+    },
+  },
+
+  // Brickwork and plaster cost factors (December 2026), from Pakistan
+  // autocomplete demand such as "brick work rate per sq ft", "plaster rate in
+  // pakistan" and "boundary wall cost per running feet". No rates are given.
+  {
+    slug: "brickwork-and-plaster-cost-karachi",
+    category: "planning",
+    published: "2026-12-05",
+    readingMinutes: 7,
+    cover: "brickMasonry",
+    relatedServices: ["brick-masonry", "wall-plastering", "house-construction-and-finishing"],
+    title: { en: "Brickwork and Plaster Cost in Karachi: What You Pay For", ur: "کراچی میں چنائی اور پلستر کی لاگت: کس چیز کے پیسے لگتے ہیں" },
+    seoTitle: { en: "Brickwork and Plaster Cost in Karachi: What You Pay For", ur: "چنائی اور پلستر کی لاگت: کس چیز کے پیسے لگتے ہیں" },
+    excerpt: {
+      en: "How brick masonry, boundary walls and plaster are measured and priced in Karachi, what changes the cost, and how to compare two quotations.",
+      ur: "کراچی میں چنائی، باؤنڈری وال اور پلستر کیسے ناپے اور قیمت میں لگائے جاتے ہیں، لاگت کس چیز سے بدلتی ہے، اور دو کوٹیشن کا موازنہ کیسے کریں۔",
+    },
+    content: {
+      en: [
+        { p: "Brickwork and plaster quotes in Karachi can look very different for the same house, mostly because contractors measure the work in different units and include different things. This guide explains how the work is measured, what changes the cost and how to compare quotes. It does not give rates: they change with material prices and the site, so get a current quote for your own job." },
+        { h2: "How the work is measured" },
+        {
+          table: {
+            head: ["Work", "Usual unit", "Notes"],
+            rows: [
+              ["Brick walls", "Square feet of wall, or cubic feet", "Thicker walls are often priced by volume"],
+              ["Boundary wall", "Running feet (length)", "Check the height and thickness included"],
+              ["Plaster", "Square feet of surface", "Each side of a wall is counted separately"],
+            ],
+          },
+        },
+        { p: "Always ask which unit a quote uses. A rate per square foot and a rate per cubic foot cannot be compared directly." },
+        { h2: "Labour only, or with material" },
+        { p: "Some quotes cover labour only, and you buy the bricks, cement and sand. Others include material. Search results and quotes often mix the two, which is why rates for the same work can differ so much. A labour-only quote should say who arranges water, scaffolding and site clean-up." },
+        { h2: "What changes the cost of brickwork" },
+        {
+          ul: [
+            "Wall thickness: walls are commonly half a brick (about 4.5 inches) or one brick (about 9 inches) thick, and a thicker wall uses roughly twice the bricks and mortar.",
+            "Height: work above head height needs scaffolding and takes longer.",
+            "Openings and corners: many doors, windows and corners slow the work, even though the wall area drops.",
+            "Brick or block type: the material and its quality change the price and how straight the wall can be built.",
+            "Boundary walls: the length, height, gate openings and any pillars all count.",
+            "Site access: narrow streets and upper floors add carrying time.",
+          ],
+        },
+        { h2: "What changes the cost of plaster" },
+        {
+          ul: [
+            "Interior, exterior or ceiling: ceilings are plastered overhead and exterior walls need scaffolding, so both take more time than interior walls.",
+            "How straight the wall is: a crooked wall needs thicker plaster to bring it flat, which uses more material.",
+            "Thickness and number of coats agreed in the quote.",
+            "Repairs: cutting out loose or hollow old plaster before re-plastering adds work.",
+            "Curing: someone has to keep new plaster damp for the advised period.",
+          ],
+        },
+        { h2: "Worked example: quantities only" },
+        {
+          ul: [
+            "Boundary wall: 40 ft long x 6 ft high = 240 sq ft on each face",
+            "Brickwork in a 9 inch wall: 240 sq ft x 0.75 ft = 180 cubic feet",
+            "Plaster on both faces: 240 x 2 = 480 sq ft (add the top of the wall if it is plastered)",
+            "Multiply each quantity by the rate per unit from your quote to see the total",
+          ],
+        },
+        { p: "Our [tile and marble calculator](/blog/calculate-tiles-and-marble-quantity) explains how to work out areas from feet and inches." },
+        { h2: "How to compare two quotations" },
+        {
+          ul: [
+            "Same unit (sq ft, cubic ft or running ft) and the same wall thickness",
+            "Labour only or with material, and which material",
+            "Whether scaffolding, water, curing and debris removal are included",
+            "For plaster: which surfaces (interior, exterior, ceiling) and how many coats",
+            "For boundary walls: height, gate openings and pillars",
+          ],
+        },
+        { h2: "Getting a quote" },
+        { p: "Nadeem Marbles builds [brick walls and boundary walls](/services/brick-masonry) and does [wall and ceiling plastering](/services/wall-plastering) in Karachi, as well as tiles and marble under [house construction and finishing](/services/house-construction-and-finishing). Read about the [order of work](/blog/house-construction-sequence-karachi) and the [plastering process](/blog/wall-plastering-guide), then [send us your plan or wall sizes](/contact) for a quote." },
+      ],
+      ur: [
+        { p: "کراچی میں ایک ہی گھر کے لیے چنائی اور پلستر کی کوٹیشنیں بہت مختلف ہو سکتی ہیں، زیادہ تر اس لیے کہ ٹھیکیدار کام کو الگ اکائیوں میں ناپتے ہیں اور ان میں الگ چیزیں شامل ہوتی ہیں۔ یہ گائیڈ بتاتی ہے کہ کام کیسے ناپا جاتا ہے، لاگت کس چیز سے بدلتی ہے اور کوٹیشن کا موازنہ کیسے کریں۔ اس میں ریٹ نہیں دیے گئے: یہ مٹیریل کی قیمت اور سائٹ کے ساتھ بدلتے ہیں، اس لیے اپنے کام کی تازہ کوٹیشن لیں۔" },
+        { h2: "کام کیسے ناپا جاتا ہے" },
+        {
+          table: {
+            head: ["کام", "عام اکائی", "نوٹ"],
+            rows: [
+              ["اینٹوں کی دیواریں", "دیوار کے مربع فٹ، یا کیوبک فٹ", "موٹی دیواریں اکثر حجم کے حساب سے لگتی ہیں"],
+              ["باؤنڈری وال", "رننگ فٹ (لمبائی)", "شامل اونچائی اور موٹائی دیکھیں"],
+              ["پلستر", "سطح کے مربع فٹ", "دیوار کی ہر طرف الگ گنی جاتی ہے"],
+            ],
+          },
+        },
+        { p: "ہمیشہ پوچھیں کہ کوٹیشن کس اکائی میں ہے۔ فی مربع فٹ اور فی کیوبک فٹ ریٹ کا سیدھا موازنہ نہیں ہو سکتا۔" },
+        { h2: "صرف مزدوری یا مٹیریل سمیت" },
+        { p: "کچھ کوٹیشن صرف مزدوری کی ہوتی ہیں اور اینٹ، سیمنٹ اور ریت آپ خود خریدتے ہیں۔ کچھ میں مٹیریل شامل ہوتا ہے۔ سرچ اور کوٹیشن میں دونوں اکثر مل جاتے ہیں، اسی لیے ایک ہی کام کے ریٹ میں اتنا فرق نظر آتا ہے۔ صرف مزدوری کی کوٹیشن میں یہ بھی لکھا ہو کہ پانی، پاڑ (اسکیفولڈنگ) اور صفائی کس کے ذمے ہے۔" },
+        { h2: "چنائی کی لاگت کس چیز سے بدلتی ہے" },
+        {
+          ul: [
+            "دیوار کی موٹائی: دیواریں عموماً آدھی اینٹ (تقریباً 4.5 انچ) یا ایک اینٹ (تقریباً 9 انچ) موٹی ہوتی ہیں، اور موٹی دیوار میں تقریباً دگنی اینٹیں اور مسالہ لگتا ہے۔",
+            "اونچائی: سر سے اوپر کے کام کے لیے پاڑ چاہیے اور وقت زیادہ لگتا ہے۔",
+            "دروازے، کھڑکیاں اور کونے: زیادہ کھلی جگہیں اور کونے کام سست کرتے ہیں، چاہے دیوار کا رقبہ کم ہو جائے۔",
+            "اینٹ یا بلاک کی قسم: مٹیریل اور اس کا معیار قیمت پر بھی اثر ڈالتا ہے اور اس پر بھی کہ دیوار کتنی سیدھی بن سکتی ہے۔",
+            "باؤنڈری وال: لمبائی، اونچائی، گیٹ کی جگہیں اور ستون، سب کا حساب ہوتا ہے۔",
+            "سائٹ تک رسائی: تنگ گلیاں اور اوپر کی منزلیں سامان پہنچانے کا وقت بڑھاتی ہیں۔",
+          ],
+        },
+        { h2: "پلستر کی لاگت کس چیز سے بدلتی ہے" },
+        {
+          ul: [
+            "اندرونی، بیرونی یا چھت: چھت کا پلستر سر کے اوپر ہوتا ہے اور بیرونی دیوار کے لیے پاڑ چاہیے، اس لیے دونوں اندرونی دیوار سے زیادہ وقت لیتے ہیں۔",
+            "دیوار کتنی سیدھی ہے: ٹیڑھی دیوار کو ہموار کرنے کے لیے موٹا پلستر اور زیادہ مٹیریل لگتا ہے۔",
+            "کوٹیشن میں طے شدہ موٹائی اور تہوں کی تعداد۔",
+            "مرمت: نئے پلستر سے پہلے ڈھیلا یا کھوکھلا پرانا پلستر کاٹنا اضافی کام ہے۔",
+            "ترائی: نئے پلستر کو بتائی گئی مدت تک نم رکھنا کسی کی ذمہ داری ہونی چاہیے۔",
+          ],
+        },
+        { h2: "مثال: صرف مقدار" },
+        {
+          ul: [
+            "باؤنڈری وال: 40 فٹ لمبی x 6 فٹ اونچی = ہر طرف 240 مربع فٹ",
+            "9 انچ دیوار میں چنائی: 240 مربع فٹ x 0.75 فٹ = 180 کیوبک فٹ",
+            "دونوں طرف پلستر: 240 x 2 = 480 مربع فٹ (اگر دیوار کے اوپر بھی پلستر ہو تو وہ شامل کریں)",
+            "ہر مقدار کو اپنی کوٹیشن کے فی اکائی ریٹ سے ضرب دیں تو کل رقم معلوم ہوگی",
+          ],
+        },
+        { p: "فٹ اور انچ سے رقبہ نکالنے کا طریقہ ہمارے [ٹائل اور ماربل کیلکولیٹر](/blog/calculate-tiles-and-marble-quantity) میں ہے۔" },
+        { h2: "دو کوٹیشن کا موازنہ کیسے کریں" },
+        {
+          ul: [
+            "ایک ہی اکائی (مربع فٹ، کیوبک فٹ یا رننگ فٹ) اور دیوار کی ایک ہی موٹائی",
+            "صرف مزدوری یا مٹیریل سمیت، اور کون سا مٹیریل",
+            "پاڑ، پانی، ترائی اور ملبہ اٹھانا شامل ہے یا نہیں",
+            "پلستر کے لیے: کون سی سطحیں (اندرونی، بیرونی، چھت) اور کتنی تہیں",
+            "باؤنڈری وال کے لیے: اونچائی، گیٹ کی جگہیں اور ستون",
+          ],
+        },
+        { h2: "کوٹیشن کیسے لیں" },
+        { p: "ندیم ماربلز کراچی میں [اینٹوں کی دیواریں اور باؤنڈری وال](/services/brick-masonry) بناتا ہے اور [دیوار اور چھت کا پلستر](/services/wall-plastering) کرتا ہے، ساتھ ہی [گھر کی تعمیر اور فنشنگ](/services/house-construction-and-finishing) کے تحت ٹائل اور ماربل کا کام بھی۔ [کام کی ترتیب](/blog/house-construction-sequence-karachi) اور [پلستر کا طریقہ](/blog/wall-plastering-guide) پڑھیں، پھر کوٹیشن کے لیے [اپنا نقشہ یا دیواروں کے ناپ بھیجیں](/contact)۔" },
       ],
     },
   },

@@ -407,22 +407,26 @@ export const services = [
     image: "brickMasonry",
     title: { en: "Brick Masonry (Chonai)", ur: "اینٹوں کی چنائی" },
     summary: {
-      en: "Brick walls for houses in Karachi, built to the plan, straight, level and ready for plaster.",
-      ur: "کراچی میں گھروں کے لیے اینٹوں کی دیواریں، نقشے کے مطابق، سیدھی، ہموار اور پلستر کے لیے تیار۔",
+      en: "Brick walls and boundary walls for houses in Karachi, built to the plan, straight, level and ready for plaster.",
+      ur: "کراچی میں گھروں کی اینٹوں کی دیواریں اور باؤنڈری وال، نقشے کے مطابق، سیدھی، ہموار اور پلستر کے لیے تیار۔",
     },
     body: {
       en: [
         "Brick masonry, or chonai, is the work of building walls from bricks bonded with mortar. It decides where every room, door and window sits, and how straight the walls are before any plaster, tile or marble goes on.",
         "A wall that leans or bows costs more later: plaster has to be built up thicker to hide it, and tiles and marble show every error along the edges. Good chonai keeps each course level, the joints even and the corners square, so the finishing trades have a true base to work from.",
+        "We build the inside and outside walls of a house, and boundary walls around the plot. A boundary wall faces sun and rain on both sides, so it needs the same care with line, level and joints as the walls of the house.",
       ],
       ur: [
         "اینٹوں کی چنائی کا مطلب ہے مسالے کی مدد سے اینٹیں جوڑ کر دیواریں کھڑی کرنا۔ اسی سے طے ہوتا ہے کہ ہر کمرہ، دروازہ اور کھڑکی کہاں ہوگی، اور پلستر، ٹائل یا ماربل سے پہلے دیواریں کتنی سیدھی ہیں۔",
         "ٹیڑھی یا ابھری ہوئی دیوار بعد میں مہنگی پڑتی ہے: اسے چھپانے کے لیے پلستر موٹا کرنا پڑتا ہے، اور ٹائل و ماربل کے کناروں پر ہر غلطی نظر آتی ہے۔ اچھی چنائی میں ہر ردّا ہموار، جوڑ برابر اور کونے سیدھے رہتے ہیں، تاکہ آگے کا کام درست بنیاد پر ہو۔",
+        "ہم گھر کی اندرونی اور بیرونی دیواریں، اور پلاٹ کے گرد باؤنڈری وال بناتے ہیں۔ باؤنڈری وال دونوں طرف سے دھوپ اور بارش جھیلتی ہے، اس لیے اس میں بھی گھر کی دیواروں جیسی سیدھ، لیول اور جوڑوں کی احتیاط چاہیے۔",
       ],
     },
     includes: {
       en: [
         "Marking out walls to the agreed plan",
+        "Internal and external house walls",
+        "Boundary wall construction around the plot",
         "Laying bricks in mortar, course by course",
         "Keeping courses level and walls plumb",
         "Leaving door and window openings as per the plan",
@@ -430,6 +434,8 @@ export const services = [
       ],
       ur: [
         "طے شدہ نقشے کے مطابق دیواروں کی نشان دہی",
+        "گھر کی اندرونی اور بیرونی دیواریں",
+        "پلاٹ کے گرد باؤنڈری وال کی تعمیر",
         "مسالے میں ردّا بہ ردّا اینٹوں کی چنائی",
         "ردّوں کو ہموار اور دیواروں کو سیدھا (پلمب) رکھنا",
         "نقشے کے مطابق دروازوں اور کھڑکیوں کی جگہ چھوڑنا",
@@ -442,33 +448,39 @@ export const services = [
     verified: true,
     icon: "PaintRoller",
     image: "wallPlastering",
-    title: { en: "Wall Plastering", ur: "دیواروں کا پلستر" },
+    title: { en: "Wall & Ceiling Plastering", ur: "دیوار اور چھت کا پلستر" },
     summary: {
-      en: "Cement plaster on brick and block walls, inside and out, finished flat and true for paint, tiles or marble.",
-      ur: "اینٹ اور بلاک کی دیواروں پر اندر اور باہر سیمنٹ کا پلستر، ہموار اور سیدھا، رنگ، ٹائل یا ماربل کے لیے تیار۔",
+      en: "Cement plaster for interior and exterior walls and ceilings, finished flat and true for paint, tiles or marble.",
+      ur: "اندرونی اور بیرونی دیواروں اور چھت پر سیمنٹ کا پلستر، ہموار اور سیدھا، رنگ، ٹائل یا ماربل کے لیے تیار۔",
     },
     body: {
       en: [
         "Plaster is the layer that turns a rough brick wall into a smooth, even surface. It protects the masonry and gives paint, tiles and marble a flat base to sit on.",
         "Most plaster problems, such as hollow patches, cracks and wavy walls, start with poor preparation or rushed work rather than the material itself. Wetting and cleaning the wall, setting level guides and finishing each section evenly matter as much as the mix.",
+        "We plaster interior walls, exterior walls and ceilings. Exterior plaster has to cope with sun, rain and Karachi's salty air, and ceiling plaster is applied overhead, so each gets its own preparation and finish.",
       ],
       ur: [
         "پلستر وہ تہہ ہے جو کھردری اینٹوں کی دیوار کو ہموار اور برابر سطح بنا دیتی ہے۔ یہ چنائی کی حفاظت کرتا ہے اور رنگ، ٹائل اور ماربل کو سیدھی بنیاد دیتا ہے۔",
         "پلستر کے زیادہ تر مسائل، جیسے کھوکھلے حصے، دراڑیں اور لہردار دیواریں، مٹیریل سے زیادہ کمزور تیاری یا جلد بازی سے پیدا ہوتے ہیں۔ دیوار کو صاف اور گیلا کرنا، لیول کے نشان لگانا اور ہر حصے کو برابر فنش کرنا اتنا ہی اہم ہے جتنا مسالہ۔",
+        "ہم اندرونی دیواروں، بیرونی دیواروں اور چھت کا پلستر کرتے ہیں۔ بیرونی پلستر کو دھوپ، بارش اور کراچی کی نمکین ہوا کا سامنا ہوتا ہے، اور چھت کا پلستر سر کے اوپر لگتا ہے، اس لیے ہر ایک کی تیاری اور فنش الگ ہوتی ہے۔",
       ],
     },
     includes: {
       en: [
         "Cleaning and wetting the wall before plaster",
         "Setting level guides so the wall finishes flat",
-        "Applying cement plaster to internal and external walls",
+        "Interior wall plaster",
+        "Exterior wall plaster",
+        "Ceiling plaster",
         "Finishing corners, edges and openings neatly",
         "Plastered walls ready for paint, tiles or marble",
       ],
       ur: [
         "پلستر سے پہلے دیوار کی صفائی اور اسے گیلا کرنا",
         "لیول کے نشان لگانا تاکہ دیوار سیدھی بنے",
-        "اندرونی اور بیرونی دیواروں پر سیمنٹ کا پلستر",
+        "اندرونی دیواروں کا پلستر",
+        "بیرونی دیواروں کا پلستر",
+        "چھت کا پلستر",
         "کونوں، کناروں اور کھلی جگہوں کی صاف فنشنگ",
         "رنگ، ٹائل یا ماربل کے لیے تیار پلستر شدہ دیواریں",
       ],
@@ -496,15 +508,15 @@ export const services = [
     },
     includes: {
       en: [
-        "Brick masonry (chonai) for walls",
-        "Internal and external wall plastering",
+        "Brick masonry (chonai) for house walls and boundary walls",
+        "Interior, exterior and ceiling plastering",
         "Floor and wall tile installation",
         "Marble installation for floors, stairs and walls",
         "Planning the stages so each one is ready for the next",
       ],
       ur: [
-        "دیواروں کے لیے اینٹوں کی چنائی",
-        "اندرونی اور بیرونی دیواروں کا پلستر",
+        "گھر کی دیواروں اور باؤنڈری وال کی چنائی",
+        "اندرونی، بیرونی دیواروں اور چھت کا پلستر",
         "فرش اور دیوار کی ٹائلوں کی تنصیب",
         "فرش، سیڑھیوں اور دیواروں پر ماربل کی تنصیب",
         "مراحل کی ترتیب تاکہ ہر کام اگلے کے لیے تیار ہو",

@@ -953,10 +953,10 @@ export const serviceLandings = {
   "brick-masonry": {
     process: false,
     seo: {
-      title: { en: "Brick Masonry (Chonai) Work in Karachi", ur: "کراچی میں اینٹوں کی چنائی کا کام" },
+      title: { en: "Brick Masonry & Boundary Wall Contractor in Karachi", ur: "کراچی میں اینٹوں کی چنائی اور باؤنڈری وال کا کام" },
       description: {
-        en: "Brick masonry (chonai) for houses in Karachi: walls marked out to the plan, laid level and plumb, with openings in the right place and ready for plaster.",
-        ur: "کراچی میں گھروں کے لیے اینٹوں کی چنائی: نقشے کے مطابق نشان دہی، ہموار اور سیدھی دیواریں، درست جگہ پر دروازے کھڑکیاں، اور پلستر کے لیے تیار۔",
+        en: "Brick masonry (chonai) and boundary wall construction in Karachi: walls built to plan, level and plumb, with openings in place and ready for plaster.",
+        ur: "کراچی میں اینٹوں کی چنائی اور باؤنڈری وال کی تعمیر: نقشے کے مطابق ہموار اور سیدھی دیواریں، درست جگہ پر دروازے کھڑکیاں، اور پلستر کے لیے تیار۔",
       },
     },
     problems: {
@@ -982,6 +982,7 @@ export const serviceLandings = {
         "Check wall straightness with a level or line as the courses go up, not only at the end.",
         "Fix the positions of electrical and plumbing chases early, so walls are not broken open later.",
         "Leave masonry to set properly before plaster begins.",
+        "For a boundary wall, confirm the plot boundary and the gate positions before the first course is laid.",
       ],
       ur: [
         "منظور شدہ نقشہ تیار رکھیں جس پر دیواروں کی جگہ اور دروازوں کھڑکیوں کے ناپ لکھے ہوں۔",
@@ -989,6 +990,7 @@ export const serviceLandings = {
         "دیوار کا سیدھا پن آخر میں نہیں، ردّے اوپر جاتے ہوئے لیول یا ڈوری سے چیک کرتے رہیں۔",
         "بجلی اور پانی کی لائنوں کی جگہیں پہلے طے کریں تاکہ بعد میں دیواریں نہ توڑنی پڑیں۔",
         "پلستر شروع کرنے سے پہلے چنائی کو اچھی طرح جمنے دیں۔",
+        "باؤنڈری وال کے لیے پہلا ردّا لگنے سے پہلے پلاٹ کی حد اور گیٹ کی جگہیں طے کر لیں۔",
       ],
     },
     faqs: [
@@ -1013,16 +1015,30 @@ export const serviceLandings = {
           ur: "جی ہاں۔ دیواروں کا پلستر ہمارے کام میں شامل ہے، اور دونوں کام ایک ساتھ ہونے سے دیواریں پلستر کو مدِنظر رکھ کر بنتی ہیں۔",
         },
       },
+      {
+        q: { en: "Do you build boundary walls?", ur: "کیا آپ باؤنڈری وال بناتے ہیں؟" },
+        a: {
+          en: "Yes. We build brick boundary walls around plots in Karachi, set out to the plot line with openings for gates, and can plaster them afterwards.",
+          ur: "جی ہاں۔ ہم کراچی میں پلاٹوں کے گرد اینٹوں کی باؤنڈری وال بناتے ہیں، پلاٹ کی حد کے مطابق اور گیٹ کی جگہ چھوڑ کر، اور بعد میں اس کا پلستر بھی کر سکتے ہیں۔",
+        },
+      },
+      {
+        q: { en: "What affects the cost of brickwork?", ur: "اینٹوں کی چنائی کی لاگت کس چیز پر منحصر ہے؟" },
+        a: {
+          en: "Mainly the wall area or length, the wall thickness, the height, the number of openings, the brick type and whether material is included. Rates change, so we quote after seeing the plan or the site.",
+          ur: "زیادہ تر دیوار کے رقبے یا لمبائی، موٹائی، اونچائی، دروازوں کھڑکیوں کی تعداد، اینٹ کی قسم اور اس بات پر کہ مٹیریل شامل ہے یا نہیں۔ ریٹ بدلتے رہتے ہیں، اس لیے ہم نقشہ یا سائٹ دیکھ کر بتاتے ہیں۔",
+        },
+      },
     ],
-    relatedPosts: ["house-construction-sequence-karachi", "wall-plastering-guide", "calculate-tiles-and-marble-quantity"],
+    relatedPosts: ["brickwork-and-plaster-cost-karachi", "house-construction-sequence-karachi", "wall-plastering-guide"],
   },
   "wall-plastering": {
     process: false,
     seo: {
-      title: { en: "Wall Plastering Services in Karachi", ur: "کراچی میں دیواروں کے پلستر کا کام" },
+      title: { en: "Wall & Ceiling Plastering Contractor in Karachi", ur: "کراچی میں دیوار اور چھت کے پلستر کا کام" },
       description: {
-        en: "Wall plastering in Karachi for houses: walls cleaned and wetted, level guides set and cement plaster finished flat, ready for paint, tiles or marble.",
-        ur: "کراچی میں گھروں کی دیواروں کا پلستر: دیوار کی صفائی اور تری، لیول کے نشان، اور سیمنٹ کا ہموار پلستر، رنگ، ٹائل یا ماربل کے لیے تیار۔",
+        en: "Interior, exterior and ceiling plastering in Karachi: surfaces prepared, level guides set and cement plaster finished flat for paint, tiles or marble.",
+        ur: "کراچی میں اندرونی، بیرونی دیواروں اور چھت کا پلستر: سطح کی تیاری، لیول کے نشان، اور سیمنٹ کا ہموار پلستر، رنگ، ٹائل یا ماربل کے لیے تیار۔",
       },
     },
     problems: {
@@ -1047,12 +1063,14 @@ export const serviceLandings = {
         "Agree which walls will be painted and which will take tiles or marble; the finish needed is different.",
         "Plaster needs curing: keep it damp as advised so it does not dry too quickly.",
         "Check the wall with a straight edge before paint or tiles go on.",
+        "For ceilings, fix the positions of lights and fans first, so the finished plaster is not cut open later.",
       ],
       ur: [
         "پلستر سے پہلے دیوار میں بجلی اور پانی کی لائنوں کا کام مکمل کریں۔",
         "طے کریں کہ کن دیواروں پر رنگ ہوگا اور کن پر ٹائل یا ماربل؛ دونوں کے لیے فنش الگ ہوتا ہے۔",
         "پلستر کو ترائی چاہیے: ہدایت کے مطابق نم رکھیں تاکہ جلدی نہ سوکھے۔",
         "رنگ یا ٹائل سے پہلے سیدھی پٹی رکھ کر دیوار چیک کریں۔",
+        "چھت کے لیے پہلے لائٹوں اور پنکھوں کی جگہ طے کریں تاکہ تیار پلستر بعد میں نہ کاٹنا پڑے۔",
       ],
     },
     faqs: [
@@ -1077,8 +1095,22 @@ export const serviceLandings = {
           ur: "اکثر ہاں۔ ڈھیلا یا کھوکھلا پلستر مضبوط کنارے تک کاٹ کر دوبارہ پلستر کیا جاتا ہے۔ دیوار کی تصاویر بھیجیں تو ہم بتا سکتے ہیں کہ کیا کام چاہیے۔",
         },
       },
+      {
+        q: { en: "Do you plaster ceilings?", ur: "کیا آپ چھت کا پلستر کرتے ہیں؟" },
+        a: {
+          en: "Yes. Ceiling plaster is applied overhead, so the surface is cleaned and prepared first and the plaster is built up in thin, even layers to finish flat.",
+          ur: "جی ہاں۔ چھت کا پلستر سر کے اوپر لگتا ہے، اس لیے پہلے سطح صاف اور تیار کی جاتی ہے اور پلستر پتلی، برابر تہوں میں لگا کر ہموار کیا جاتا ہے۔",
+        },
+      },
+      {
+        q: { en: "How is exterior plaster different from interior plaster?", ur: "بیرونی پلستر اندرونی پلستر سے کیسے مختلف ہے؟" },
+        a: {
+          en: "Exterior plaster faces sun, rain and, in Karachi, salty air, so a well-bonded, properly cured coat matters even more, and the wall needs to shed water. Interior plaster is mainly about a flat, smooth base for paint, tiles or marble.",
+          ur: "بیرونی پلستر کو دھوپ، بارش اور کراچی میں نمکین ہوا کا سامنا ہوتا ہے، اس لیے اچھی طرح جڑی اور درست ترائی والی تہہ اور بھی اہم ہے، اور دیوار سے پانی بہہ جانا چاہیے۔ اندرونی پلستر کا اصل مقصد رنگ، ٹائل یا ماربل کے لیے ہموار بنیاد ہے۔",
+        },
+      },
     ],
-    relatedPosts: ["wall-plastering-guide", "house-construction-sequence-karachi", "hollow-tiles-causes-and-repair"],
+    relatedPosts: ["wall-plastering-guide", "brickwork-and-plaster-cost-karachi", "house-construction-sequence-karachi"],
   },
   "house-construction-and-finishing": {
     process: false,
@@ -1150,7 +1182,7 @@ export const serviceLandings = {
         },
       },
     ],
-    relatedPosts: ["house-construction-sequence-karachi", "wall-plastering-guide", "types-of-marble-in-pakistan"],
+    relatedPosts: ["house-construction-sequence-karachi", "brickwork-and-plaster-cost-karachi", "wall-plastering-guide"],
   },
 };
 
