@@ -44,7 +44,7 @@ export const guidePosts = [
             head: ["Marble", "Colour and look", "Hides dust and marks", "Typical use"],
             rows: [
               ["Ziarat White", "White to off-white, soft grey veins", "Least", "Home floors"],
-              ["Badal", "Grey or silvery, cloudy light and dark streaks", "Well", "Busy floors"],
+              ["Badal (Badal Grey)", "Grey or silvery, cloudy light and dark streaks", "Well", "Busy floors"],
               ["Sunny Grey / White", "Light, fine and even veining", "Fair", "Large, calm floors"],
               ["Botticino", "Beige or cream, warm tones", "Fair", "Floors, stairs, sills"],
               ["Tavera", "Beige with earthy streaks", "Well", "Everyday floors"],
@@ -91,7 +91,7 @@ export const guidePosts = [
             head: ["ماربل", "رنگ اور شکل", "دھول اور نشان چھپانا", "عام استعمال"],
             rows: [
               ["زیارت وائٹ", "سفید سے ہلکا سفید، ہلکی سرمئی دھاریاں", "سب سے کم", "گھروں کے فرش"],
-              ["بادل", "سرمئی یا چاندی جیسا، بادل نما ہلکی گہری دھاریاں", "اچھا", "زیادہ آمد و رفت والے فرش"],
+              ["بادل (بادل گرے)", "سرمئی یا چاندی جیسا، بادل نما ہلکی گہری دھاریاں", "اچھا", "زیادہ آمد و رفت والے فرش"],
               ["سنی گرے / وائٹ", "ہلکا، باریک اور یکساں دھاریاں", "درمیانہ", "بڑے، پُرسکون فرش"],
               ["بوٹیچینو", "بیج یا کریم، گرم رنگ", "درمیانہ", "فرش، سیڑھیاں، سِل"],
               ["ٹویرا", "مٹیالی دھاریوں والا بیج", "اچھا", "روزمرہ کے فرش"],
@@ -150,6 +150,8 @@ export const guidePosts = [
           },
         },
         { p: "Exact sizes vary by manufacturer, so check the box before planning the layout." },
+        { h2: "Bathroom and wall tile sizes" },
+        { p: "Wall tiles are usually rectangular. In Pakistan, 10x20 inch (about 25x50 cm, 250x500 mm) and 12x24 inch (30x60 cm, 300x600 mm) tiles are commonly sold for bathrooms, and 12x24 works on bathroom floors too. Big sizes such as 24x48 give a wall fewer joints, but they need a flat, true wall to sit on; see our [wall plastering guide](/blog/wall-plastering-guide)." },
         { h2: "How size affects the result" },
         {
           ul: [
@@ -189,6 +191,8 @@ export const guidePosts = [
           },
         },
         { p: "اصل سائز بنانے والی کمپنی کے مطابق بدلتے ہیں، اس لیے لے آؤٹ بنانے سے پہلے ڈبہ چیک کریں۔" },
+        { h2: "باتھ روم اور دیوار کی ٹائلوں کے سائز" },
+        { p: "دیوار کی ٹائلیں عموماً مستطیل ہوتی ہیں۔ پاکستان میں باتھ روم کے لیے 10x20 انچ (تقریباً 25x50 سینٹی میٹر، 250x500 ملی میٹر) اور 12x24 انچ (30x60 سینٹی میٹر، 300x600 ملی میٹر) کی ٹائلیں عام بکتی ہیں، اور 12x24 باتھ روم کے فرش پر بھی چلتی ہے۔ 24x48 جیسے بڑے سائز سے دیوار پر جوڑ کم ہوتے ہیں، مگر ان کے لیے دیوار کا بالکل سیدھا اور ہموار ہونا ضروری ہے؛ ہماری [دیواروں کے پلستر کی گائیڈ](/blog/wall-plastering-guide) دیکھیں۔" },
         { h2: "سائز نتیجے پر کیسے اثر ڈالتا ہے" },
         {
           ul: [
@@ -1309,6 +1313,7 @@ export const guidePosts = [
             "For marble, choose a colour close to the stone's base colour",
           ],
         },
+        { p: "Some practical pairings: white or light grey grout with white wall tiles in a bathroom; mid-grey or beige on light floor tiles that get daily foot traffic; a darker grey or charcoal with dark tiles, so the joints do not stand out as bright lines. In wet areas, a coloured epoxy grout keeps its colour better than cement grout. Grout can look slightly different once dry, so check a small test patch before grouting the whole area." },
         { h2: "Joint width" },
         { p: "The right joint width depends on the tile size and its edges. Tiles with straight, machine-cut edges allow narrow joints; handmade or uneven tiles need wider ones. Spacers keep the joints the same width across the floor." },
         { h2: "Marble gum vs epoxy grout" },
@@ -1358,6 +1363,7 @@ export const guidePosts = [
             "ماربل کے لیے پتھر کے بنیادی رنگ سے ملتا رنگ چنیں",
           ],
         },
+        { p: "کچھ عملی جوڑیاں: باتھ روم کی سفید دیواری ٹائلوں کے ساتھ سفید یا ہلکا سرمئی گراؤٹ؛ روزانہ آنے جانے والے ہلکے رنگ کے فرش پر درمیانہ سرمئی یا بیج؛ گہرے رنگ کی ٹائلوں کے ساتھ گہرا سرمئی یا چارکول، تاکہ جوڑ چمکتی لکیروں کی طرح نمایاں نہ ہوں۔ گیلی جگہوں پر رنگین ایپوکسی گراؤٹ سیمنٹ گراؤٹ سے زیادہ دیر تک اپنا رنگ رکھتا ہے۔ سوکھنے کے بعد گراؤٹ کا رنگ تھوڑا بدل سکتا ہے، اس لیے پورے حصے سے پہلے ایک چھوٹی جگہ پر آزما لیں۔" },
         { h2: "جوڑ کی چوڑائی" },
         { p: "جوڑ کی درست چوڑائی ٹائل کے سائز اور کناروں پر منحصر ہے۔ سیدھے، مشین سے کٹے کناروں والی ٹائلوں میں تنگ جوڑ ممکن ہیں؛ ہاتھ سے بنی یا ناہموار ٹائلوں کو چوڑے جوڑ چاہییں۔ اسپیسرز پورے فرش میں جوڑ یکساں رکھتے ہیں۔" },
         { h2: "ماربل گم یا ایپوکسی گراؤٹ؟" },
@@ -1983,6 +1989,86 @@ export const guidePosts = [
         { p: "جن دیواروں پر ٹائل یا ماربل لگنا ہو وہاں چکنے فنش سے زیادہ ہموار ہونا اہم ہے، کیونکہ ٹائل کے کنارے ہر لہر دکھاتے ہیں۔ پلستر کرنے والے کو بتا دیں کہ کن دیواروں پر ٹائل لگے گی تاکہ وہ ہر دیوار اس کے استعمال کے مطابق فنش کرے۔ کمزور بنیاد بعد میں کیا مسائل پیدا کرتی ہے، یہ [کھوکھلی ٹائلوں کی گائیڈ](/blog/hollow-tiles-causes-and-repair) میں دیکھیں۔" },
         { h2: "خلاصہ" },
         { p: "اچھا پلستر صاف اور گیلی دیوار، لیول کے نشان، برابر فنشنگ اور درست ترائی سے بنتا ہے، اور تعمیر کے صحیح مرحلے پر کرنے سے۔ ندیم ماربلز کراچی میں [دیواروں کا پلستر](/services/wall-plastering) اور [اینٹوں کی چنائی](/services/brick-masonry) کے ساتھ ٹائل اور ماربل کا کام بھی کرتا ہے۔ کام پر بات کرنے کے لیے اپنی دیواروں کی [تفصیل یا تصاویر بھیجیں](/contact)۔" },
+      ],
+    },
+  },
+
+  // Design ideas (December 2026): GSC shows "marble design" and "marble floor
+  // design" queries (about 100 impressions a month) with no page answering them.
+  {
+    slug: "marble-floor-design-ideas",
+    category: "choosing",
+    published: "2026-12-04",
+    readingMinutes: 6,
+    cover: "floorPolishedMarble",
+    relatedServices: ["surface-design", "marble-flooring", "pattern-and-layout-planning"],
+    title: { en: "Marble Floor Design Ideas for Pakistani Homes", ur: "پاکستانی گھروں کے لیے ماربل فرش کے ڈیزائن" },
+    excerpt: {
+      en: "Marble floor design ideas for homes in Pakistan: single-stone floors, borders, contrast lines, diagonal and checkerboard layouts, and inlays, with tips.",
+      ur: "پاکستانی گھروں کے لیے ماربل فرش کے ڈیزائن: ایک پتھر کا فرش، بارڈر، متضاد لائنیں، ترچھا اور چیک بورڈ لے آؤٹ، اور انلے، ہر ایک کے مشوروں کے ساتھ۔",
+    },
+    content: {
+      en: [
+        { p: "A marble floor's design comes from three choices: which stone you use, how the pieces are laid, and whether a second stone is added for borders or patterns. The same marble can look calm and modern or rich and traditional depending on those choices. These are the designs most often seen in Pakistani homes, with what to keep in mind for each." },
+        { h2: "Design ideas at a glance" },
+        {
+          table: {
+            head: ["Design", "Look", "Works well in", "Keep in mind"],
+            rows: [
+              ["Single stone", "Calm and open", "Lounges, bedrooms", "Balance the veins before fixing"],
+              ["Border or band", "Framed, finished", "Drawing rooms, halls", "Needs careful setting out"],
+              ["Contrast lines", "Neat, graphic", "Corridors, large rooms", "Lines show any error"],
+              ["Diagonal", "Movement, looks wider", "Entrances, small rooms", "More cutting and wastage"],
+              ["Checkerboard", "Bold, classic", "Foyers, kitchens", "Strong pattern can dominate"],
+              ["Inlay or medallion", "A centrepiece", "Entrances, stair landings", "Custom cutting, plan early"],
+            ],
+          },
+        },
+        { h2: "Single-stone floors" },
+        { p: "One marble laid edge to edge is the simplest and most popular choice. Light stones such as Ziarat White or Botticino make a room feel bigger; mixed greys such as Badal hide everyday dust better. The design here is in the veining: laying the pieces out before fixing lets the veins flow across the room instead of jumping from tile to tile. Our guide to [types of marble in Pakistan](/blog/types-of-marble-in-pakistan) compares the common stones." },
+        { h2: "Borders and bands" },
+        { p: "A border of a contrasting stone around the edge of a room frames the floor like a rug. It also helps hide uneven walls, because the cut pieces fall in the border rather than the main field. Dark stones such as Jet Black are often used for borders against white or beige marble. Borders need careful setting out so they run parallel to the walls." },
+        { h2: "Contrast lines and strips" },
+        { p: "Thin strips of a darker stone between the main pieces create a grid or a single line through a corridor. They look sharp and modern, but any line that is not straight shows clearly, so the layout must be measured and marked before fixing." },
+        { h2: "Diagonal and checkerboard layouts" },
+        { p: "Laying the pieces at 45 degrees adds movement and can make a small room look wider. It needs more cutting along the walls, so allow extra material; the [quantity calculator](/blog/calculate-tiles-and-marble-quantity) explains wastage. A checkerboard of two contrasting stones, such as black and white, gives a bold, classic look that suits foyers and kitchens. See [tile layout patterns](/blog/tile-layout-patterns) for more layouts." },
+        { h2: "Inlays and medallions" },
+        { p: "An inlay is a pattern made by cutting and fitting pieces of different stones together, such as a star, a circle or a family monogram. It works best as a single centrepiece at an entrance or a stair landing rather than spread across a whole floor. Inlays are cut to measure, so decide on them early, before the floor is laid." },
+        { h2: "Stairs, porches and wet areas" },
+        { p: "Carry the design onto stairs with matching treads and a contrasting nosing or border, but use a honed or textured finish where feet may be wet. Our guides on [the best marble for stairs](/blog/best-marble-for-stairs-pakistan) and [car porch and terrace floors](/blog/porch-terrace-roof-tiles) cover grip and finish." },
+        { h2: "Seeing the design before it is laid" },
+        { p: "A design that looks good in a sample can feel busy in a whole room. Nadeem Marbles can plan borders, lines and inlays through [surface design](/services/surface-design) and show the floor in [2D/3D](/services/2d-3d-surface-modelling) before any stone is cut. You can also try finishes in our [room visualizer](/room-visualizer), or [send us your room size](/contact) to discuss a design for your home in Karachi." },
+      ],
+      ur: [
+        { p: "ماربل فرش کا ڈیزائن تین فیصلوں سے بنتا ہے: کون سا پتھر لگے گا، ٹکڑے کیسے بچھیں گے، اور کیا بارڈر یا پیٹرن کے لیے دوسرا پتھر شامل ہوگا۔ ایک ہی ماربل ان فیصلوں کے مطابق پُرسکون اور جدید یا شاندار اور روایتی لگ سکتا ہے۔ یہ وہ ڈیزائن ہیں جو پاکستانی گھروں میں سب سے زیادہ نظر آتے ہیں، ہر ایک کے ضروری نکات کے ساتھ۔" },
+        { h2: "ڈیزائن ایک نظر میں" },
+        {
+          table: {
+            head: ["ڈیزائن", "تاثر", "کہاں اچھا لگتا ہے", "دھیان رکھیں"],
+            rows: [
+              ["ایک پتھر", "پُرسکون اور کھلا", "لاؤنج، بیڈروم", "لگانے سے پہلے دھاریاں ملائیں"],
+              ["بارڈر یا پٹی", "فریم شدہ، مکمل", "ڈرائنگ روم، ہال", "احتیاط سے نشان دہی چاہیے"],
+              ["متضاد لائنیں", "صاف، نمایاں", "راہداری، بڑے کمرے", "ہر غلطی نظر آتی ہے"],
+              ["ترچھا", "حرکت، کشادہ تاثر", "داخلی راستے، چھوٹے کمرے", "زیادہ کٹنگ اور ضیاع"],
+              ["چیک بورڈ", "نمایاں، کلاسک", "فوئر، کچن", "پیٹرن حاوی ہو سکتا ہے"],
+              ["انلے یا میڈلین", "مرکزی نقش", "داخلی راستے، سیڑھی کا پلیٹ فارم", "ناپ کی کٹنگ، پہلے سے منصوبہ"],
+            ],
+          },
+        },
+        { h2: "ایک پتھر کا فرش" },
+        { p: "ایک ہی ماربل کو پورے فرش پر بچھانا سب سے آسان اور مقبول انتخاب ہے۔ زیارت وائٹ یا بوٹیچینو جیسے ہلکے پتھر کمرے کو بڑا دکھاتے ہیں؛ بادل جیسے ملے جلے سرمئی روزمرہ کی دھول بہتر چھپاتے ہیں۔ یہاں ڈیزائن دھاریوں میں ہے: لگانے سے پہلے ٹکڑے بچھا کر دیکھنے سے دھاریاں پورے کمرے میں بہتی ہیں، ہر ٹکڑے پر ٹوٹتی نہیں۔ عام پتھروں کا موازنہ [پاکستان میں ماربل کی اقسام](/blog/types-of-marble-in-pakistan) میں دیکھیں۔" },
+        { h2: "بارڈر اور پٹیاں" },
+        { p: "کمرے کے کناروں پر متضاد پتھر کا بارڈر فرش کو قالین کی طرح فریم کر دیتا ہے۔ یہ ٹیڑھی دیواریں چھپانے میں بھی مدد دیتا ہے، کیونکہ کٹے ہوئے ٹکڑے بیچ کے بجائے بارڈر میں آتے ہیں۔ سفید یا بیج ماربل کے ساتھ اکثر جیٹ بلیک جیسے گہرے پتھر کا بارڈر لگتا ہے۔ بارڈر کی احتیاط سے نشان دہی ضروری ہے تاکہ وہ دیواروں کے متوازی رہے۔" },
+        { h2: "متضاد لائنیں اور پٹیاں" },
+        { p: "بڑے ٹکڑوں کے بیچ گہرے پتھر کی باریک پٹیاں جال یا راہداری میں ایک لائن بناتی ہیں۔ یہ صاف اور جدید لگتی ہیں، مگر ٹیڑھی لائن فوراً نظر آتی ہے، اس لیے لگانے سے پہلے لے آؤٹ ناپ کر نشان لگانا ضروری ہے۔" },
+        { h2: "ترچھا اور چیک بورڈ لے آؤٹ" },
+        { p: "ٹکڑوں کو 45 درجے پر بچھانے سے فرش میں حرکت آتی ہے اور چھوٹا کمرہ کشادہ لگ سکتا ہے۔ اس میں دیواروں کے ساتھ زیادہ کٹنگ ہوتی ہے، اس لیے اضافی مٹیریل رکھیں؛ ضیاع کی وضاحت [مقدار کیلکولیٹر](/blog/calculate-tiles-and-marble-quantity) میں ہے۔ سیاہ اور سفید جیسے دو متضاد پتھروں کا چیک بورڈ نمایاں اور کلاسک تاثر دیتا ہے جو فوئر اور کچن میں اچھا لگتا ہے۔ مزید لے آؤٹ [ٹائل لے آؤٹ پیٹرن](/blog/tile-layout-patterns) میں دیکھیں۔" },
+        { h2: "انلے اور میڈلین" },
+        { p: "انلے مختلف پتھروں کے ٹکڑے کاٹ کر جوڑنے سے بنا نقش ہوتا ہے، جیسے ستارہ، دائرہ یا خاندانی نام کا حرف۔ یہ پورے فرش پر پھیلانے کے بجائے داخلی راستے یا سیڑھی کے پلیٹ فارم پر ایک مرکزی نقش کے طور پر بہتر لگتا ہے۔ انلے ناپ کے مطابق کٹتا ہے، اس لیے فرش بچھنے سے پہلے اس کا فیصلہ کر لیں۔" },
+        { h2: "سیڑھیاں، پورچ اور گیلی جگہیں" },
+        { p: "ملتے جلتے قدموں اور متضاد کنارے یا بارڈر سے ڈیزائن کو سیڑھیوں تک لے جائیں، مگر جہاں پاؤں گیلے ہو سکتے ہوں وہاں ہونڈ یا کھردرا فنش رکھیں۔ گرفت اور فنش کے لیے [سیڑھیوں کے لیے بہترین ماربل](/blog/best-marble-for-stairs-pakistan) اور [کار پورچ اور ٹیرس کے فرش](/blog/porch-terrace-roof-tiles) والی گائیڈز دیکھیں۔" },
+        { h2: "لگنے سے پہلے ڈیزائن دیکھیں" },
+        { p: "جو ڈیزائن نمونے میں اچھا لگے وہ پورے کمرے میں بھاری لگ سکتا ہے۔ ندیم ماربلز [سطح کے ڈیزائن](/services/surface-design) کے ذریعے بارڈر، لائنیں اور انلے کی منصوبہ بندی کر سکتا ہے اور پتھر کٹنے سے پہلے فرش [2D/3D](/services/2d-3d-surface-modelling) میں دکھا سکتا ہے۔ آپ ہمارے [روم ویژولائزر](/room-visualizer) میں فنش آزما سکتے ہیں، یا کراچی میں اپنے گھر کے ڈیزائن پر بات کرنے کے لیے [کمرے کا سائز بھیجیں](/contact)۔" },
       ],
     },
   },

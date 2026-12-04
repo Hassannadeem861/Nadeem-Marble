@@ -106,10 +106,10 @@ export const serviceLandings = {
 
   "kitchen-tile-and-marble-installation": {
     seo: {
-      title: { en: "Kitchen Tiles & Marble Installation in Karachi", ur: "کراچی میں کچن ٹائلز اور ماربل کی تنصیب" },
+      title: { en: "Kitchen Marble Slab & Tile Installation in Karachi", ur: "کراچی میں کچن کے ماربل سلیب اور ٹائلز کی تنصیب" },
       description: {
-        en: "Kitchen splashback, wall and floor tiling in Karachi, planned around your cabinets: straight lines, balanced cuts and easy-clean surfaces.",
-        ur: "کراچی میں کیبنٹس کے مطابق کچن کے اسپلیش بیک، دیوار اور فرش کی ٹائلنگ: سیدھی لائنیں، ساکٹس اور کھڑکیوں کے پاس متوازن کٹنگ اور آسانی سے صاف ہونے والی سطحیں۔",
+        en: "Kitchen marble slabs, worktops, splashbacks and floor tiles in Karachi, planned around your cabinets: straight lines, balanced cuts, easy-clean surfaces.",
+        ur: "کراچی میں کیبنٹس کے مطابق کچن کے ماربل سلیب، ورک ٹاپ، اسپلیش بیک اور فرش کی ٹائلیں: سیدھی لائنیں، متوازن کٹنگ اور آسانی سے صاف ہونے والی سطحیں۔",
       },
     },
     problems: {
@@ -823,6 +823,13 @@ export const serviceLandings = {
   },
 
   "surface-design": {
+    seo: {
+      title: { en: "Marble & Tile Floor Design in Karachi", ur: "کراچی میں ماربل اور ٹائل کے فرش کا ڈیزائن" },
+      description: {
+        en: "Marble and tile floor design in Karachi: patterns, borders, colours and finishes chosen for each room, and shown in 2D/3D before any stone is cut.",
+        ur: "کراچی میں ماربل اور ٹائل کے فرش کا ڈیزائن: ہر کمرے کے لیے پیٹرن، بارڈر، رنگ اور فنش، اور پتھر کٹنے سے پہلے 2D/3D میں دکھایا جاتا ہے۔",
+      },
+    },
     problems: {
       en: [
         "A tile that looked good in the shop but is slippery or hard to clean at home",

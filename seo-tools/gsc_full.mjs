@@ -124,9 +124,10 @@ async function safe(name, fn) {
 }
 
 /* ---------- Search Analytics ---------- */
-async function perf(sc, site, dims, start, end, rowLimit) {
+async function perf(sc, site, dims, start, end, rowLimit, filters) {
   const requestBody = { startDate: start, endDate: end, rowLimit };
   if (dims.length) requestBody.dimensions = dims;
+  if (filters) requestBody.dimensionFilterGroups = [{ filters }];
   const res = await sc.searchanalytics.query({ siteUrl: site, requestBody });
   return res.data.rows || [];
 }
@@ -246,6 +247,20 @@ async function run(auth, site, days, rows) {
         wins.map((x) => toRow(x, site))
       );
       return table + "\n" + winsTable;
+    })
+  );
+
+  // 5b) Urdu pages ki queries alag (upar wali table mein aksar nahi aatin)
+  parts.push(
+    await safe("Urdu pages ki queries", async () => {
+      const r = await perf(sc, site, ["query", "page"], S, E, rows, [
+        { dimension: "page", operator: "contains", expression: "/ur/" },
+      ]);
+      return mdTable(
+        "Urdu pages ki queries (log Urdu pages ko kin searches par dekh rahe hain)",
+        ["Query", "Page", "Clicks", "Impr", "CTR%", "Pos"],
+        r.sort((a, b) => b.impressions - a.impressions).map((x) => toRow(x, site))
+      );
     })
   );
 
