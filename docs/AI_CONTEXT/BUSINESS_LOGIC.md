@@ -13,7 +13,7 @@
 ## Content shapes
 - Localized field: `{ en, ur }`, read with `pick()`.
 - Blog post / guide: `slug, category (planning|care|choosing), published (YYYY-MM-DD), readingMinutes, cover (image key), relatedServices [service slugs], title, optional seoTitle, excerpt (<=160 chars), content { en: [blocks], ur: [blocks] }, optional faqs [{ q:{en,ur}, a:{en,ur} }]`.
-- Blocks: `{ p }`, `{ h2 }`, `{ ul: [] }`, `{ table: { head, rows } }`, `{ calculator: true }`. Inline links `[text](/path)` work in `p` and `ul`.
+- Blocks: `{ p }`, `{ h2 }`, `{ h3 }`, `{ ul: [] }`, `{ table: { head, rows } }`, `{ calculator: true }`, `{ image: "registryKey", caption: "plain text" }`. Inline links `[text](/path)` work in `p` and `ul`.
 - Area page: see `src/data/areaPages.js` (area, slug, intro, landmarks, nearby, en/ur). Avoid near-duplicate area pages (doorway risk).
 - Image entry: `src, width, height, alt {en,ur}, credit` (use `unsplash`/`pexels`/`commons` helpers).
 

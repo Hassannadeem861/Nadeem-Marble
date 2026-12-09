@@ -29,8 +29,8 @@ src/
   dictionaries/ en.js, ur.js (UI strings, same shape)
   lib/        i18n, seo, structured-data, dictionaries (server-only), fonts, format, navMenus, smoothScroll
   hooks/      useLazyGsap
-public/images/  logo, og-default.jpg, stock/*.webp
-scripts/      generate-brand-assets.mjs, optimize-images.mjs (sharp; dev tools)
+public/images/  logo, og-default.jpg, stock/*.webp, illustrations/*.webp (own diagrams)
+scripts/      generate-brand-assets.mjs, optimize-images.mjs, generate-construction-illustrations.mjs (sharp; dev tools)
 seo-tools/    local Google Search Console report script (not deployed with the site logic)
 ```
 

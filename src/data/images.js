@@ -353,6 +353,59 @@ export const images = {
       "https://creativecommons.org/licenses/by/2.0/",
     ),
   },
+
+  // Original diagrams drawn for the site (scripts/generate-construction-illustrations.mjs).
+  // They are illustrations, not photos of real work, so they carry no third-party credit.
+  illoBoundaryWallStyles: {
+    src: "/images/illustrations/boundary-wall-styles.webp",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "Illustration of four boundary wall styles: grooved plaster, exposed brick, low wall with iron grill, and stone cladding with lights",
+      ur: "باؤنڈری وال کے چار انداز کی تصویری خاکہ: لائنوں والا پلستر، کھلی اینٹ، لوہے کی گرل والی نیچی دیوار، اور لائٹس کے ساتھ پتھر کی کلیڈنگ",
+    },
+    credit: null,
+  },
+  illoBoundaryWallParts: {
+    src: "/images/illustrations/boundary-wall-parts.webp",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "Illustration of the parts of a boundary wall: pillars, wall panel, coping, plinth band and gate opening",
+      ur: "باؤنڈری وال کے حصوں کا خاکہ: ستون، دیوار کا پینل، اوپر کی کوپنگ، نیچے کی پٹی اور گیٹ کی جگہ",
+    },
+    credit: null,
+  },
+  illoPlasterLayers: {
+    src: "/images/illustrations/plaster-layers.webp",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "Illustration of plaster on a brick wall in section, and level guides on a wall being plastered",
+      ur: "اینٹ کی دیوار پر پلستر کی تہوں کا خاکہ، اور پلستر ہوتی دیوار پر لیول کے نشان",
+    },
+    credit: null,
+  },
+  illoPlasterCracks: {
+    src: "/images/illustrations/plaster-crack-types.webp",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "Illustration of four wall crack patterns from fine surface cracks to a wide stepped crack in brickwork",
+      ur: "دیوار کی چار قسم کی دراڑوں کا خاکہ، باریک سطحی دراڑوں سے اینٹوں میں چوڑی سیڑھی نما دراڑ تک",
+    },
+    credit: null,
+  },
+  illoFrontElevation: {
+    src: "/images/illustrations/front-elevation-finishes.webp",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "Illustration of a two-storey house front with stone cladding, a wood-look tile band, grooved plaster, glass railing and stone gate pillars",
+      ur: "دو منزلہ گھر کے فرنٹ کا خاکہ: پتھر کی کلیڈنگ، لکڑی نما ٹائل کی پٹی، لائنوں والا پلستر، شیشے کی ریلنگ اور پتھر کے گیٹ ستون",
+    },
+    credit: null,
+  },
 };
 
 export function getImage(key) {

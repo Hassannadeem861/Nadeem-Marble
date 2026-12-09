@@ -58,6 +58,14 @@ function ArticleBlock({ block, calculatorLabels, locale }) {
   if (block.h2) return <h2>{block.h2}</h2>;
   if (block.h3) return <h3>{block.h3}</h3>;
   if (block.calculator) return <QuantityCalculator labels={calculatorLabels} />;
+  // { image: registry key, caption: plain text } shows a figure; the caption explains any numbered labels.
+  if (block.image)
+    return (
+      <figure className="my-8">
+        <RegistryImage imageKey={block.image} locale={locale} sizes="(min-width: 768px) 48rem, 100vw" className="h-auto w-full rounded-sm bg-stone" />
+        {block.caption ? <figcaption className="mt-3 text-sm leading-relaxed text-muted-foreground">{block.caption}</figcaption> : null}
+      </figure>
+    );
   if (block.table)
     return (
       <div className="my-6 overflow-x-auto">

@@ -11,10 +11,10 @@ Everything currently done for search engines on the Nadeem Marbles website, in o
 |---|---|
 | Target market | Karachi first, then the rest of Pakistan |
 | Languages | English and Urdu (right-to-left), each page in both |
-| Indexed pages | 144 URLs in the sitemap (72 pages × 2 languages) |
+| Indexed pages | 152 URLs in the sitemap (76 pages × 2 languages) |
 | Service pages | 15 |
 | Area pages | 14 Karachi areas, plus a directory of 124 areas |
-| Blog guides | 26 |
+| Blog guides | 30 |
 | Free tools | 3D floor preview, room visualizer, tile quantity calculator |
 | Structured data | Business, website, breadcrumbs, articles, services |
 | Local presence | Google Business Profile and Facebook page, both linked |
@@ -43,14 +43,14 @@ Shah Faisal Town, Gulshan-e-Iqbal, Gulistan-e-Johar, Defence (DHA), Clifton, Nor
 - **Service Areas page:** lists all 124 areas the business supplied, with search and a letter filter.
 - **No invented coverage:** areas are only added when the business confirms it works there.
 
-### Blog guides (26)
+### Blog guides (30)
 
 | Topic group | Guides |
 |---|---|
 | Cost and planning | Marble flooring cost in Karachi · How to calculate tiles and marble quantity · Floor tile sizes · Tile layout patterns · Commercial marble and tile flooring |
 | Choosing materials | Types of marble in Pakistan · How to choose marble for your home · Marble vs porcelain tiles · Ceramic vs porcelain tiles · Marble vs granite kitchen countertops · Tiles for kitchens and bathrooms · Bedroom and lounge floor tiles · Anti-slip tiles · Porch, terrace and roof tiles · Best marble for stairs in Pakistan |
-| Construction and finishing | House construction sequence in Karachi · Wall plastering guide · Brickwork and plaster cost in Karachi (cost factors, no rates) |
-| Design | Marble floor design ideas |
+| Construction and finishing | House construction sequence in Karachi · Wall plastering guide · Brickwork and plaster cost in Karachi (cost factors, no rates) · Plaster ratio and thickness · Cracks in plaster (walls and ceilings) |
+| Design | Marble floor design ideas · Boundary wall design ideas · Front elevation tiles and stone |
 | Fixing and care | How marble and tiles should be fixed · Hollow tiles: causes and repair · Tile grouting · Marble stains, cracks and yellowing · How to maintain marble flooring |
 | Using our tools | How to use the 3D floor preview · How to use the room visualizer |
 

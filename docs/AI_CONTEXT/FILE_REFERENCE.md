@@ -26,7 +26,7 @@ Redirects every request without `/en` or `/ur` prefix to the `NEXT_LOCALE` cooki
 Builds entries from `staticRoutes` (`data/navigation.js`), verified services, indexable projects, all `blogPosts`, all `areaPages`, one per locale with hreflang alternates. `lastModified` only for posts. New data entries appear automatically.
 
 ## src/app/[locale]/blog/[slug]/page.js
-Article renderer. `renderInline` (line 45) turns `[label](/path)` into localized `<Link>`. `ArticleBlock` (line 57) renders `{h2}`, `{calculator}` (QuantityCalculator), `{table:{head,rows}}` (first cell of each row is a row header; cells are plain text), `{ul}` (inline links supported), `{p}`. Also outputs Article + Breadcrumb JSON-LD, related services, FAQ (`post.faqs`) and CtaBand.
+Article renderer. `renderInline` (line 45) turns `[label](/path)` into localized `<Link>`. `ArticleBlock` (line 57) renders `{h2}`, `{h3}`, `{calculator}` (QuantityCalculator), `{image, caption}` (figure via RegistryImage), `{table:{head,rows}}` (first cell of each row is a row header; cells are plain text), `{ul}` (inline links supported), `{p}`. Also outputs Article + Breadcrumb JSON-LD, related services, FAQ (`post.faqs`) and CtaBand.
 
 ## src/app/api/contact/route.js
 See [API_DOCUMENTATION.md](API_DOCUMENTATION.md).

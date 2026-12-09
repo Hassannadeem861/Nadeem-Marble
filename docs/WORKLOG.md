@@ -2,6 +2,27 @@
 
 One entry per task, newest first. Format: date (YYYY-MM-DD), task, files changed, changes, verification. Add an entry after every task.
 
+## 2026-12-09: Construction guides (boundary walls, plaster, cracks, elevation)
+
+**Task:** Keyword research (Google autocomplete, gl=pk) and web research on boundary wall, plaster and elevation topics; add new construction guides with diagrams. Not committed.
+
+**Files changed**
+- `src/data/blogGuides.js`: 4 new guides (en + ur, 3 FAQs each): `boundary-wall-design-ideas-pakistan`, `plaster-ratio-and-thickness-guide`, `plaster-cracks-walls-and-ceiling`, `front-elevation-tiles-and-stone-design`. Cross-links added to `brickwork-and-plaster-cost-karachi` (boundary wall bullet) and `wall-plastering-guide` (one paragraph).
+- `src/app/[locale]/blog/[slug]/page.js`: new `{ image, caption }` article block (figure + RegistryImage + figcaption).
+- `src/data/images.js`: 5 illustration entries (`illoBoundaryWallStyles`, `illoBoundaryWallParts`, `illoPlasterLayers`, `illoPlasterCracks`, `illoFrontElevation`), en/ur alt, `credit: null`.
+- `scripts/generate-construction-illustrations.mjs` (new) and `public/images/illustrations/*.webp` (5 new, 1600x900).
+- Docs: `CLAUDE.md`, `docs/AI_CONTEXT/BUSINESS_LOGIC.md`, `FILE_REFERENCE.md`, `SEO_AND_PERFORMANCE.md`, `PROJECT_ARCHITECTURE.md`, `docs/SEO_OVERVIEW.md`, this log.
+
+**Content decisions**
+- No rates, no new area pages, no grey structure / waterproofing / structural claims. Cracks guide sends structural signs to an engineer. Plaster ratios and thickness given as ranges from cement makers' guidance (sources disagree), with "follow your engineer".
+- Photos: Google Images not used (copyright). Unsplash internal API was blocked and Wikimedia Commons timed out from this PC, so covers are own illustrations or existing licensed photo `wallPlastering`.
+
+**Verification**
+- `npx eslint` on changed files: passed. `npm run build`: passed. Sitemap: 152 URLs (was 144).
+- `next start -p 3123`: 6 guides x 2 locales all 200, one H1, titles 49 to 65 chars, descriptions <= 158, canonical correct, hreflang en/ur/x-default, JSON-LD parses, figures render, no raw `[text](/path)`; 110 internal links all 200; illustration file and `/image-credits` 200.
+- Illustrations checked visually after generation (two fixed: crack lines outside panels, see-through wall).
+- Not verified: live site (not pushed), how Urdu captions read to a native reviewer, search demand volumes (autocomplete shows phrasing only).
+
 ## 2026-12-09: Full project audit and documentation refresh
 
 **Task:** Audit the whole project against `CLAUDE.md`, `AI_INSTRUCTIONS.md` and `docs/`; merge all rules into `CLAUDE.md`; fix outdated docs; start this log. No application code changed.

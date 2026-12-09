@@ -24,7 +24,7 @@ Next.js 16.4.3 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`, 
 | Business facts (name, phone, WhatsApp, email, address, hours, GBP, social) | `src/data/site.js` |
 | UI text | `src/dictionaries/en.js`, `ur.js` (same key shape) |
 | Services (15, all `verified`) / service page bodies | `src/data/services.js`, `src/data/serviceLandings.js` |
-| Blog: 4 starter posts + categories / 22 guides | `src/data/blogPosts.js`, `src/data/blogGuides.js` |
+| Blog: 4 starter posts + categories / 26 guides | `src/data/blogPosts.js`, `src/data/blogGuides.js` |
 | Area pages (14) / area directory (124 names, owner-supplied) | `src/data/areaPages.js`, `src/data/serviceAreas.js` |
 | Design Ideas (6 stock-photo projects) | `src/data/projects.js` |
 | Process, pillars, reasons / FAQs / stats (testimonials, events empty) | `company.js`, `processShowcase.js` / `faqs.js` / `socialProof.js` |
@@ -65,7 +65,7 @@ npm run images:audit | images:preview | images:optimize | images:verify   # shar
 ```
 
 ## Do not break
-Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with no language cookie (crawlers), 307 when a cookie is set. Also hreflang/canonical, sitemap (144 URLs on 2026-12-09), contact form fallback (works without EmailJS env vars via WhatsApp/email), RTL layout, image credits page, `verified` gating of services.
+Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with no language cookie (crawlers), 307 when a cookie is set. Also hreflang/canonical, sitemap (152 URLs on 2026-12-09), contact form fallback (works without EmailJS env vars via WhatsApp/email), RTL layout, image credits page, `verified` gating of services.
 
 ## Security: malware on GitHub (happened 5 times)
 - Attacker pushes with a stolen token of account `Hassannadeem861` (not from this PC). Each time: the owner's real commit + an `init` file with hidden obfuscated JS, `"build": "node init && next build"` (also dev/start) in `package.json`, hidden code after spaces at the end of `eslint.config.mjs`, and `.gitignore` drops `.env*`. Earlier attacks also used `.vscode/tasks.json` and `*.orc` "font" files under `src/app/.../public/fonts`. Bad commits: 2399216, 7ebf010, 3d7dee5, 5d813ad, e75faac, 662f8cb, b602439, 4a39a77. Vercel built and deployed several of them.
@@ -90,8 +90,9 @@ Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with n
 - No doorway pages: no new area/location pages, no one-page-per-keyword. Improve existing pages first.
 - Meta description <= 160 chars; titles short (blog titles over 65 chars drop the brand suffix automatically). Use `seoTitle` on posts and `seo` on `serviceLandings` entries for search titles.
 - Service landing options: `process: false` hides the tile-focused process steps (construction pages); `optionsTitle` overrides "Options to consider"; `problems`/`options` are optional.
-- Blog blocks: `{ h2 }`, `{ h3 }`, `{ p }`, `{ ul }`, `{ table }`, `{ calculator: true }`; inline links `[text](/path)` only in `p` and `ul` (not table cells or FAQs).
-- Images: stock photos are never presented as Nadeem Marbles projects (section is "Design Ideas"); convert to WebP (~1600px, quality ~78) in `public/images/stock/`.
+- Blog blocks: `{ h2 }`, `{ h3 }`, `{ p }`, `{ ul }`, `{ table }`, `{ calculator: true }`, `{ image: registryKey, caption }` (plain-text caption explains numbered labels); inline links `[text](/path)` only in `p` and `ul` (not table cells or FAQs).
+- Images: stock photos are never presented as Nadeem Marbles projects (section is "Design Ideas"); convert to WebP (~1600px, quality ~78) in `public/images/stock/`. Never copy photos from Google Images (copyright): only Unsplash/Pexels/Commons with a verified licence and credit. From this PC the Unsplash internal API is blocked and Commons times out, so new photos must be supplied by the owner or added manually.
+- Diagrams/mocks: original illustrations in `public/images/illustrations/`, drawn by `scripts/generate-construction-illustrations.mjs` (SVG -> WebP 1600x900, number labels only so one image serves en and ur; captions explain the numbers). Registry keys `illo*`, `credit: null`, alt says "Illustration".
 - "chonai" has almost no Google search demand: secondary word only; main keywords "brick masonry", "brick work", "plaster".
 
 ## SEO tools

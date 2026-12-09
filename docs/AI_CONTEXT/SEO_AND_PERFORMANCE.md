@@ -6,7 +6,7 @@
 - `noIndex` pages: unverified services.
 
 ## Sitemap and robots
-- `/sitemap.xml` from `src/app/sitemap.js` (static routes, verified services, projects, posts, area pages × 2 locales, with alternates). 144 URLs as of 2026-12-09 (11 static + 15 services + 6 Design Ideas + 26 posts + 14 areas, × 2 locales). `/image-credits` is not in the sitemap.
+- `/sitemap.xml` from `src/app/sitemap.js` (static routes, verified services, projects, posts, area pages × 2 locales, with alternates). 152 URLs as of 2026-12-09 (11 static + 15 services + 6 Design Ideas + 30 posts + 14 areas, × 2 locales). `/image-credits` is not in the sitemap.
 - `/robots.txt` allows all and points to the sitemap.
 
 ## Structured data (`src/lib/structured-data.js`, rendered by `JsonLd`)
