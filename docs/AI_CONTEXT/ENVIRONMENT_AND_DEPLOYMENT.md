@@ -20,6 +20,6 @@ npm run dev
 ```
 
 ## Deployment
-- Vercel, Next.js preset, no `vercel.json`. Pushes to `main` on GitHub deploy.
+- Vercel, Next.js preset, no `vercel.json`. Pushes to `main` on GitHub deploy (including attacker pushes: check `origin/main` first, see `CLAUDE.md` Security).
 - Old domain `haroon-marble.vercel.app` 308-redirects to the current origin (`src/proxy.js`); update `CURRENT_ORIGIN` there and `NEXT_PUBLIC_SITE_URL` if the domain changes.
 - After domain changes: re-verify in Google Search Console and resubmit `/sitemap.xml`.

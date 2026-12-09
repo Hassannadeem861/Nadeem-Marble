@@ -16,10 +16,11 @@ src/
       page.js              home
       about, services, services/[slug], portfolio, portfolio/[slug], industries,
       blog, blog/[slug], service-areas, service-areas/[area], contact,
-      privacy-policy, terms, image-credits, not-found.js, [...rest] (-> notFound)
+      room-visualizer, privacy-policy, terms, image-credits, not-found.js, [...rest] (-> notFound)
   components/
     layout/  header, nav (desktop/mobile), footer, language switcher, floating WhatsApp, SmoothScroll
-    home/    hero, gallery, sectors, visualizer/ (three.js 3D floor preview)
+    home/    hero, gallery, sectors, ProcessShowcase + processVisuals/ (plain CSS, pv- prefix), visualizer/ (three.js 3D floor preview)
+    roomVisualizer/ RoomVisualizer + roomRenderer (raw WebGL2, tiles on a room photo)
     shared/  PageHeader, CtaBand, RegistryImage, SectionHeading, Breadcrumbs, LegalPage, PhoneMockups ...
     proof/   stats, FAQ, why-choose, testimonials (empty data -> hidden)
     serviceAreas/ AreaDirectory (search + letter filter), AreaBooking (form), ServiceGrid
@@ -94,5 +95,6 @@ sequenceDiagram
 
 - All routes use `generateStaticParams` (locales, slugs) and are prerendered; unknown slugs call `notFound()`.
 - Locale layout sets `lang`/`dir` (`ur` = rtl) and fonts (Manrope, Cormorant Garamond, Noto Nastaliq Urdu).
-- Client-only pieces: forms, explorers/filters, motion (GSAP lazy via `useLazyGsap`), Lenis, 3D visualizer (three.js loaded with dynamic `import()`).
+- Client-only pieces: forms, explorers/filters, motion (GSAP lazy via `useLazyGsap`), Lenis, 3D visualizer (three.js loaded with dynamic `import()`), room visualizer (WebGL2, dynamic import).
+- Build output (2026-12-09): pages are Partial Prerender/static, `/api/contact` is dynamic, proxy runs as middleware.
 - No database, auth, sessions, uploads or global state store.

@@ -18,13 +18,14 @@ Not present in this project (do not create docs or code assuming them): database
 
 ## Documentation status
 
-Last verified: 2026-10-30 against commit `418c889`.
+Last verified: 2026-12-09 against commit `9b3f3b4` (full audit: build + lint pass, sitemap 144 URLs). Note: `origin/main` was then the malware commit `4a39a77`, not `9b3f3b4`.
 
 - Analyzed: `src/proxy.js`, `src/lib/*`, `src/app/[locale]/layout.js`, `src/app/sitemap.js`, `src/app/robots.js`, `src/app/api/contact/route.js`, blog `[slug]` renderer, route-to-data mapping of all pages, component exports and props, data file exports, `package.json`, `next.config.mjs`, `.env.example`.
 - Partially analyzed (exports and purpose only, not line by line): page component bodies, `ContactForm.js` UI, `TileVisualizer.js`/`tileScene.js`, home motion components, nav menus, dictionaries content, large content files (`serviceLandings.js`, `blogGuides.js`).
 - Not analyzed: `scripts/*.mjs` internals, `src/components/ui/*` (stock shadcn), `seo-tools/` (local Search Console helper, not part of the site).
 - Open questions: none blocking. Business facts marked `TODO(client)` in `site.js` await the owner.
+- Not documented on purpose: `lead-generation/` (gitignored, private sales research with business contacts; not part of the site).
 
 ## Keeping docs current
 
-When a change touches architecture, routes, the API, a shared component's props, env vars or dependencies: update the matching file above (only the affected section), update `AI_INSTRUCTIONS.md` if a rule or path changed, and refresh "Last verified" here.
+When a change touches architecture, routes, the API, a shared component's props, env vars or dependencies: update the matching file above (only the affected section), update `CLAUDE.md` and `AI_INSTRUCTIONS.md` if a rule or path changed, refresh "Last verified" here, and add an entry to [../WORKLOG.md](../WORKLOG.md).

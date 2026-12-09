@@ -49,6 +49,8 @@ See [API_DOCUMENTATION.md](API_DOCUMENTATION.md).
 | socialProof.js | `stats` (areas count derived from `serviceAreas.length`), `testimonials=[]`, `events=[]` | Keep empty unless real |
 | legal.js | `privacyPolicy`, `termsAndConditions` | |
 | industries.js | `industries` | |
+| processShowcase.js | `processShowcase` | en/ur text for the home process tabs and visuals |
+| roomSamples.js | `roomSamples` | Sample room photos + surface corners for `/room-visualizer` |
 
 ## Other lib
 `format.js`: `format(template, values)`, `searchKey`, `formatDate(iso, locale)`. `fonts.js`: next/font setup, `fontVariables`. `navMenus.js`: `buildNavMenus(locale, dict)`. `smoothScroll.js`: Lenis helpers. `utils.js`: `cn`.

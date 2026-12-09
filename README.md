@@ -1,6 +1,6 @@
 # Nadeem Marbles website
 
-Bilingual (English / Urdu) business website for **Nadeem Marbles**, a tiles and marble design and installation business.
+Bilingual (English / Urdu) business website for **Nadeem Marbles**, a Karachi tiles and marble design and installation business that also does brick masonry, boundary walls, plastering and house finishing.
 _Tiles | Marble | Quality Work_
 
 Built with Next.js 16 (App Router, Cache Components), React 19, Tailwind CSS 4, shadcn/ui (Base UI, RTL-aware), GSAP and Lucide icons. All content is local JavaScript data, and every page is prerendered as static HTML.
@@ -16,7 +16,10 @@ npm run lint
 npm run build      # production build
 npm run start      # serve the production build
 npm run assets     # regenerate favicon, logo PNG and Open Graph image
+npm run images:audit   # also images:preview, images:optimize, images:verify (sharp)
 ```
+
+For AI assistants and project rules see `CLAUDE.md`, `AI_INSTRUCTIONS.md`, `docs/AI_CONTEXT/` and the dated work log `docs/WORKLOG.md`.
 
 Copy `.env.example` to `.env.local` to set environment variables locally.
 
@@ -24,11 +27,11 @@ Copy `.env.example` to `.env.local` to set environment variables locally.
 
 1. Push this folder to a GitHub, GitLab or Bitbucket repository.
 2. In Vercel, choose **Add New → Project** and import the repository. The Next.js framework preset and default build settings are correct; no `vercel.json` is needed.
-3. Under **Environment Variables**, add `NEXT_PUBLIC_SITE_URL` with the final public URL, e.g. `https://haroonmarble.com` (no trailing slash). Without it, canonical URLs, hreflang tags and the sitemap point at `https://nadeem-marble.vercel.app`.
+3. Under **Environment Variables**, add `NEXT_PUBLIC_SITE_URL` with the final public URL, e.g. `https://example.com` (no trailing slash). Without it, canonical URLs, hreflang tags and the sitemap point at `https://nadeem-marble.vercel.app`. For direct contact-form email also add the four server-only `EMAILJS_*` variables from `.env.example`.
 4. Deploy. If you add a custom domain later, update `NEXT_PUBLIC_SITE_URL` and redeploy.
 5. After going live, verify the domain in Google Search Console and submit `/sitemap.xml`.
 
-Notes for the free plan: the Proxy (locale redirect) runs as a lightweight function, and images are served through Vercel Image Optimization, which has a monthly free allowance; this site has about 30 source images.
+Notes for the free plan: the Proxy (locale redirect) runs as a lightweight function, and images are served through Vercel Image Optimization, which has a monthly free allowance; this site has 41 stock images plus logo and portraits.
 
 ## Languages and URLs
 
@@ -45,7 +48,7 @@ Notes for the free plan: the Proxy (locale redirect) runs as a lightweight funct
 | Services (with `verified` flag) | `src/data/services.js` |
 | Industries | `src/data/industries.js` |
 | Portfolio projects | `src/data/projects.js` |
-| Blog articles | `src/data/blogPosts.js` |
+| Blog articles (4 starter posts + categories) | `src/data/blogPosts.js` |
 | Process, pillars, standards, material swatches | `src/data/company.js` |
 | Images: sizes, bilingual alt text, credits | `src/data/images.js` |
 | In-depth service landing content (problems, options, FAQs, related guides) | `src/data/serviceLandings.js` |
@@ -67,24 +70,22 @@ To add a blog post, project or service, add an entry to the relevant data file w
 
 ## Contact form
 
-The site has no backend, so by default the form never sends anything itself. After validation it shows the prepared enquiry and offers **Send via WhatsApp** and **Send via email**. These open the visitor's own app with the details filled in, and the page says clearly that nothing is sent until they press send there.
+By default (no EmailJS variables set) the form never sends anything itself. After validation it shows the prepared enquiry and offers **Send via WhatsApp** and **Send via email**. These open the visitor's own app with the details filled in, and the page says clearly that nothing is sent until they press send there.
 
-Direct email delivery (optional): create a free access key at [web3forms.com](https://web3forms.com) using the business email, then set `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` in Vercel and redeploy. The form then posts to Web3Forms and shows success only when the service confirms delivery; on failure it shows an error with direct contact options. Web3Forms access keys are designed to be public (they only allow sending to the registered email). Check its current free-plan limits on its pricing page before relying on it, and send a test enquiry after deploying.
+Direct email delivery (optional): set `EMAILJS_SERVICE_ID`, `EMAILJS_TEMPLATE_ID`, `EMAILJS_PUBLIC_KEY` and `EMAILJS_PRIVATE_KEY` in Vercel (server-only, never `NEXT_PUBLIC_`) and redeploy. The Contact and Service Areas forms then post to `/api/contact`, which checks a honeypot, minimum fill time, a best-effort rate limit and the fields, and sends through the EmailJS REST API. The recipient address is set in the EmailJS template. Details: `docs/AI_CONTEXT/API_DOCUMENTATION.md`. Send a test enquiry after deploying.
 
 ## Before publishing: information needed from Nadeem Marbles
 
 Nothing below was invented. Each item is hidden or clearly labelled until supplied.
 
-- [ ] **Owner's name** and preferred title (`site.owner` in `src/data/site.js`). The About page currently says "Founder, Nadeem Marbles".
+- [x] Owner's name (Muhammad Nadeem), address, opening hours (24/7), Facebook and Instagram are set in `src/data/site.js`.
 - [ ] **Confirm the owner portrait.** `public/images/founder-portrait.webp` is the portrait supplied for the project. Confirm the subject approves it and that it is an accurate likeness, or replace it with a real photograph.
 - [ ] **Confirm WhatsApp** is active on +92 316 4593747 (calls go to +92 315 1283438).
-- [ ] **Opening hours and service areas.** Once added to `site.js`, they can be shown on the Contact page. (The business address is already set.)
 - [ ] **Confirm the industries** served (`industries.js`). The page currently asks visitors to confirm availability.
 - [ ] **Real projects.** The six entries in Design Ideas use stock photos. Add real projects (with `illustrative: false`) when photos are available.
-- [ ] **Read the eight blog guides** to make sure the advice matches how Nadeem Marbles works.
-- [ ] **Social media profiles**, if any (`site.socialProfiles`).
+- [ ] **Read the blog posts and guides** (26 in total) to make sure the advice matches how Nadeem Marbles works.
 - [ ] **Logo source file.** The logo is recreated in SVG from the hiring poster (`src/components/shared/LogoMark.js`, `public/images/logo-mark.svg`). Replace it with the original artwork if available.
-- [ ] Years of experience, project counts, certifications, warranties and testimonials: add only verified figures.
+- [ ] Project counts, certifications, warranties and testimonials: add only verified figures (20+ years of experience is owner-confirmed).
 
 ## Images
 

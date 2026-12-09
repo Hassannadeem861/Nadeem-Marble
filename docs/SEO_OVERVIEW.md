@@ -3,7 +3,7 @@
 Everything currently done for search engines on the Nadeem Marbles website, in one place.
 
 - Website: https://nadeem-marble.vercel.app (English `/en`, Urdu `/ur`)
-- Last checked: 2 November 2026
+- Last checked: 9 December 2026 (counts from the production build)
 
 ## At a glance
 
@@ -11,10 +11,10 @@ Everything currently done for search engines on the Nadeem Marbles website, in o
 |---|---|
 | Target market | Karachi first, then the rest of Pakistan |
 | Languages | English and Urdu (right-to-left), each page in both |
-| Indexed pages | 130 URLs in the sitemap (65 pages × 2 languages) |
-| Service pages | 12 |
-| Area pages | 14 Karachi areas, plus a directory of 120 areas |
-| Blog guides | 22 |
+| Indexed pages | 144 URLs in the sitemap (72 pages × 2 languages) |
+| Service pages | 15 |
+| Area pages | 14 Karachi areas, plus a directory of 124 areas |
+| Blog guides | 26 |
 | Free tools | 3D floor preview, room visualizer, tile quantity calculator |
 | Structured data | Business, website, breadcrumbs, articles, services |
 | Local presence | Google Business Profile and Facebook page, both linked |
@@ -29,9 +29,9 @@ Everything currently done for search engines on the Nadeem Marbles website, in o
 
 ## 2. Pages built for search
 
-### Service pages (12)
+### Service pages (15)
 
-Tile installation · Marble installation · 2D/3D surface modelling · Surface design · Pattern and layout planning · Bathroom tile and marble installation · Kitchen tile and marble installation · Marble flooring · Wall cladding and feature walls · Marble polishing and restoration · Staircases and custom marble work · Tile and marble supply.
+Tile installation · Marble installation · 2D/3D surface modelling · Surface design · Pattern and layout planning · Bathroom tile and marble installation · Kitchen tile and marble installation · Marble flooring · Wall cladding and feature walls · Marble polishing and restoration · Staircases and custom marble work · Tile and marble supply · Brick masonry (chonai), including boundary walls · Wall and ceiling plastering · House construction and finishing.
 
 Services the business has not confirmed are not shown to search engines (`noindex`) and stay out of the sitemap.
 
@@ -40,15 +40,17 @@ Services the business has not confirmed are not shown to search engines (`noinde
 Shah Faisal Town, Gulshan-e-Iqbal, Gulistan-e-Johar, Defence (DHA), Clifton, North Nazimabad, PECHS, Bahadurabad, Federal B Area, Nazimabad, Saddar Town, Malir, Korangi and Bahria Town.
 
 - **Unique text:** each area page has its own local content (landmarks and nearby areas), so the pages are not copies of each other.
-- **Service Areas page:** lists all 120 areas the business supplied, with search and a letter filter.
+- **Service Areas page:** lists all 124 areas the business supplied, with search and a letter filter.
 - **No invented coverage:** areas are only added when the business confirms it works there.
 
-### Blog guides (22)
+### Blog guides (26)
 
 | Topic group | Guides |
 |---|---|
 | Cost and planning | Marble flooring cost in Karachi · How to calculate tiles and marble quantity · Floor tile sizes · Tile layout patterns · Commercial marble and tile flooring |
 | Choosing materials | Types of marble in Pakistan · How to choose marble for your home · Marble vs porcelain tiles · Ceramic vs porcelain tiles · Marble vs granite kitchen countertops · Tiles for kitchens and bathrooms · Bedroom and lounge floor tiles · Anti-slip tiles · Porch, terrace and roof tiles · Best marble for stairs in Pakistan |
+| Construction and finishing | House construction sequence in Karachi · Wall plastering guide · Brickwork and plaster cost in Karachi (cost factors, no rates) |
+| Design | Marble floor design ideas |
 | Fixing and care | How marble and tiles should be fixed · Hollow tiles: causes and repair · Tile grouting · Marble stains, cracks and yellowing · How to maintain marble flooring |
 | Using our tools | How to use the 3D floor preview · How to use the room visualizer |
 
@@ -157,14 +159,14 @@ Every page has an Open Graph and Twitter card, with a title, description and ima
   - production build
   - an audit of every page for title and description length, one H1, duplicates and inbound links
   - a crawl of every sitemap URL for errors and broken links
-- **Last full check:** 130 URLs, 0 page errors, 0 broken links, 0 duplicate titles or descriptions.
+- **Last full check (2 November 2026):** 130 URLs, 0 page errors, 0 broken links, 0 duplicate titles or descriptions. On 9 December 2026 the build produced 144 sitemap URLs; the full page crawl was not repeated.
 
 ## 12. Next steps (not done yet)
 
 1. **Google reviews:** ask every satisfied customer for a review. This is the biggest gap for Maps and local results. Once real reviews exist, they can be shown on the site.
 2. **Real project photos:** add photos of finished work in Karachi to the design ideas and area pages.
-3. **More areas:** add KDA Scheme 1, Lalazar, Malir Cantonment and Askari only after the business confirms it works there.
+3. **More areas:** KDA Scheme 1, Old Clifton, Malir Cantonment and Askari 1 to 5 are now confirmed and listed in the area directory (no own pages). Add others only after the business confirms them.
 4. **Custom domain:** moving to a custom domain (for example `nadeemmarbles.com`) would look more trustworthy. The redirect and canonical setup is ready for it.
 5. **Links from other sites:** listings on Pakistani business directories, and mentions from suppliers, architects and interior designers.
 6. **Search Console data:** review it every month and update the pages that get impressions but few clicks.
-7. **More profiles:** add Instagram, TikTok and YouTube to the site and the schema once they exist.
+7. **More profiles:** Instagram is now linked. Add TikTok and YouTube to the site and the schema once they exist.

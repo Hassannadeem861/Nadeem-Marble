@@ -19,5 +19,6 @@
 | eslint, eslint-config-next | ^9 / 16.4.3 | Lint |
 
 ## Cautions
+- `next` 16.4.3 has a moderate advisory fixed in 16.4.6 (site does not use `unstable_cache`). Upgrade only when the owner asks.
 - Do not upgrade Next/React without reading `node_modules/next/dist/docs/` and running a full build: this project relies on Next 16 APIs (`proxy.js`, `cacheComponents`, `globalNotFound`, async `params`).
 - Never add npm `scripts` like `preinstall`/`postinstall` or unknown packages; unexpected changes to `package.json` scripts were part of the malware incidents.

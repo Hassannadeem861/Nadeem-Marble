@@ -1,6 +1,6 @@
 # AI_INSTRUCTIONS — read this first
 
-Nadeem Marbles website: bilingual (English/Urdu, RTL) marketing site for a Karachi tiles and marble installation business. Static content, one API route (contact email). No database, no auth, no CMS.
+Nadeem Marbles website: bilingual (English/Urdu, RTL) marketing site for a Karachi tiles and marble installation business that also does brick masonry, boundary walls, plastering and house finishing (never claim structural, RCC, foundations, electrical or plumbing work). Static content, one API route (contact email). No database, no auth, no CMS.
 
 Live: https://nadeem-marble.vercel.app (Vercel). Repo: GitHub `Hassannadeem861/Nadeem-Marble`, branch `main`.
 
@@ -18,7 +18,7 @@ Next.js 16.4.3 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`),
 | UI text in both languages | `src/dictionaries/en.js`, `src/dictionaries/ur.js` (same key shape) |
 | Services / service page bodies | `src/data/services.js`, `src/data/serviceLandings.js` |
 | Blog posts / guides | `src/data/blogPosts.js` (starter posts + categories), `src/data/blogGuides.js` (guides) |
-| Area pages / area list | `src/data/areaPages.js` (14 pages), `src/data/serviceAreas.js` (120 names, owner-supplied) |
+| Area pages / area list | `src/data/areaPages.js` (14 pages), `src/data/serviceAreas.js` (124 names, owner-supplied) |
 | Images + credits | `src/data/images.js` (registry), files in `public/images/stock/` |
 | Routes | `src/app/[locale]/...` |
 | SEO helpers / JSON-LD | `src/lib/seo.js`, `src/lib/structured-data.js`, `src/app/sitemap.js`, `src/app/robots.js` |
@@ -51,6 +51,8 @@ npm run dev     # localhost:3000 -> redirects to /en
 npm run lint    # eslint
 npm run build   # production build (on Windows, retry once if it fails with EBUSY on .next)
 npm run start
+npm run assets  # regenerate favicon, logo PNG, OG image
+npm run images:audit | images:preview | images:optimize | images:verify   # sharp image checks
 ```
 No automated tests exist. Verify with lint + build, then check the built pages.
 
@@ -60,7 +62,7 @@ Locale redirect + old-host 308 (`src/proxy.js`); hreflang/canonical; sitemap; co
 
 ## Security
 
-- The repo was hit twice by unauthorized pushes that injected obfuscated malware (`init`, `.vscode/tasks.json`, `*.orc` "font" files under `src/app/.../public/fonts`, altered `package.json` scripts). Before pulling, check `git log origin/main` for unexpected commits and never run unknown scripts.
+- The repo was hit five times by unauthorized pushes (stolen token) that injected obfuscated malware: an `init` file, `package.json` scripts changed to `node init && next ...`, hidden code at the end of `eslint.config.mjs`, `.gitignore` dropping `.env*`; earlier also `.vscode/tasks.json` and `*.orc` "font" files under `src/app/.../public/fonts`. Latest bad commit: `4a39a77` (2026-12-09, full list in `CLAUDE.md`). Before any push or pull, `git fetch` and compare `origin/main` with local; inspect unknown commits read-only and never pull, merge or run them.
 - Never commit `.env*` values or `seo-tools` credentials. EmailJS keys are server-only (no `NEXT_PUBLIC_`).
 
 ## Mandatory rules for AI assistants
@@ -77,8 +79,10 @@ Locale redirect + old-host 308 (`src/proxy.js`); hreflang/canonical; sitemap; co
 10. Never invent APIs, database fields, routes, business rules or functionality.
 11. Preserve existing behavior unless the task requires a change.
 12. Run lint and build after changes.
-13. Update these docs when architecture, APIs, components or important behavior change.
+13. Update these docs (and the matching `docs/AI_CONTEXT/` file) when architecture, APIs, components or important behavior change, as part of the plan the owner approved.
 14. Report exactly which files changed and why.
 15. Clearly mention anything that could not be verified.
+16. Audit and report the plan first; edit files only after the owner says "approved".
+17. After every task add a dated entry to `docs/WORKLOG.md` (YYYY-MM-DD, task, files, changes, verification).
 
-Commit or push only when the owner asks.
+Commit or push only when the owner asks. Claude-specific notes and the full rule set: `CLAUDE.md`.
