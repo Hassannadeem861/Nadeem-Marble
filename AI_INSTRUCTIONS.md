@@ -6,7 +6,7 @@ Live: https://nadeem-marble.vercel.app (Vercel). Repo: GitHub `Hassannadeem861/N
 
 ## Stack (exact, from package.json)
 
-Next.js 16.4.3 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`), React 19.3.0, Tailwind CSS 4, shadcn/ui on Base UI (`@base-ui/react`), GSAP 3 (+ `@gsap/react`), three.js 0.186 (3D tile visualizer only, lazy-loaded), Lenis 1.3.26 (smooth scroll), nextjs-toploader 3.9.17, lucide-react. Plain JavaScript (no TypeScript). Node >= 20.9.
+Next.js 16.4.6 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`), React 19.3.0, Tailwind CSS 4, shadcn/ui on Base UI (`@base-ui/react`), GSAP 3 (+ `@gsap/react`), three.js 0.186 (3D tile visualizer only, lazy-loaded), Lenis 1.3.26 (smooth scroll), nextjs-toploader 3.9.17, lucide-react. Plain JavaScript (no TypeScript). Node >= 20.9.
 
 **This Next.js differs from older versions.** Read `node_modules/next/dist/docs/` before using a Next API (see `AGENTS.md`). Middleware is `src/proxy.js` (exports `proxy`), not `middleware.js`.
 

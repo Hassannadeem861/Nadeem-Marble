@@ -2,7 +2,7 @@
 
 | Package | Version | Used for |
 |---|---|---|
-| next | 16.4.3 | Framework (upgraded for a security fix; keep `eslint-config-next` in step) |
+| next | 16.4.6 | Framework (upgraded 2026-12-09 for security fixes; keep `eslint-config-next` in step, both pinned exact) |
 | react, react-dom | 19.3.0 | UI |
 | tailwindcss, @tailwindcss/turbopack | ^4 | Styling (loaded through a Turbopack CSS rule in `next.config.mjs`) |
 | @base-ui/react | ^1.9.0 | Primitives behind `components/ui` (shadcn, `components.json`) |
@@ -16,9 +16,9 @@
 | tw-animate-css | | Animation utilities |
 | sharp (dev) | ^0.35 | Image scripts |
 | shadcn (dev) | ^4 | Component generator |
-| eslint, eslint-config-next | ^9 / 16.4.3 | Lint |
+| eslint, eslint-config-next | ^9 / 16.4.6 | Lint |
 
 ## Cautions
-- `next` 16.4.3 has a moderate advisory fixed in 16.4.6 (site does not use `unstable_cache`). Upgrade only when the owner asks.
+- 2026-12-09: 16.4.3 -> 16.4.6 fixed 7 moderate advisories (`npm audit --omit=dev` = 0). Next upgrades only when the owner asks.
 - Do not upgrade Next/React without reading `node_modules/next/dist/docs/` and running a full build: this project relies on Next 16 APIs (`proxy.js`, `cacheComponents`, `globalNotFound`, async `params`).
 - Never add npm `scripts` like `preinstall`/`postinstall` or unknown packages; unexpected changes to `package.json` scripts were part of the malware incidents.

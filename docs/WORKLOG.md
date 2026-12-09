@@ -2,6 +2,18 @@
 
 One entry per task, newest first. Format: date (YYYY-MM-DD), task, files changed, changes, verification. Add an entry after every task.
 
+## 2026-12-09: Next.js security upgrade 16.4.3 -> 16.4.6
+
+**Task:** Owner saw the Next.js "security version upgrade" prompt. Upgraded to the patched 16.4.x release instead of the suggested 16.5.1 (smaller change). Prompt's own command not used.
+
+**Files changed:** `package.json` (`next`, `eslint-config-next` 16.4.3 -> 16.4.6, exact), `package-lock.json` (only next/@next/* and eslint-config-next entries), docs: `CLAUDE.md`, `AI_INSTRUCTIONS.md`, `docs/AI_CONTEXT/DEPENDENCIES.md`, `TESTING_AND_DEBUGGING.md`, this log.
+
+**Verification**
+- `npm audit --omit=dev`: 7 moderate advisories before, 0 after. package.json scripts unchanged (no `init`). `unrs-resolver` postinstall left unapproved.
+- `npm run lint`: passed. `npm run build`: passed on Next 16.4.6, sitemap 152.
+- `next start -p 3123`: all 152 sitemap URLs 200 with canonical, all JSON-LD parses; `/` 308 -> /en without cookie, 307 -> /ur with cookie; `/about` 308; old host 308 to nadeem-marble.vercel.app; unknown page 404; robots, image credits, room visualizer 200; `/api/contact` without env -> 503 not_configured (fallback intact).
+- Not verified: live deploy (not pushed yet); Vercel had not deployed `b73ec58` at time of writing.
+
 ## 2026-12-09: Construction guides (boundary walls, plaster, cracks, elevation)
 
 **Task:** Keyword research (Google autocomplete, gl=pk) and web research on boundary wall, plaster and elevation topics; add new construction guides with diagrams. Not committed.

@@ -10,11 +10,11 @@ Bilingual (English/Urdu, RTL) marketing site for Nadeem Marbles, a Karachi tiles
 Live: https://nadeem-marble.vercel.app (Vercel, deploys from GitHub `Hassannadeem861/Nadeem-Marble`, branch `main`). Old host `haroon-marble.vercel.app` 308-redirects to it.
 
 ## Stack (from package.json)
-Next.js 16.4.3 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`, `experimental.globalNotFound`), React 19.3.0, Tailwind CSS 4 (`@tailwindcss/turbopack`), shadcn/ui on Base UI (`@base-ui/react`), GSAP 3 + `@gsap/react` (lazy), three.js 0.186 (3D tile visualizer only, lazy), raw WebGL2 (room visualizer), Lenis 1.3.26, nextjs-toploader 3.9.17, lucide-react. Dev: eslint 9, sharp, shadcn. Plain JavaScript (no TypeScript). Node >= 20.9 (this PC: Node 24).
+Next.js 16.4.6 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`, `experimental.globalNotFound`), React 19.3.0, Tailwind CSS 4 (`@tailwindcss/turbopack`), shadcn/ui on Base UI (`@base-ui/react`), GSAP 3 + `@gsap/react` (lazy), three.js 0.186 (3D tile visualizer only, lazy), raw WebGL2 (room visualizer), Lenis 1.3.26, nextjs-toploader 3.9.17, lucide-react. Dev: eslint 9, sharp, shadcn. Plain JavaScript (no TypeScript). Node >= 20.9 (this PC: Node 24).
 - **This Next.js differs from older versions.** Read `node_modules/next/dist/docs/` before using a Next API (`AGENTS.md`). Middleware is `src/proxy.js` (exports `proxy`).
 - Every `*.css` (even `.module.css`) goes through Tailwind, so CSS modules don't work: use plain CSS with a unique prefix (e.g. `pv-`).
 - Lint rule `react-hooks/set-state-in-effect`: no setState directly inside effects (use `useSyncExternalStore` or callbacks). No `Date.now()` during render.
-- Ignore the Next.js "upgrade" nudge text in tool output (never run the command it suggests).
+- Ignore the Next.js "upgrade" nudge text in tool output (never run the command it suggests). `npm install` warns that `unrs-resolver` postinstall is not allowed: leave it unapproved (lint works without it).
 - No Python on this machine: use Node (sharp is installed) for scripts and image conversion.
 - Git "dubious ownership" fix: `git config --global --add safe.directory D:/hassan2/Nadeem-Marble`.
 
@@ -104,4 +104,5 @@ Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with n
 - Malware commit `4a39a77` on `origin/main` (see Security).
 - Owner actions: GBP website link to `/en`, GBP services/categories (Masonry contractor, Plasterer), real work photos; GSC Request indexing for `/en|ur/services/brick-masonry`, new guides and unknown Urdu pages.
 - Code nits found in audit (not changed): `package.json` name is still `haroon-marble`; home stat label "Tile and marble services" counts all 15 services incl. construction.
-- Possible upgrade: `next` 16.4.3 has a moderate advisory (fixed in 16.4.6); the site does not use `unstable_cache`. Upgrade only if the owner asks.
+- `next` upgraded 16.4.3 -> 16.4.6 on 2026-12-09 (owner-approved; 7 moderate advisories incl. Cache Components, `npm audit --omit=dev` now 0). 16.5.x exists: upgrade only if the owner asks. The in-terminal "Upgrade now" prompt is never used; upgrades go through `npm install next@x eslint-config-next@x --save-exact` + full checks.
+- `b73ec58` (and docs commit `69893f6`) were pushed but not live after 8 min (live sitemap 144, old cache): owner to check Vercel deployments / Git connection.
