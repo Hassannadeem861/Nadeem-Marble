@@ -185,6 +185,111 @@ function frontElevation() {
   return svg(b);
 }
 
+// Small helpers for the tile, kitchen and terrazzo drawings.
+const grid = (x, y, w, h, tw, th, fill, line = "#ffffff", lw = 3) => {
+  let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/>`;
+  for (let gx = x + tw; gx < x + w; gx += tw) s += `<rect x="${gx - lw / 2}" y="${y}" width="${lw}" height="${h}" fill="${line}"/>`;
+  for (let gy = y + th; gy < y + h; gy += th) s += `<rect x="${x}" y="${gy - lw / 2}" width="${w}" height="${lw}" fill="${line}"/>`;
+  return s;
+};
+const dimV = (x, y1, y2) =>
+  `<line x1="${x}" y1="${y1}" x2="${x}" y2="${y2}" stroke="${C.charcoal}" stroke-width="4"/><line x1="${x - 16}" y1="${y1}" x2="${x + 16}" y2="${y1}" stroke="${C.charcoal}" stroke-width="4"/><line x1="${x - 16}" y1="${y2}" x2="${x + 16}" y2="${y2}" stroke="${C.charcoal}" stroke-width="4"/>`;
+const dimH = (y, x1, x2) =>
+  `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="${C.charcoal}" stroke-width="4"/><line x1="${x1}" y1="${y - 16}" x2="${x1}" y2="${y + 16}" stroke="${C.charcoal}" stroke-width="4"/><line x1="${x2}" y1="${y - 16}" x2="${x2}" y2="${y + 16}" stroke="${C.charcoal}" stroke-width="4"/>`;
+// Deterministic pseudo-random numbers, so the chips look the same on every run.
+let seed = 7;
+const rand = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+const chips = (x, y, w, h, n, colours) => {
+  let s = "";
+  for (let i = 0; i < n; i++) {
+    const r = 3 + rand() * 9;
+    s += `<circle cx="${(x + r + rand() * (w - 2 * r)).toFixed(1)}" cy="${(y + r + rand() * (h - 2 * r)).toFixed(1)}" r="${r.toFixed(1)}" fill="${colours[i % colours.length]}"/>`;
+  }
+  return s;
+};
+
+// 6. Four bathroom wall tile designs, shown as wall elevations.
+function bathroomDesigns() {
+  let b = `<rect width="${W}" height="${H}" fill="${C.ivory}"/>`;
+  const top = 90;
+  const floor = 650;
+  const vanity = (x) =>
+    `<rect x="${x + 90}" y="${floor - 150}" width="140" height="150" fill="#8a6a4a"/><rect x="${x + 80}" y="${floor - 160}" width="160" height="14" fill="#efeae2"/>` +
+    `<rect x="${x + 110}" y="${floor - 340}" width="100" height="140" rx="10" fill="#c9d6de" stroke="${C.charcoal}" stroke-width="5"/>`;
+  // a) same light tile floor to ceiling
+  b += grid(70, top, 320, floor - top, 80, 80, "#ece8e1", "#d6d0c5") + grid(70, floor, 320, 60, 80, 60, "#ddd6ca", "#c6bfb2") + vanity(70);
+  // b) marble-look feature wall behind the vanity
+  b += grid(450, top, 320, floor - top, 80, 160, "#e9e6e0", "#d6d0c5");
+  b += `<rect x="530" y="${top}" width="160" height="${floor - top}" fill="#f4f2ee"/>`;
+  for (const d of ["M540 120 q40 90 10 180 t60 200", "M600 100 q-20 120 40 220 t20 230", "M660 140 q30 80 -10 160 t30 220"])
+    b += `<path d="${d}" fill="none" stroke="#9c9890" stroke-width="3"/>`;
+  b += grid(450, floor, 320, 60, 80, 60, "#bdb5a8", "#a59d90") + vanity(450);
+  // c) tiles to part height with a border, paint above
+  b += `<rect x="830" y="${top}" width="320" height="${floor - top}" fill="#dfe6e3"/>`;
+  b += grid(830, 380, 320, floor - 380, 64, 54, "#f1efea", "#d6d0c5") + `<rect x="830" y="368" width="320" height="16" fill="${C.goldDeep}"/>`;
+  b += `<rect x="930" y="${floor - 120}" width="120" height="120" rx="12" fill="#fbfbfa" stroke="#bbb" stroke-width="3"/><rect x="945" y="${floor - 200}" width="90" height="80" rx="6" fill="#fbfbfa" stroke="#bbb" stroke-width="3"/>`;
+  b += grid(830, floor, 320, 60, 64, 60, "#cfc8bb", "#b7afa2");
+  // d) dark floor, light walls with stacked vertical tiles, shower niche and glass
+  b += grid(1210, top, 320, floor - top, 64, 160, "#f3f1ed", "#d9d4cb");
+  b += `<rect x="1300" y="280" width="140" height="90" fill="#c9c1b3" stroke="#a9a091" stroke-width="4"/>`;
+  b += `<rect x="1290" y="${top + 40}" width="6" height="${floor - top - 40}" fill="#9fb3c3"/><rect x="1296" y="${top + 40}" width="234" height="${floor - top - 40}" fill="#bcd3de" opacity="0.25"/>`;
+  b += grid(1210, floor, 320, 60, 80, 60, "#3a3f44", "#555b61");
+  for (const x of [70, 450, 830, 1210]) b += `<rect x="${x}" y="${top}" width="320" height="${floor + 60 - top}" fill="none" stroke="${C.plasterDark}" stroke-width="4"/>`;
+  [230, 610, 990, 1370].forEach((x, i) => (b += marker(x, 800, i + 1)));
+  return svg(b);
+}
+
+// 7. Kitchen platform: side section with the main dimensions (left), front view (right).
+function kitchenPlatform() {
+  let b = `<rect width="${W}" height="${H}" fill="${C.ivory}"/>`;
+  const floor = 820;
+  const s = 3.5; // px per cm in the section
+  const topY = floor - 91 * s; // about 91 cm to the worktop
+  const tileTop = topY - 45 * s; // about 45 cm of splashback
+  b += `<rect x="0" y="${floor}" width="${W}" height="${H - floor}" fill="${C.ground}"/>`;
+  // section: wall, base, worktop, wall cabinet
+  b += `<rect x="150" y="40" width="60" height="${floor - 40}" fill="url(#hatch)"/>`;
+  b += grid(210, tileTop, 14, topY - tileTop, 14, 36, "#e9e4da", "#cfc6b6", 2);
+  b += `<rect x="210" y="${topY + 12}" width="${60 * s}" height="${floor - topY - 12}" fill="#b08a62"/>`;
+  b += `<rect x="${210 + 60 * s - 25}" y="${floor - 35}" width="25" height="35" fill="${C.ivory}"/>`; // toe kick recess
+  b += `<rect x="210" y="${topY}" width="${62 * s}" height="14" fill="#5d6166"/>`; // stone worktop
+  b += `<rect x="210" y="${tileTop - 70 * s}" width="${30 * s}" height="${70 * s}" fill="#c6a47e"/>`; // wall cabinet
+  b += dimV(540, topY, floor) + dimH(topY - 30, 210, 210 + 62 * s) + dimV(540, tileTop, topY);
+  b += marker(600, (topY + floor) / 2, 1) + marker(320, topY - 90, 2) + marker(600, (tileTop + topY) / 2, 3) + marker(262, tileTop - 35 * s, 4) + marker(395, floor + 40, 5);
+  // front view
+  const fx = 760;
+  const fw = 760;
+  b += `<rect x="${fx}" y="40" width="${fw}" height="${floor - 40}" fill="#efe9de"/>`;
+  b += grid(fx, tileTop, fw, topY - tileTop, 76, 52, "#f6f3ee", "#d3cabb");
+  for (let x = fx; x < fx + fw; x += 190) b += `<rect x="${x + 4}" y="${tileTop - 70 * s}" width="182" height="${70 * s - 8}" fill="#c6a47e" stroke="#a88660" stroke-width="4"/>`;
+  b += `<rect x="${fx}" y="${topY}" width="${fw}" height="14" fill="#5d6166"/>`;
+  for (let x = fx; x < fx + fw; x += 190) b += `<rect x="${x + 4}" y="${topY + 20}" width="182" height="${floor - topY - 60}" fill="#b08a62" stroke="#94704b" stroke-width="4"/>`;
+  b += `<rect x="${fx + 90}" y="${topY - 6}" width="200" height="10" rx="4" fill="${C.iron}"/><rect x="${fx + 480}" y="${topY - 4}" width="170" height="8" rx="4" fill="#9aa3ab"/>`;
+  b += marker(fx + fw / 2, (tileTop + topY) / 2, 6);
+  return svg(b);
+}
+
+// 8. Chips (terrazzo) floor: layers in section (left) and the finished floor from above (right).
+function terrazzoLayers() {
+  let b = `<rect width="${W}" height="${H}" fill="${C.ivory}"/>`;
+  const colours = ["#f2efe9", "#9b958b", "#2f3338", "#c9b48f", "#7d8a8f"];
+  // section, thickness not to scale
+  b += `<rect x="90" y="560" width="680" height="240" fill="url(#hatch)"/>`;
+  b += `<rect x="90" y="470" width="680" height="90" fill="${C.plasterDark}"/>`;
+  b += `<rect x="90" y="400" width="680" height="70" fill="#d9d3c8"/>` + chips(90, 400, 680, 70, 170, colours);
+  b += `<rect x="90" y="396" width="680" height="5" fill="#ffffff" opacity="0.8"/>`;
+  b += `<rect x="426" y="400" width="8" height="100" fill="${C.gold}"/>`;
+  b += marker(220, 680, 1) + marker(220, 515, 2) + marker(640, 330, 3) + marker(430, 330, 4);
+  b += `<line x1="640" y1="357" x2="640" y2="400" stroke="${C.charcoal}" stroke-width="4"/><line x1="430" y1="357" x2="430" y2="400" stroke="${C.charcoal}" stroke-width="4"/>`;
+  // top view with divider strips
+  b += `<rect x="880" y="110" width="620" height="660" fill="#d9d3c8"/>` + chips(880, 110, 620, 660, 1500, colours);
+  for (const x of [1086, 1293]) b += `<rect x="${x - 3}" y="110" width="6" height="660" fill="${C.gold}"/>`;
+  for (const y of [330, 550]) b += `<rect x="880" y="${y - 3}" width="620" height="6" fill="${C.gold}"/>`;
+  b += `<rect x="880" y="110" width="620" height="660" fill="none" stroke="${C.plasterDark}" stroke-width="6"/>`;
+  b += marker(1190, 820, 5);
+  return svg(b);
+}
+
 mkdirSync(OUT, { recursive: true });
 const jobs = {
   "boundary-wall-styles": boundaryStyles(),
@@ -192,6 +297,9 @@ const jobs = {
   "plaster-layers": plasterLayers(),
   "plaster-crack-types": crackTypes(),
   "front-elevation-finishes": frontElevation(),
+  "bathroom-tile-designs": bathroomDesigns(),
+  "kitchen-platform-dimensions": kitchenPlatform(),
+  "chips-flooring-layers": terrazzoLayers(),
 };
 for (const [name, markup] of Object.entries(jobs)) {
   await sharp(Buffer.from(markup)).webp({ quality: 82 }).toFile(`${OUT}/${name}.webp`);

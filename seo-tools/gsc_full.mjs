@@ -19,7 +19,7 @@ const DIR = path.dirname(fileURLToPath(import.meta.url));
 const CREDS = path.join(DIR, "credentials.json");
 const TOKEN = path.join(DIR, "token.json");
 const OUT = path.join(DIR, "gsc_full_report.md");
-const MAX_INSPECT = 60; // kitne URLs ka index status check karna hai
+const MAX_INSPECT = 250; // kitne URLs ka index status check karna hai (poori sitemap + performance pages)
 
 /* ---------- Login ---------- */
 function openBrowser(url) {
@@ -141,6 +141,41 @@ const metricCells = (r) => [
 ];
 const toRow = (r, site) => [...(r.keys || []).map((k) => clean(k, site)), ...metricCells(r)];
 
+// GSC rows clicks ke hisab se bhejta hai; 0-click rows A-Z aati hain aur rowLimit par kat jati hain.
+// Is liye sab rows mangwa kar khud impressions ke hisab se sort karte hain.
+const ALL = 25000; // API ki max rows
+const byImpr = (r) => [...r].sort((a, b) => b.impressions - a.impressions || b.clicks - a.clicks);
+const total = (r) =>
+  r.reduce((t, x) => ({ clicks: t.clicks + x.clicks, impressions: t.impressions + x.impressions }), {
+    clicks: 0,
+    impressions: 0,
+  });
+const signed = (n) => (n > 0 ? `+${n}` : String(n));
+const keyOf = (r) => (r.keys || []).join("|");
+
+// Is period ki rows + pichle period ke impressions aur position
+function withPrev(cur, prev, site, limit) {
+  const p = new Map(prev.map((x) => [keyOf(x), x]));
+  return byImpr(cur)
+    .slice(0, limit)
+    .map((x) => {
+      const o = p.get(keyOf(x));
+      return [...toRow(x, site), o ? o.impressions : 0, signed(x.impressions - (o ? o.impressions : 0)), o ? o.position.toFixed(1) : "-"];
+    });
+}
+
+// Pichle period mein jin rows par clicks aaye the, ab un ka kya haal hai (sab se zyada girawat pehle)
+function clickChanges(cur, prev, site, limit) {
+  const c = new Map(cur.map((x) => [keyOf(x), x]));
+  const keys = new Set([...prev.filter((x) => x.clicks > 0).map(keyOf), ...cur.filter((x) => x.clicks > 0).map(keyOf)]);
+  const p = new Map(prev.map((x) => [keyOf(x), x]));
+  return [...keys]
+    .map((k) => ({ k, now: c.get(k)?.clicks || 0, before: p.get(k)?.clicks || 0 }))
+    .sort((a, b) => a.now - a.before - (b.now - b.before))
+    .slice(0, limit)
+    .map((x) => [clean(x.k, site), x.before, x.now, signed(x.now - x.before)]);
+}
+
 /* ---------- Sitemaps + Index status ---------- */
 async function fetchText(u) {
   const r = await fetch(u);
@@ -210,31 +245,78 @@ async function run(auth, site, days, rows) {
     })
   );
 
-  // 3) Queries
-  const queries = await safe("Top queries", async () => {
-    const r = await perf(sc, site, ["query"], S, E, rows);
-    return mdTable("Top queries", ["Query", "Clicks", "Impr", "CTR%", "Pos"], r.map((x) => toRow(x, site)));
-  });
-  parts.push(queries);
+  const prevCols = ["Impr pehle", "Impr farq", "Pos pehle"];
+
+  // 3) Queries (impressions ke hisab se, pichle period ke saath)
+  parts.push(
+    await safe("Top queries", async () => {
+      const cur = await perf(sc, site, ["query"], S, E, ALL);
+      const prev = await perf(sc, site, ["query"], PS, PE, ALL);
+      const isBrand = (x) => /nadeem|نديم|ندیم/i.test(x.keys[0]);
+      const b = total(cur.filter(isBrand));
+      const nb = total(cur.filter((x) => !isBrand(x)));
+      const pb = total(prev.filter(isBrand));
+      const pnb = total(prev.filter((x) => !isBrand(x)));
+      const brand = mdTable(
+        "Brand vs non-brand queries",
+        ["Type", "Clicks", "Impr", "Clicks pehle", "Impr pehle"],
+        [
+          ["Brand (nadeem)", b.clicks, b.impressions, pb.clicks, pb.impressions],
+          ["Non-brand", nb.clicks, nb.impressions, pnb.clicks, pnb.impressions],
+        ],
+        `Is period mein ${cur.length} queries mili (pehle ${prev.length}). GSC kuch anonymous queries nahi dikhata, is liye total Summary se kam ho sakta hai.`
+      );
+      const top = mdTable(
+        `Top queries (impressions ke hisab se, ${Math.min(rows, cur.length)} rows)`,
+        ["Query", "Clicks", "Impr", "CTR%", "Pos", ...prevCols],
+        withPrev(cur, prev, site, rows)
+      );
+      const changes = mdTable(
+        "Clicks kahan badle (queries)",
+        ["Query", "Clicks pehle", "Clicks ab", "Farq"],
+        clickChanges(cur, prev, site, 30),
+        "Sab se zyada girawat upar."
+      );
+      return brand + "\n" + top + "\n" + changes;
+    })
+  );
 
   // 4) Pages (aur unki list index check ke liye)
   let perfPages = [];
   parts.push(
     await safe("Top pages", async () => {
-      const r = await perf(sc, site, ["page"], S, E, rows);
-      perfPages = r.map((x) => x.keys[0]);
-      return mdTable("Top pages", ["Page", "Clicks", "Impr", "CTR%", "Pos"], r.map((x) => toRow(x, site)));
+      const cur = await perf(sc, site, ["page"], S, E, ALL);
+      const prev = await perf(sc, site, ["page"], PS, PE, ALL);
+      perfPages = byImpr(cur).map((x) => x.keys[0]);
+      const top = mdTable(
+        `Top pages (impressions ke hisab se, ${Math.min(rows, cur.length)} rows)`,
+        ["Page", "Clicks", "Impr", "CTR%", "Pos", ...prevCols],
+        withPrev(cur, prev, site, rows)
+      );
+      const changes = mdTable(
+        "Clicks kahan badle (pages)",
+        ["Page", "Clicks pehle", "Clicks ab", "Farq"],
+        clickChanges(cur, prev, site, 30),
+        "Sab se zyada girawat upar."
+      );
+      const noClick = byImpr(cur.filter((x) => x.position <= 10 && x.clicks === 0)).slice(0, 30);
+      const ctrFix = mdTable(
+        "Page 1 par lekin 0 click (title/description theek karo)",
+        ["Page", "Clicks", "Impr", "CTR%", "Pos"],
+        noClick.map((x) => toRow(x, site))
+      );
+      return top + "\n" + changes + "\n" + ctrFix;
     })
   );
 
   // 5) Query + page (kaun si keyword kaun se page par aa rahi hai)
   parts.push(
     await safe("Query x Page", async () => {
-      const r = await perf(sc, site, ["query", "page"], S, E, rows * 2);
+      const r = byImpr(await perf(sc, site, ["query", "page"], S, E, ALL));
       const table = mdTable(
-        "Query x Page (kaun si keyword kaun se page par)",
+        `Query x Page (kaun si keyword kaun se page par, top ${Math.min(rows * 2, r.length)} of ${r.length})`,
         ["Query", "Page", "Clicks", "Impr", "CTR%", "Pos"],
-        r.map((x) => toRow(x, site))
+        r.slice(0, rows * 2).map((x) => toRow(x, site))
       );
       // Quick wins: position 5 se 30 ke beech, impressions ke hisab se
       const wins = r
@@ -253,13 +335,15 @@ async function run(auth, site, days, rows) {
   // 5b) Urdu pages ki queries alag (upar wali table mein aksar nahi aatin)
   parts.push(
     await safe("Urdu pages ki queries", async () => {
-      const r = await perf(sc, site, ["query", "page"], S, E, rows, [
+      const r = await perf(sc, site, ["query", "page"], S, E, ALL, [
         { dimension: "page", operator: "contains", expression: "/ur/" },
       ]);
       return mdTable(
         "Urdu pages ki queries (log Urdu pages ko kin searches par dekh rahe hain)",
         ["Query", "Page", "Clicks", "Impr", "CTR%", "Pos"],
-        r.sort((a, b) => b.impressions - a.impressions).map((x) => toRow(x, site))
+        byImpr(r)
+          .slice(0, rows)
+          .map((x) => toRow(x, site))
       );
     })
   );
@@ -267,8 +351,15 @@ async function run(auth, site, days, rows) {
   // 6) Countries
   parts.push(
     await safe("Countries", async () => {
-      const r = await perf(sc, site, ["country"], S, E, 20);
-      return mdTable("Countries", ["Country", "Clicks", "Impr", "CTR%", "Pos"], r.map((x) => toRow(x, site)));
+      const r = byImpr(await perf(sc, site, ["country"], S, E, ALL));
+      const pk = total(r.filter((x) => x.keys[0] === "pak"));
+      const rest = total(r.filter((x) => x.keys[0] !== "pak"));
+      return mdTable(
+        "Countries (impressions ke hisab se, top 20)",
+        ["Country", "Clicks", "Impr", "CTR%", "Pos"],
+        r.slice(0, 20).map((x) => toRow(x, site)),
+        `Pakistan: ${pk.clicks} clicks, ${pk.impressions} impr | Baqi duniya: ${rest.clicks} clicks, ${rest.impressions} impr (${r.length} mulk).`
+      );
     })
   );
 

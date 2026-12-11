@@ -2,6 +2,62 @@
 
 One entry per task, newest first. Format: date (YYYY-MM-DD), task, files changed, changes, verification. Add an entry after every task.
 
+## 2026-12-11: Market rates, Google review button, GSC script fix
+
+**Task:** Owner approved: (B) add other sites' published rates with source and date; a "Review us on Google" button on every page; fix `seo-tools/gsc_full.mjs`. Owner's 20 "Sample Customer" reviews were refused (fabricated testimonials). Not committed.
+
+**Files changed**
+- `src/data/blogGuides.js` (`marble-flooring-cost-karachi`): new section "Marble price per sq ft: published rates (December 2026)" en + ur (marble table from Smart Construction Sep 2026 + StoneMarket Dec 2026, labour table from Smart Construction, source/basis notes), intro sentence no longer says "does not list prices", new `seoTitle` "Marble Price per Sq Ft in Pakistan and Karachi", new excerpt, `updated` 2026-12-11.
+- `src/components/layout/Footer.js`, `src/dictionaries/en.js`, `ur.js`: review prompt + button (`footer.reviewPrompt`, `footer.reviewCta`) linking to `mapsHref` (GBP listing by CID; a direct "write review" link needs the Place ID or GBP's own review link, which we do not have).
+- `seo-tools/gsc_full.mjs`: fetch all rows (25000) and sort by impressions (fixes A-Z cut-off); previous-period columns on queries and pages; brand vs non-brand table; "Clicks kahan badle" tables for queries and pages; "Page 1 par lekin 0 click" table; countries sorted with Pakistan vs rest line; `MAX_INSPECT` 60 -> 250.
+- Docs: `CLAUDE.md`, `AI_INSTRUCTIONS.md` (rates exception, no sample reviews, review button), this log.
+
+**Sources (read 11 Dec 2026):** smartconstruction.pk/calculators/marble and /tile (updated 30 Sep 2026, Lahore dealer quotes, material only / labour only); stonemarket.pk/rate-list (Dec 2026, supply-only min-max listings, northern cities, no Karachi row). civilconstructionguide.com not used (figures conflict, labour rates not read verbatim).
+
+**Verification**
+- `npx eslint` on 5 changed files: passed. `npm run build`: passed, sitemap 158.
+- `next start -p 3123`: cost guide en/ur 200, titles ok, descriptions 148/136, 2 tables render, JSON-LD parses. All 158 sitemap URLs 200 and every one has the review button with the GBP link; also contact, image credits and 404 page.
+- GSC script: `node --check` ok, lint ok. Live run NOT done: Google token expired and the script needs the owner to log in in the browser. Owner to run `cd seo-tools && node gsc_full.mjs https://nadeem-marble.vercel.app/`. Old report backed up in the session scratchpad.
+- Not verified: live site (not pushed; malware commit `4a39a77` still on `origin/main`).
+
+## 2026-12-11: Keyword research + 3 new guides (bathroom design, kitchen platform, chips flooring)
+
+**Task:** Google autocomplete research (gl=pk, 40 seeds), then new guides for uncovered topics. Owner approved the plan; owner did not answer whether they do chips flooring or kitchen platform slabs, or give rates, so no service claims and no prices. Not committed.
+
+**Files changed**
+- `src/data/blogGuides.js`: 3 new guides (en + ur, 3 FAQs each): `bathroom-tiles-design-ideas-pakistan`, `kitchen-platform-height-size-and-material`, `chips-flooring-vs-marble-flooring`.
+- `src/data/images.js`: `illoBathroomDesigns`, `illoKitchenPlatform`, `illoChipsFlooring` (en/ur alt, `credit: null`).
+- `scripts/generate-construction-illustrations.mjs`: 3 new drawings + helpers (`grid`, `dimV`, `dimH`, seeded `chips`); `public/images/illustrations/` 3 new WebP (old 5 files byte-identical after re-run).
+- Docs: `CLAUDE.md` (29 guides, sitemap 158), `docs/AI_CONTEXT/SEO_AND_PERFORMANCE.md` (158), this log.
+
+**Research notes**
+- Gaps found: bathroom tiles design (many "2026" suggestions), kitchen platform height/size/material, chips flooring / terrazzo vs marble. Price/rate queries have the most demand but need owner rates.
+- Already covered, so not changed: marble names (Botticino, Sunny Grey, Ziarat in `types-of-marble-in-pakistan`), "marble vs tiles which is better" + granite (`marble-vs-porcelain-tiles`). "Verona" marble not added (no reliable source). Waterproofing / grey structure skipped (not offered).
+- Kitchen sizes (36 in height, 24/25 in depth, 18 in gap, 12 in wall cabinets, 36-42 in walkway) from Bob Vila / Angi / Hunker kitchen planning articles; terrazzo process (chips in cement or resin, divider strips for crack control, wet grinding, grout, polish) from NIST BEES and GSA terrazzo procedures.
+
+**Verification**
+- `npx eslint` on 3 changed code/data files: passed. `npm run build`: passed. Sitemap 158 (was 152), all 3 slugs included.
+- `next start -p 3123`: 6 new pages 200, one H1, figure renders, titles 39 to 52 chars, descriptions 125 to 154, canonical correct, hreflang en/ur/x-default, JSON-LD parses; 121 internal links + illustration files all 200; `/en/blog`, `/ur/blog`, `/en/image-credits` 200. Inline links render as anchors (raw `[text](/path)` appears only inside the RSC payload, same as existing guides).
+- Illustrations checked visually.
+- Not verified: live site (not pushed; `origin/main` still has malware commit `4a39a77`), how the Urdu reads to a native reviewer, search volumes (autocomplete shows phrasing only).
+
+## 2026-12-11: GSC report fixes (tile size chart, Urdu plaster title)
+
+**Task:** Act on `seo-tools/gsc_full_report.md` (11 Nov to 8 Dec). Not committed.
+
+**Files changed:** `src/data/blogGuides.js`, this log.
+
+**Changes**
+- `floor-tile-sizes-guide`: new `seoTitle` ("Floor Tile Sizes Chart: Inches, cm, mm and Feet" + ur), excerpt now mentions feet and 60x60 cm = about 24x24 in, new en/ur section "cm to inches and feet" (conversion table + how to convert + area per 60x60 tile, link to quantity calculator), `updated` 2026-12-11. Reason: 490 impressions, 0 clicks, queries like "60x60 tiles in inches", "size chart", "size in feet".
+- `wall-plastering-guide`: Urdu `seoTitle` now leads with "پلستر کا کام" (Urdu page had 149 impressions at position 5, 0 clicks).
+- Checked and left as is: kitchen service SEO title already targets "kitchen marble slab" (worktop supply not confirmed by owner, so no new claims); grouting guide already covers types and colours.
+
+**Verification**
+- `npx eslint src/data/blogGuides.js`: passed. `npm run build`: passed. Sitemap 152.
+- `next start -p 3123`: 4 changed pages 200, titles correct, descriptions 142 to 151 chars, canonical correct, hreflang en/ur/x-default, JSON-LD parses, conversion table renders, no raw `[text](/path)`; calculator link 200.
+- Conversions are arithmetic (1 in = 2.54 cm, 1 m² = 10.764 sq ft).
+- Not verified: live site (not pushed; `origin/main` still has malware commit `4a39a77`), effect on CTR (check GSC in 3 to 4 weeks).
+
 ## 2026-12-09: Next.js security upgrade 16.4.3 -> 16.4.6
 
 **Task:** Owner saw the Next.js "security version upgrade" prompt. Upgraded to the patched 16.4.x release instead of the suggested 16.5.1 (smaller change). Prompt's own command not used.

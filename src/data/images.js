@@ -406,6 +406,36 @@ export const images = {
     },
     credit: null,
   },
+  illoBathroomDesigns: {
+    src: "/images/illustrations/bathroom-tile-designs.webp",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "Illustration of four bathroom tile designs: one tile floor to ceiling, a marble-look feature wall, tiles to part height with paint above, and a dark floor with a shower niche",
+      ur: "باتھ روم ٹائل کے چار ڈیزائن کا خاکہ: فرش سے چھت تک ایک ٹائل، ماربل نما فیچر وال، آدھی دیوار تک ٹائل اور اوپر رنگ، اور گہرا فرش اور شاور طاق",
+    },
+    credit: null,
+  },
+  illoKitchenPlatform: {
+    src: "/images/illustrations/kitchen-platform-dimensions.webp",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "Illustration of a kitchen platform in side section and front view, with numbered height, depth, splashback and wall cabinet positions",
+      ur: "کچن پلیٹ فارم کا سائیڈ اور سامنے کا خاکہ، جس میں اونچائی، گہرائی، اسپلیش بیک اور اوپری کیبنٹ کی جگہ نمبروں سے دکھائی گئی ہے",
+    },
+    credit: null,
+  },
+  illoChipsFlooring: {
+    src: "/images/illustrations/chips-flooring-layers.webp",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "Illustration of chips (terrazzo) flooring: base slab, bed, chips topping and divider strip in section, and a finished floor with strips from above",
+      ur: "چپس (ٹیرازو) فرش کا خاکہ: نیچے کا سلیب، بیڈ، چپس کی تہہ اور ڈیوائیڈر پٹی، اور اوپر سے پٹیوں والا تیار فرش",
+    },
+    credit: null,
+  },
 };
 
 export function getImage(key) {

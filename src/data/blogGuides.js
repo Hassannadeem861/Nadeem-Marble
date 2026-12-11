@@ -122,14 +122,18 @@ export const guidePosts = [
     slug: "floor-tile-sizes-guide",
     category: "planning",
     published: "2026-10-15",
-    updated: "2026-10-20",
-    readingMinutes: 6,
+    updated: "2026-12-11",
+    readingMinutes: 7,
     cover: "floorPolishedMarble",
     relatedServices: ["tile-installation", "pattern-and-layout-planning"],
     title: { en: "Standard Floor Tile Sizes in Inches, cm and mm", ur: "فرش ٹائل کے معیاری سائز: انچ، سینٹی میٹر اور ملی میٹر میں" },
+    seoTitle: {
+      en: "Floor Tile Sizes Chart: Inches, cm, mm and Feet",
+      ur: "ٹائل سائز چارٹ: انچ، سینٹی میٹر، ملی میٹر اور فٹ",
+    },
     excerpt: {
-      en: "From 12x12 to 24x48 inches: the common floor tile sizes in Pakistan with their cm and mm equivalents, and which size suits each room.",
-      ur: "12x12 سے 24x48 انچ تک: پاکستان میں عام فرش ٹائل سائز، ان کے سینٹی میٹر اور ملی میٹر برابر، اور ہر کمرے کے لیے موزوں سائز۔",
+      en: "Floor tile size chart in inches, cm, mm and feet: 60x60 cm is about 24x24 inches (2x2 ft). Common sizes in Pakistan and which suits each room.",
+      ur: "انچ، سینٹی میٹر، ملی میٹر اور فٹ میں ٹائل سائز چارٹ: 60x60 سینٹی میٹر تقریباً 24x24 انچ (2x2 فٹ) ہے۔ پاکستان کے عام سائز اور ہر کمرے کے لیے موزوں سائز۔",
     },
     content: {
       en: [
@@ -150,6 +154,22 @@ export const guidePosts = [
           },
         },
         { p: "Exact sizes vary by manufacturer, so check the box before planning the layout." },
+        { h2: "Tile size conversion: cm to inches and feet" },
+        {
+          table: {
+            head: ["Size (cm)", "Size (mm)", "Exact inches", "About (feet)"],
+            rows: [
+              ["30x30", "300x300", "11.8 x 11.8", "1 x 1 ft"],
+              ["40x40", "400x400", "15.7 x 15.7", "1.3 x 1.3 ft"],
+              ["30x60", "300x600", "11.8 x 23.6", "1 x 2 ft"],
+              ["60x60", "600x600", "23.6 x 23.6", "2 x 2 ft"],
+              ["80x80", "800x800", "31.5 x 31.5", "2.6 x 2.6 ft"],
+              ["60x120", "600x1200", "23.6 x 47.2", "2 x 4 ft"],
+              ["20x120", "200x1200", "7.9 x 47.2", "0.66 x 4 ft"],
+            ],
+          },
+        },
+        { p: "To convert any size yourself, divide centimetres by 2.54 to get inches, and divide inches by 12 to get feet. For area, one 60x60 cm tile covers 0.36 square metres, which is about 3.9 square feet, so ten of them cover about 39 square feet. For a full room, use our [tile and marble quantity calculator](/blog/calculate-tiles-and-marble-quantity)." },
         { h2: "Bathroom and wall tile sizes" },
         { p: "Wall tiles are usually rectangular. In Pakistan, 10x20 inch (about 25x50 cm, 250x500 mm) and 12x24 inch (30x60 cm, 300x600 mm) tiles are commonly sold for bathrooms, and 12x24 works on bathroom floors too. Big sizes such as 24x48 give a wall fewer joints, but they need a flat, true wall to sit on; see our [wall plastering guide](/blog/wall-plastering-guide)." },
         { h2: "How size affects the result" },
@@ -191,6 +211,22 @@ export const guidePosts = [
           },
         },
         { p: "اصل سائز بنانے والی کمپنی کے مطابق بدلتے ہیں، اس لیے لے آؤٹ بنانے سے پہلے ڈبہ چیک کریں۔" },
+        { h2: "ٹائل سائز کی تبدیلی: سینٹی میٹر سے انچ اور فٹ" },
+        {
+          table: {
+            head: ["سائز (سینٹی میٹر)", "سائز (ملی میٹر)", "ٹھیک انچ", "تقریباً (فٹ)"],
+            rows: [
+              ["30x30", "300x300", "11.8 x 11.8", "1 x 1 فٹ"],
+              ["40x40", "400x400", "15.7 x 15.7", "1.3 x 1.3 فٹ"],
+              ["30x60", "300x600", "11.8 x 23.6", "1 x 2 فٹ"],
+              ["60x60", "600x600", "23.6 x 23.6", "2 x 2 فٹ"],
+              ["80x80", "800x800", "31.5 x 31.5", "2.6 x 2.6 فٹ"],
+              ["60x120", "600x1200", "23.6 x 47.2", "2 x 4 فٹ"],
+              ["20x120", "200x1200", "7.9 x 47.2", "0.66 x 4 فٹ"],
+            ],
+          },
+        },
+        { p: "کوئی بھی سائز خود بدلنے کے لیے سینٹی میٹر کو 2.54 سے تقسیم کریں تو انچ ملیں گے، اور انچ کو 12 سے تقسیم کریں تو فٹ۔ رقبے کے لیے: 60x60 سینٹی میٹر کی ایک ٹائل 0.36 مربع میٹر یعنی تقریباً 3.9 مربع فٹ ڈھکتی ہے، تو دس ٹائلیں تقریباً 39 مربع فٹ۔ پورے کمرے کے لیے ہمارا [ٹائل اور ماربل مقدار کیلکولیٹر](/blog/calculate-tiles-and-marble-quantity) استعمال کریں۔" },
         { h2: "باتھ روم اور دیوار کی ٹائلوں کے سائز" },
         { p: "دیوار کی ٹائلیں عموماً مستطیل ہوتی ہیں۔ پاکستان میں باتھ روم کے لیے 10x20 انچ (تقریباً 25x50 سینٹی میٹر، 250x500 ملی میٹر) اور 12x24 انچ (30x60 سینٹی میٹر، 300x600 ملی میٹر) کی ٹائلیں عام بکتی ہیں، اور 12x24 باتھ روم کے فرش پر بھی چلتی ہے۔ 24x48 جیسے بڑے سائز سے دیوار پر جوڑ کم ہوتے ہیں، مگر ان کے لیے دیوار کا بالکل سیدھا اور ہموار ہونا ضروری ہے؛ ہماری [دیواروں کے پلستر کی گائیڈ](/blog/wall-plastering-guide) دیکھیں۔" },
         { h2: "سائز نتیجے پر کیسے اثر ڈالتا ہے" },
@@ -579,18 +615,20 @@ export const guidePosts = [
     slug: "marble-flooring-cost-karachi",
     category: "planning",
     published: "2026-10-23",
+    updated: "2026-12-11",
     readingMinutes: 7,
     cover: "marbleWhite",
     relatedServices: ["marble-flooring", "marble-installation", "marble-polishing-and-restoration"],
     title: { en: "Marble Flooring Cost in Karachi: What You Pay For", ur: "کراچی میں ماربل فرش کی لاگت: آپ کس چیز کی قیمت دیتے ہیں" },
+    seoTitle: { en: "Marble Price per Sq Ft in Pakistan and Karachi", ur: "ماربل کی قیمت فی مربع فٹ: پاکستان اور کراچی" },
     excerpt: {
-      en: "What makes up the cost of a marble floor in Karachi: stone, labour, polishing, wastage, skirting and base work, and how to compare quotations.",
-      ur: "کراچی میں ماربل فرش کی لاگت کن چیزوں سے بنتی ہے: پتھر، مزدوری، پالش، ضیاع، اسکرٹنگ اور بنیاد کا کام، اور کوٹیشنز کا موازنہ کیسے کریں۔",
+      en: "Marble price per sq ft in Pakistan from published 2026 rate lists, fixing and polishing rates, and how to compare marble flooring quotes in Karachi.",
+      ur: "2026 کی شائع شدہ ریٹ لسٹوں سے پاکستان میں ماربل کی قیمت فی مربع فٹ، فکسنگ اور پالش کے ریٹ، اور کراچی میں ماربل فرش کی کوٹیشنز کا موازنہ۔",
     },
     content: {
       en: [
         { p: "Two quotations for the same marble floor can look very different, and the difference is rarely just the price of the stone. A marble floor is paid for in several parts: the stone, the labour to fix it, the grinding and polishing afterwards, extra stone for cuts, skirting, and any work needed on the floor underneath. This guide explains each part so you can read a quotation and compare one with another." },
-        { p: "It does not list prices. Rates change with the stone, the batch and the market, so the only reliable figure is a written quotation for your own floor." },
+        { p: "Further down you will find the market rates other websites have published, with their sources and dates, as a rough guide. Rates change with the stone, the batch and the market, so the only reliable figure is a written quotation for your own floor." },
         { h2: "How marble floors are priced" },
         { p: "Most items in a marble flooring quotation are priced per square foot (sq ft) of floor. Skirting is usually priced per running foot, because it is measured along the walls. Some jobs are quoted as a single total, but it is worth asking for the breakdown, because one number on its own makes quotations hard to compare." },
         { h2: "Supply only, fixing only, or supply and fix" },
@@ -613,6 +651,41 @@ export const guidePosts = [
         { p: "Skirting along the walls, stair treads and risers, door thresholds and window sills are measured separately from the floor. Edges that need shaping, such as a rounded step nosing, add cutting work." },
         { h2: "6. The floor underneath" },
         { p: "Marble shows every dip in the floor beneath it. If the base is uneven or cracked, or old tiles must be removed first, that work is extra and is easy to leave out of a quick quotation. Ask whether removing old flooring, levelling the base and clearing debris are included." },
+        { h2: "Marble price per sq ft: published rates (December 2026)" },
+        { p: "The tables below copy rates that two Pakistani websites have published. They are not Nadeem Marbles' rates and not a quotation. Neither list is for Karachi, and the two sources disagree, so use them only to get a feel for the range before you ask for quotes." },
+        {
+          table: {
+            head: ["Marble (stone only, Rs per sq ft)", "Smart Construction, Sep 2026", "StoneMarket, Dec 2026"],
+            rows: [
+              ["Sunny Grey", "65 to 75", "85 to 100"],
+              ["Badal", "70 to 80", "76 to 100"],
+              ["Tavera", "85 to 100", "120 to 500"],
+              ["Sunny White", "105 to 120", "100 to 190"],
+              ["Botticino", "160 to 175", "Not listed"],
+              ["Ziarat White", "330 to 345", "105 to 2,050"],
+            ],
+          },
+        },
+        {
+          table: {
+            head: ["Labour only (Rs per sq ft)", "Smart Construction, Sep 2026"],
+            rows: [
+              ["Marble floor and skirting fixing", "50 to 80"],
+              ["Marble grinding and polishing", "25 to 40"],
+              ["Floor tile fixing, up to 24x24 in", "30 to 90"],
+              ["Wall tile fixing", "35 to 60"],
+              ["24x48 in tiles and planks, fixing", "130 to 190"],
+            ],
+          },
+        },
+        {
+          ul: [
+            "Smart Construction (smartconstruction.pk, marble and tile calculators, updated 30 September 2026) bases its prices on Lahore dealer quotes. Its marble figures are for floor-grade stone; it lists stair and counter pieces at higher rates.",
+            "StoneMarket (stonemarket.pk/rate-list, December 2026) shows the lowest and highest supply-only listing for each stone, mostly from Islamabad, Rawalpindi, Peshawar and other northern cities. A very wide range, as for Ziarat White, means the grades on offer differ a lot.",
+            "Delivery to Karachi, fixing material, wastage, skirting and base work are not included in these figures.",
+            "Rates were copied on 11 December 2026 and change often. Always check the current rate and the grade with the supplier.",
+          ],
+        },
         { h2: "Worked example: quantities only" },
         { p: "This example uses a hypothetical room and works out quantities only. Multiply each line by the rate in your own quotation." },
         {
@@ -640,7 +713,7 @@ export const guidePosts = [
       ],
       ur: [
         { p: "ایک ہی ماربل فرش کی دو کوٹیشنز بہت مختلف نظر آ سکتی ہیں، اور فرق اکثر صرف پتھر کی قیمت کا نہیں ہوتا۔ ماربل فرش کی قیمت کئی حصوں میں ادا ہوتی ہے: پتھر، اسے لگانے کی مزدوری، بعد میں گرائنڈنگ اور پالش، کٹنگ کے لیے اضافی پتھر، اسکرٹنگ، اور نیچے کے فرش پر درکار کام۔ یہ گائیڈ ہر حصہ سمجھاتی ہے تاکہ آپ کوٹیشن پڑھ سکیں اور ایک کا دوسری سے موازنہ کر سکیں۔" },
-        { p: "اس میں قیمتیں درج نہیں۔ ریٹ پتھر، بیچ اور مارکیٹ کے ساتھ بدلتے رہتے ہیں، اس لیے قابلِ اعتماد رقم صرف آپ کے اپنے فرش کی تحریری کوٹیشن ہی ہے۔" },
+        { p: "آگے آپ کو وہ مارکیٹ ریٹ ملیں گے جو دوسری ویب سائٹس نے شائع کیے ہیں، ان کے ذرائع اور تاریخ کے ساتھ، صرف اندازے کے لیے۔ ریٹ پتھر، بیچ اور مارکیٹ کے ساتھ بدلتے رہتے ہیں، اس لیے قابلِ اعتماد رقم صرف آپ کے اپنے فرش کی تحریری کوٹیشن ہی ہے۔" },
         { h2: "ماربل فرش کی قیمت کیسے لگتی ہے" },
         { p: "ماربل فلورنگ کی کوٹیشن میں زیادہ تر چیزیں فرش کے فی مربع فٹ کے حساب سے ہوتی ہیں۔ اسکرٹنگ عموماً فی رننگ فٹ ہوتی ہے کیونکہ یہ دیواروں کی لمبائی میں ناپی جاتی ہے۔ کچھ کام ایک ہی کل رقم میں بتائے جاتے ہیں، مگر تفصیل مانگنا بہتر ہے، کیونکہ صرف ایک رقم سے کوٹیشنز کا موازنہ مشکل ہو جاتا ہے۔" },
         { h2: "صرف مٹیریل، صرف فکسنگ، یا مٹیریل کے ساتھ فکسنگ" },
@@ -663,6 +736,41 @@ export const guidePosts = [
         { p: "دیواروں کے ساتھ اسکرٹنگ، سیڑھیوں کے پائیدان اور رائزر، دروازوں کی دہلیز اور کھڑکیوں کی سِل فرش سے الگ ناپی جاتی ہیں۔ جن کناروں کو شکل دینی ہو، جیسے سیڑھی کا گول کنارہ، ان میں کٹنگ کا اضافی کام ہوتا ہے۔" },
         { h2: "6. نیچے کا فرش" },
         { p: "ماربل نیچے کے فرش کا ہر نشیب ظاہر کر دیتا ہے۔ اگر بنیاد ناہموار یا ٹوٹی ہوئی ہو، یا پہلے پرانی ٹائلیں اکھاڑنی ہوں، تو یہ کام اضافی ہے اور جلدی میں بنی کوٹیشن میں آسانی سے رہ جاتا ہے۔ پوچھیں کہ پرانا فرش اکھاڑنا، بنیاد ہموار کرنا اور ملبہ اٹھانا شامل ہے یا نہیں۔" },
+        { h2: "ماربل کی قیمت فی مربع فٹ: شائع شدہ ریٹ (دسمبر 2026)" },
+        { p: "نیچے کی جدولوں میں وہ ریٹ ہیں جو پاکستان کی دو ویب سائٹس نے شائع کیے ہیں۔ یہ ندیم ماربلز کے ریٹ یا کوٹیشن نہیں۔ دونوں فہرستیں کراچی کی نہیں اور دونوں کے ریٹ آپس میں نہیں ملتے، اس لیے انہیں کوٹیشن لینے سے پہلے صرف اندازے کے لیے دیکھیں۔" },
+        {
+          table: {
+            head: ["ماربل (صرف پتھر، روپے فی مربع فٹ)", "اسمارٹ کنسٹرکشن، ستمبر 2026", "اسٹون مارکیٹ، دسمبر 2026"],
+            rows: [
+              ["سنی گرے", "65 سے 75", "85 سے 100"],
+              ["بادل", "70 سے 80", "76 سے 100"],
+              ["ٹویرا", "85 سے 100", "120 سے 500"],
+              ["سنی وائٹ", "105 سے 120", "100 سے 190"],
+              ["بوٹیچینو", "160 سے 175", "درج نہیں"],
+              ["زیارت وائٹ", "330 سے 345", "105 سے 2,050"],
+            ],
+          },
+        },
+        {
+          table: {
+            head: ["صرف مزدوری (روپے فی مربع فٹ)", "اسمارٹ کنسٹرکشن، ستمبر 2026"],
+            rows: [
+              ["ماربل فرش اور اسکرٹنگ کی فکسنگ", "50 سے 80"],
+              ["ماربل کی گرائنڈنگ اور پالش", "25 سے 40"],
+              ["فرش ٹائل کی فکسنگ، 24x24 انچ تک", "30 سے 90"],
+              ["دیوار ٹائل کی فکسنگ", "35 سے 60"],
+              ["24x48 انچ ٹائل اور پلینک کی فکسنگ", "130 سے 190"],
+            ],
+          },
+        },
+        {
+          ul: [
+            "اسمارٹ کنسٹرکشن (smartconstruction.pk، ماربل اور ٹائل کیلکولیٹر، 30 ستمبر 2026 کو اپ ڈیٹ) لاہور کے ڈیلرز کی قیمتوں پر مبنی ہے۔ اس کے ماربل ریٹ فرش والے پتھر کے ہیں؛ سیڑھی اور کاؤنٹر کے ٹکڑوں کے ریٹ زیادہ ہیں۔",
+            "اسٹون مارکیٹ (stonemarket.pk/rate-list، دسمبر 2026) ہر پتھر کی سب سے کم اور سب سے زیادہ قیمت والی لسٹنگ دکھاتی ہے، صرف مٹیریل، زیادہ تر اسلام آباد، راولپنڈی، پشاور اور دیگر شمالی شہروں سے۔ بہت وسیع رینج، جیسے زیارت وائٹ کی، کا مطلب ہے کہ دستیاب گریڈز میں بہت فرق ہے۔",
+            "کراچی تک ترسیل، فکسنگ کا مسالہ، ضیاع، اسکرٹنگ اور بنیاد کا کام ان ریٹس میں شامل نہیں۔",
+            "یہ ریٹ 11 دسمبر 2026 کو لیے گئے اور اکثر بدلتے رہتے ہیں۔ موجودہ ریٹ اور گریڈ ہمیشہ سپلائر سے تصدیق کریں۔",
+          ],
+        },
         { h2: "حساب کی مثال: صرف مقدار" },
         { p: "یہ مثال ایک فرضی کمرے کی ہے اور صرف مقدار نکالتی ہے۔ ہر لائن کو اپنی کوٹیشن کے ریٹ سے ضرب دیں۔" },
         {
@@ -1923,7 +2031,7 @@ export const guidePosts = [
     },
     seoTitle: {
       en: "Wall Plastering Guide: Process and Common Mistakes",
-      ur: "پلستر کا کام کیا ہوتا ہے؟ طریقہ اور عام غلطیاں",
+      ur: "پلستر کا کام: دیوار پر پلستر کا طریقہ اور عام غلطیاں",
     },
     excerpt: {
       en: "What plaster work on walls involves, how a wall is prepared and plastered, when to start, and the common mistakes that cause cracks and hollow patches.",
@@ -2740,6 +2848,385 @@ export const guidePosts = [
         a: {
           en: "Usually yes. The old plaster is checked for loose or hollow areas and damp, repaired, and the cladding fixed over it. Plan light points and how rainwater runs off before work starts.",
           ur: "عموماً ہاں۔ پرانے پلستر میں ڈھیلے یا کھوکھلے حصے اور نمی چیک کر کے مرمت کی جاتی ہے، پھر اس پر کلیڈنگ لگتی ہے۔ کام سے پہلے لائٹ کے پوائنٹ اور بارش کے پانی کا بہاؤ طے کر لیں۔",
+        },
+      },
+    ],
+  },
+  {
+    slug: "bathroom-tiles-design-ideas-pakistan",
+    category: "choosing",
+    published: "2026-12-11",
+    readingMinutes: 6,
+    cover: "illoBathroomDesigns",
+    relatedServices: ["bathroom-tile-and-marble-installation", "tile-installation", "wall-cladding-and-feature-walls"],
+    title: { en: "Bathroom Tiles Design Ideas for Pakistani Homes", ur: "پاکستانی گھروں کے لیے باتھ روم ٹائلز کے ڈیزائن" },
+    seoTitle: { en: "Bathroom Tiles Design Ideas in Pakistan", ur: "باتھ روم ٹائلز ڈیزائن: پاکستانی گھروں کے لیے آئیڈیاز" },
+    excerpt: {
+      en: "Bathroom tile design ideas for Pakistani homes: full-height tiles, feature walls, part-height tiling and dark floors, with colour and small-bathroom tips.",
+      ur: "پاکستانی گھروں کے لیے باتھ روم ٹائل ڈیزائن: فرش سے چھت تک ٹائل، فیچر وال، آدھی دیوار تک ٹائل اور گہرا فرش، رنگوں اور چھوٹے باتھ روم کے مشوروں کے ساتھ۔",
+    },
+    content: {
+      en: [
+        { p: "A bathroom is small, but its tiles are seen every day and have to cope with water, soap, hard water marks and daily cleaning. This guide shows four common ways to design bathroom walls and floors in Pakistani homes, then covers colours, small bathrooms and the practical points that decide whether a design still looks good after a few years." },
+        { image: "illoBathroomDesigns", caption: "1 One light tile from floor to ceiling. 2 A marble-look feature wall behind the vanity. 3 Tiles to part height with a border and paint above. 4 Light vertical wall tiles, a shower niche, a glass screen and a dark floor. Illustration, not a photo of a real project." },
+        { h2: "Four bathroom tile designs" },
+        { h3: "1. One tile from floor to ceiling" },
+        { p: "Using the same light tile on every wall, and often on the floor too, makes a small bathroom look bigger and calmer, because there are no breaks for the eye to stop at. Large tiles such as 60x60 cm or 60x120 cm give fewer grout lines, but the walls must be flat and true for them; see our [floor tile sizes chart](/blog/floor-tile-sizes-guide)." },
+        { h3: "2. A feature wall" },
+        { p: "One wall, usually behind the vanity or in the shower, gets a different tile: a marble-look slab tile, a pattern, or real marble. The other walls stay plain so the feature stands out. It is a good way to bring in marble without the upkeep of a fully marble bathroom." },
+        { h3: "3. Tiles to part height, paint above" },
+        { p: "Tiles go up to around shoulder or door height, finished with a border strip, and the wall above is painted with a paint made for damp rooms. It uses less tile, and the paint colour can be changed later. Inside the shower area, tiles should still go higher, because that is where water reaches." },
+        { h3: "4. Dark floor, light walls" },
+        { p: "A darker matt floor with light walls grounds the room and hides everyday marks on the floor. Rectangular wall tiles laid vertically make a low ceiling feel taller. A niche built into the shower wall holds bottles without a rack, and a glass screen keeps the rest of the floor drier." },
+        { h2: "Colour combinations that work" },
+        {
+          ul: [
+            "White or light grey walls with a mid-grey floor: clean, and the floor hides dust.",
+            "Beige walls with a wood-look porcelain floor: warm, and suits brass or black fittings.",
+            "Marble-look white with a dark grey or black floor: high contrast and modern.",
+            "Soft green or blue on one wall with neutral tiles elsewhere: colour without overdoing it.",
+            "Where the water is hard or salty, white mineral marks show more on dark, glossy tiles, so matt or mid-tone surfaces are easier to keep looking clean.",
+          ],
+        },
+        { h2: "Ideas for small bathrooms" },
+        {
+          ul: [
+            "Choose light colours and large tiles, and use the same tile on the floor and walls.",
+            "Lay rectangular tiles vertically to make the room look taller.",
+            "Use a wall-hung vanity and a niche instead of a floor cabinet and shelves.",
+            "Plan the layout so cut tiles fall in corners and behind the door, not at the entrance or around the mirror.",
+          ],
+        },
+        { h2: "Practical points before you choose" },
+        {
+          ul: [
+            "Floor grip comes first: pick matt or textured floor tiles, especially in the shower and wudu area. See our [anti-slip tiles guide](/blog/anti-slip-tiles-guide).",
+            "The floor needs a slope to the drain. Smaller tiles follow a slope more easily than very large ones.",
+            "Grout lines collect dirt: a grout colour close to the tile, or epoxy grout in the shower, stays cleaner. See the [tile grouting guide](/blog/tile-grouting-guide).",
+            "Fix the positions of the taps, shower, WC, mirror and lights before tiling, so the tile joints can line up with them.",
+            "Buy a few spare tiles from the same batch for future repairs.",
+          ],
+        },
+        { p: "For how to choose the tile body and finish, read [how to select tiles for kitchens and bathrooms](/blog/select-tiles-for-kitchens-and-bathrooms). To see a design on your own walls before buying, try the [room visualizer](/room-visualizer) with a photo of your bathroom." },
+        { h2: "Getting it done" },
+        { p: "Nadeem Marbles fixes [bathroom tiles and marble](/services/bathroom-tile-and-marble-installation) in Karachi and can plan the layout so joints line up with your fittings. [Send us your bathroom size and the design you like](/contact) for advice and a quote." },
+      ],
+      ur: [
+        { p: "باتھ روم چھوٹا ہوتا ہے مگر اس کی ٹائلیں روز نظر آتی ہیں اور انہیں پانی، صابن، کھارے پانی کے نشان اور روزانہ صفائی سہنی پڑتی ہے۔ یہ گائیڈ پاکستانی گھروں میں باتھ روم کی دیواروں اور فرش کے چار عام ڈیزائن دکھاتی ہے، پھر رنگوں، چھوٹے باتھ روم اور ان عملی باتوں پر بات کرتی ہے جن سے طے ہوتا ہے کہ ڈیزائن چند سال بعد بھی اچھا لگے گا یا نہیں۔" },
+        { image: "illoBathroomDesigns", caption: "1 فرش سے چھت تک ایک ہی ہلکی ٹائل۔ 2 وینٹی کے پیچھے ماربل نما فیچر وال۔ 3 آدھی دیوار تک ٹائل، بارڈر اور اوپر رنگ۔ 4 ہلکی عمودی دیواری ٹائلیں، شاور طاق، شیشے کی اسکرین اور گہرا فرش۔ یہ خاکہ ہے، کسی اصل پروجیکٹ کی تصویر نہیں۔" },
+        { h2: "باتھ روم ٹائل کے چار ڈیزائن" },
+        { h3: "1. فرش سے چھت تک ایک ٹائل" },
+        { p: "ہر دیوار پر اور اکثر فرش پر بھی ایک ہی ہلکی ٹائل لگانے سے چھوٹا باتھ روم بڑا اور پُرسکون لگتا ہے، کیونکہ نظر کہیں رکتی نہیں۔ 60x60 یا 60x120 سینٹی میٹر جیسی بڑی ٹائلوں میں گراؤٹ لائنیں کم ہوتی ہیں، مگر ان کے لیے دیواریں سیدھی اور ہموار ہونی چاہییں؛ ہمارا [ٹائل سائز چارٹ](/blog/floor-tile-sizes-guide) دیکھیں۔" },
+        { h3: "2. فیچر وال" },
+        { p: "ایک دیوار، عموماً وینٹی کے پیچھے یا شاور میں، الگ ٹائل سے بنتی ہے: ماربل نما بڑی ٹائل، ڈیزائن والی ٹائل یا اصل ماربل۔ باقی دیواریں سادہ رہتی ہیں تاکہ یہ دیوار نمایاں ہو۔ پورے باتھ روم میں ماربل کی دیکھ بھال کے بغیر ماربل کا تاثر لانے کا یہ اچھا طریقہ ہے۔" },
+        { h3: "3. آدھی دیوار تک ٹائل، اوپر رنگ" },
+        { p: "ٹائلیں کندھے یا دروازے کی اونچائی تک لگتی ہیں، اوپر ایک بارڈر کی پٹی، اور اس سے اوپر نمی والے کمروں کے لیے بنا رنگ۔ اس میں ٹائل کم لگتی ہے اور رنگ بعد میں بدلا جا سکتا ہے۔ شاور کی جگہ پر ٹائلیں پھر بھی اوپر تک ہونی چاہییں، کیونکہ پانی وہیں تک جاتا ہے۔" },
+        { h3: "4. گہرا فرش، ہلکی دیواریں" },
+        { p: "گہرے رنگ کا میٹ فرش اور ہلکی دیواریں کمرے کو متوازن کرتی ہیں اور فرش پر روزمرہ کے نشان چھپاتی ہیں۔ مستطیل دیواری ٹائلیں کھڑی لگانے سے نیچی چھت اونچی لگتی ہے۔ شاور کی دیوار میں بنا طاق بوتلیں رکھنے کے لیے ریک کی جگہ لیتا ہے، اور شیشے کی اسکرین باقی فرش کو سوکھا رکھتی ہے۔" },
+        { h2: "رنگوں کے اچھے امتزاج" },
+        {
+          ul: [
+            "سفید یا ہلکی سرمئی دیواریں اور درمیانہ سرمئی فرش: صاف ستھرا، اور فرش پر گرد کم نظر آتی ہے۔",
+            "بیج دیواریں اور لکڑی نما پورسلین فرش: گرم تاثر، پیتل یا کالی فٹنگز کے ساتھ اچھا لگتا ہے۔",
+            "ماربل نما سفید اور گہرا سرمئی یا کالا فرش: واضح فرق اور جدید انداز۔",
+            "ایک دیوار پر ہلکا سبز یا نیلا اور باقی سادہ ٹائلیں: رنگ بھی، زیادتی بھی نہیں۔",
+            "جہاں پانی کھارا یا بھاری ہو، وہاں گہری اور چمکدار ٹائلوں پر سفید نمک کے نشان زیادہ نظر آتے ہیں، اس لیے میٹ یا درمیانے رنگ کی سطح صاف رکھنا آسان ہے۔",
+          ],
+        },
+        { h2: "چھوٹے باتھ روم کے لیے آئیڈیاز" },
+        {
+          ul: [
+            "ہلکے رنگ اور بڑی ٹائلیں چنیں، اور فرش اور دیواروں پر ایک ہی ٹائل لگائیں۔",
+            "مستطیل ٹائلیں کھڑی لگائیں تاکہ کمرہ اونچا لگے۔",
+            "فرش والی کیبنٹ اور شیلف کی جگہ دیوار پر لٹکی وینٹی اور طاق بنوائیں۔",
+            "لے آؤٹ ایسا بنائیں کہ کٹی ہوئی ٹائلیں کونوں اور دروازے کے پیچھے آئیں، داخلے یا آئینے کے گرد نہیں۔",
+          ],
+        },
+        { h2: "انتخاب سے پہلے عملی باتیں" },
+        {
+          ul: [
+            "فرش کی گرفت سب سے پہلے: خاص طور پر شاور اور وضو کی جگہ پر میٹ یا کھردری ٹائل چنیں۔ ہماری [اینٹی سلپ ٹائلز گائیڈ](/blog/anti-slip-tiles-guide) دیکھیں۔",
+            "فرش میں نالی کی طرف ڈھلوان چاہیے۔ چھوٹی ٹائلیں بہت بڑی ٹائلوں سے آسانی سے ڈھلوان اپناتی ہیں۔",
+            "گراؤٹ لائنوں میں میل جمتا ہے: ٹائل سے ملتا رنگ، یا شاور میں ایپوکسی گراؤٹ، زیادہ صاف رہتا ہے۔ [ٹائل گراؤٹنگ گائیڈ](/blog/tile-grouting-guide) دیکھیں۔",
+            "ٹائل سے پہلے نل، شاور، کموڈ، آئینے اور لائٹس کی جگہ طے کریں، تاکہ ٹائل کے جوڑ ان کی سیدھ میں آئیں۔",
+            "آئندہ مرمت کے لیے اسی بیچ سے چند اضافی ٹائلیں لے لیں۔",
+          ],
+        },
+        { p: "ٹائل کی قسم اور فنش کیسے چنیں، یہ [کچن اور باتھ روم کے لیے ٹائلز کا انتخاب](/blog/select-tiles-for-kitchens-and-bathrooms) میں پڑھیں۔ خریدنے سے پہلے اپنی دیواروں پر ڈیزائن دیکھنے کے لیے اپنے باتھ روم کی تصویر کے ساتھ [روم ویژولائزر](/room-visualizer) آزمائیں۔" },
+        { h2: "کام کروانا" },
+        { p: "ندیم ماربلز کراچی میں [باتھ روم کی ٹائلیں اور ماربل](/services/bathroom-tile-and-marble-installation) لگاتا ہے اور لے آؤٹ ایسا بناتا ہے کہ جوڑ آپ کی فٹنگز کی سیدھ میں آئیں۔ مشورے اور کوٹیشن کے لیے [اپنے باتھ روم کا ناپ اور پسندیدہ ڈیزائن بھیجیں](/contact)۔" },
+      ],
+    },
+    faqs: [
+      {
+        q: { en: "Which tiles are best for a bathroom floor?", ur: "باتھ روم کے فرش کے لیے کون سی ٹائلیں بہتر ہیں؟" },
+        a: {
+          en: "Matt or textured porcelain tiles are the usual choice, because they grip better when wet and absorb very little water. Glossy tiles look smart on walls but can be slippery on a wet floor.",
+          ur: "عموماً میٹ یا کھردری پورسلین ٹائلیں، کیونکہ گیلی ہونے پر بہتر گرفت دیتی ہیں اور پانی بہت کم جذب کرتی ہیں۔ چمکدار ٹائلیں دیواروں پر اچھی لگتی ہیں مگر گیلے فرش پر پھسلن والی ہو سکتی ہیں۔",
+        },
+      },
+      {
+        q: { en: "Should bathroom tiles go up to the ceiling?", ur: "کیا باتھ روم کی ٹائلیں چھت تک لگنی چاہییں؟" },
+        a: {
+          en: "Not always. Full height looks seamless and is easiest to clean, while part height with damp-resistant paint above uses less tile. In the shower area, tiles should go high enough to cover where water splashes.",
+          ur: "ہمیشہ ضروری نہیں۔ پوری اونچائی تک ٹائل بے جوڑ لگتی ہے اور صفائی آسان ہوتی ہے، جبکہ آدھی اونچائی اور اوپر نمی سے بچاؤ والا رنگ کم ٹائل میں ہو جاتا ہے۔ شاور کی جگہ پر ٹائل اتنی اونچی ہو کہ پانی کے چھینٹوں والا حصہ ڈھک جائے۔",
+        },
+      },
+      {
+        q: { en: "Can marble be used in a bathroom?", ur: "کیا باتھ روم میں ماربل لگ سکتا ہے؟" },
+        a: {
+          en: "Yes, especially on a feature wall or vanity top. On the floor, use a honed or textured finish for grip and seal it, because marble is softer and more porous than porcelain.",
+          ur: "جی ہاں، خاص طور پر فیچر وال یا وینٹی ٹاپ پر۔ فرش پر گرفت کے لیے ہونڈ یا کھردرا فنش لیں اور سیل کروائیں، کیونکہ ماربل پورسلین سے نرم اور زیادہ مسام دار ہوتا ہے۔",
+        },
+      },
+    ],
+  },
+  {
+    slug: "kitchen-platform-height-size-and-material",
+    category: "planning",
+    published: "2026-12-11",
+    readingMinutes: 6,
+    cover: "illoKitchenPlatform",
+    relatedServices: ["kitchen-tile-and-marble-installation", "tile-installation", "marble-installation"],
+    title: { en: "Kitchen Platform Height, Size and Material Guide", ur: "کچن پلیٹ فارم: اونچائی، سائز اور مٹیریل کی گائیڈ" },
+    seoTitle: { en: "Kitchen Platform Height, Size and Material", ur: "کچن پلیٹ فارم کی اونچائی، سائز اور مٹیریل" },
+    excerpt: {
+      en: "Kitchen platform height, depth and splashback size in inches and cm, plus how granite, marble and tiles compare as a platform top in a Pakistani kitchen.",
+      ur: "کچن پلیٹ فارم کی اونچائی، گہرائی اور اسپلیش بیک کا سائز انچ اور سینٹی میٹر میں، اور پاکستانی کچن میں گرینائٹ، ماربل اور ٹائل کے ٹاپ کا موازنہ۔",
+    },
+    content: {
+      en: [
+        { p: "The kitchen platform (counter) is where most cooking work happens, so its height, depth and top material decide how comfortable and how easy to clean the kitchen is. In many Pakistani homes the platform is built in place, with a masonry or concrete base and a stone top, while others use base cabinets with a separate worktop. The sizes below apply to both." },
+        { image: "illoKitchenPlatform", caption: "1 Platform height from floor to worktop. 2 Platform depth. 3 Gap between worktop and wall cabinets, covered by the splashback. 4 Wall cabinet. 5 Toe space at the bottom. 6 Tiled splashback. Illustration, not to scale." },
+        { h2: "Common kitchen platform sizes" },
+        {
+          table: {
+            head: ["Measurement", "Common size", "Notes"],
+            rows: [
+              ["Height to top of worktop (1)", "About 36 in (91 cm)", "A widely used standard; adjust for the people who cook most"],
+              ["Depth (2)", "About 24 in (60 cm) base, 25 in (63 cm) with the top", "Deep enough for a hob and sink; the top overhangs the front slightly"],
+              ["Gap to wall cabinets (3)", "About 18 in (45 cm)", "Leaves room for appliances and a clear splashback"],
+              ["Wall cabinet depth (4)", "About 12 in (30 cm)", "Shallower than the platform so you do not hit your head"],
+              ["Walkway in front", "At least 36 in (91 cm), 42 in (107 cm) is better", "More if two people cook at once"],
+            ],
+          },
+        },
+        { p: "These are common figures from international kitchen planning, not a rule. Check them against your own kitchen, your appliances and the people who will use it." },
+        { h2: "Choosing the right height" },
+        { p: "A platform that is too low makes you bend over the chopping board; one that is too high tires your shoulders. A common rule of thumb is a worktop a few inches below your elbow when your arm is bent. If the main cook is tall or short, it is worth adjusting the height by a few centimetres before the base is built, because it is hard to change later. Remember that the thickness of the stone top adds to the height." },
+        { h2: "Platform top: granite, marble or tiles" },
+        {
+          table: {
+            head: ["Material", "Strengths", "Keep in mind"],
+            rows: [
+              ["Granite", "Hard, handles heat and scratches well, many colours", "Needs sealing on lighter, more porous stones; joints between slabs should be planned"],
+              ["Marble", "Beautiful veining, cool surface", "Softer; lemon, vinegar and other acids leave dull marks; needs sealing and gentle cleaning"],
+              ["Porcelain tiles", "Hard, low water absorption, wide choice of looks", "Grout lines on the top collect grease; use epoxy grout and large tiles to reduce joints"],
+            ],
+          },
+        },
+        { p: "For a full comparison of the two stones, read [marble vs granite for kitchen countertops](/blog/marble-vs-granite-kitchen-countertops). Whatever the material, ask for cut-outs for the hob and sink to be marked from the actual appliances, and for the edges to be rounded or bevelled so they chip less." },
+        { h2: "The splashback above the platform" },
+        {
+          ul: [
+            "Tile the full gap between the platform and the wall cabinets, so grease and steam do not reach paint.",
+            "Plan the tile layout so a full tile, not a thin sliver, sits under the wall cabinets.",
+            "Behind the hob, choose a surface that wipes clean easily; glazed tiles and stone both work.",
+            "Fix socket and switch positions before tiling, so the cuts fall neatly.",
+          ],
+        },
+        { p: "For the kitchen floor and wall tiles, see [how to select tiles for kitchens and bathrooms](/blog/select-tiles-for-kitchens-and-bathrooms)." },
+        { h2: "Getting it done" },
+        { p: "Nadeem Marbles tiles kitchen walls, splashbacks and floors in Karachi, and lines them up with your platform and cabinets. See our [kitchen tile and marble installation](/services/kitchen-tile-and-marble-installation) service, or [send us your kitchen layout](/contact) and ask what we can supply and fit for your platform." },
+      ],
+      ur: [
+        { p: "کچن پلیٹ فارم (کاؤنٹر) وہ جگہ ہے جہاں کھانا بنانے کا زیادہ تر کام ہوتا ہے، اس لیے اس کی اونچائی، گہرائی اور اوپر کا مٹیریل طے کرتا ہے کہ کچن کتنا آرام دہ ہے اور اس کی صفائی کتنی آسان ہے۔ بہت سے پاکستانی گھروں میں پلیٹ فارم موقع پر بنتا ہے، نیچے اینٹ یا کنکریٹ اور اوپر پتھر، جبکہ کچھ گھروں میں نیچے کیبنٹس اور اوپر الگ ٹاپ ہوتا ہے۔ نیچے دیے گئے ناپ دونوں پر لاگو ہوتے ہیں۔" },
+        { image: "illoKitchenPlatform", caption: "1 فرش سے ٹاپ تک پلیٹ فارم کی اونچائی۔ 2 پلیٹ فارم کی گہرائی۔ 3 ٹاپ اور اوپری کیبنٹس کے درمیان جگہ، جس پر اسپلیش بیک لگتا ہے۔ 4 اوپری کیبنٹ۔ 5 نیچے پاؤں کی جگہ۔ 6 ٹائلوں والا اسپلیش بیک۔ یہ خاکہ ہے، ناپ کے پیمانے پر نہیں۔" },
+        { h2: "کچن پلیٹ فارم کے عام ناپ" },
+        {
+          table: {
+            head: ["ناپ", "عام سائز", "نوٹ"],
+            rows: [
+              ["ٹاپ تک اونچائی (1)", "تقریباً 36 انچ (91 سینٹی میٹر)", "عام معیار؛ جو زیادہ کھانا بناتے ہیں ان کے قد کے مطابق بدلیں"],
+              ["گہرائی (2)", "نیچے تقریباً 24 انچ (60 سینٹی میٹر)، ٹاپ سمیت 25 انچ (63 سینٹی میٹر)", "چولہے اور سنک کے لیے کافی؛ ٹاپ سامنے تھوڑا باہر نکلتا ہے"],
+              ["اوپری کیبنٹس تک جگہ (3)", "تقریباً 18 انچ (45 سینٹی میٹر)", "آلات اور صاف اسپلیش بیک کے لیے جگہ"],
+              ["اوپری کیبنٹ کی گہرائی (4)", "تقریباً 12 انچ (30 سینٹی میٹر)", "پلیٹ فارم سے کم تاکہ سر نہ ٹکرائے"],
+              ["سامنے چلنے کی جگہ", "کم از کم 36 انچ (91 سینٹی میٹر)، 42 انچ (107 سینٹی میٹر) بہتر", "دو لوگ ساتھ کام کریں تو زیادہ"],
+            ],
+          },
+        },
+        { p: "یہ بین الاقوامی کچن پلاننگ کے عام ناپ ہیں، کوئی لازمی قاعدہ نہیں۔ انہیں اپنے کچن، اپنے آلات اور استعمال کرنے والوں کے حساب سے جانچ لیں۔" },
+        { h2: "درست اونچائی کیسے چنیں" },
+        { p: "بہت نیچا پلیٹ فارم کٹائی کرتے ہوئے جھکنے پر مجبور کرتا ہے؛ بہت اونچا کندھے تھکا دیتا ہے۔ ایک عام اصول یہ ہے کہ بازو موڑنے پر ٹاپ کہنی سے چند انچ نیچے ہو۔ اگر کھانا بنانے والا لمبا یا چھوٹے قد کا ہو تو بنیاد بننے سے پہلے اونچائی چند سینٹی میٹر بدل لینا بہتر ہے، کیونکہ بعد میں بدلنا مشکل ہے۔ یاد رکھیں کہ پتھر کے ٹاپ کی موٹائی بھی اونچائی میں شامل ہوتی ہے۔" },
+        { h2: "پلیٹ فارم کا ٹاپ: گرینائٹ، ماربل یا ٹائل" },
+        {
+          table: {
+            head: ["مٹیریل", "خوبیاں", "دھیان رکھیں"],
+            rows: [
+              ["گرینائٹ", "سخت، گرمی اور خراشیں اچھی طرح سہتا ہے، کئی رنگ", "ہلکے اور زیادہ مسام دار پتھر کو سیلنگ چاہیے؛ سلیب کے جوڑ پہلے سے طے کریں"],
+              ["ماربل", "خوبصورت دھاریاں، ٹھنڈی سطح", "نرم؛ لیموں، سرکہ اور دیگر تیزاب مدھم نشان چھوڑتے ہیں؛ سیلنگ اور نرم صفائی چاہیے"],
+              ["پورسلین ٹائل", "سخت، پانی کم جذب کرتی ہے، کئی ڈیزائن", "ٹاپ پر گراؤٹ لائنوں میں چکنائی جمتی ہے؛ ایپوکسی گراؤٹ اور بڑی ٹائلیں لگائیں"],
+            ],
+          },
+        },
+        { p: "دونوں پتھروں کے پورے موازنے کے لیے [کچن کاؤنٹر کے لیے ماربل یا گرینائٹ](/blog/marble-vs-granite-kitchen-countertops) پڑھیں۔ مٹیریل جو بھی ہو، چولہے اور سنک کے کٹ اصل آلات سے ناپ کر لگوائیں، اور کنارے گول یا ترچھے کروائیں تاکہ کم ٹوٹیں۔" },
+        { h2: "پلیٹ فارم کے اوپر اسپلیش بیک" },
+        {
+          ul: [
+            "پلیٹ فارم اور اوپری کیبنٹس کے درمیان پوری جگہ پر ٹائل لگائیں، تاکہ چکنائی اور بھاپ رنگ تک نہ پہنچے۔",
+            "ٹائل کا لے آؤٹ ایسا بنائیں کہ اوپری کیبنٹس کے نیچے باریک پٹی کی جگہ پوری ٹائل آئے۔",
+            "چولہے کے پیچھے ایسی سطح لیں جو آسانی سے صاف ہو؛ گلیزڈ ٹائل اور پتھر دونوں ٹھیک ہیں۔",
+            "ٹائل سے پہلے ساکٹ اور سوئچ کی جگہ طے کریں، تاکہ کٹنگ صاف آئے۔",
+          ],
+        },
+        { p: "کچن کے فرش اور دیوار کی ٹائلوں کے لیے [کچن اور باتھ روم کے لیے ٹائلز کا انتخاب](/blog/select-tiles-for-kitchens-and-bathrooms) دیکھیں۔" },
+        { h2: "کام کروانا" },
+        { p: "ندیم ماربلز کراچی میں کچن کی دیواروں، اسپلیش بیک اور فرش پر ٹائلیں لگاتا ہے اور انہیں آپ کے پلیٹ فارم اور کیبنٹس کی سیدھ میں رکھتا ہے۔ ہماری [کچن ٹائل اور ماربل کی تنصیب](/services/kitchen-tile-and-marble-installation) سروس دیکھیں، یا [اپنے کچن کا نقشہ بھیجیں](/contact) اور پوچھیں کہ آپ کے پلیٹ فارم کے لیے ہم کیا فراہم کر کے لگا سکتے ہیں۔" },
+      ],
+    },
+    faqs: [
+      {
+        q: { en: "What is the standard kitchen platform height?", ur: "کچن پلیٹ فارم کی معیاری اونچائی کتنی ہے؟" },
+        a: {
+          en: "A widely used figure is about 36 inches (91 cm) from the floor to the top of the worktop. It can be adjusted by a few centimetres for the people who cook most, before the base is built.",
+          ur: "عام طور پر فرش سے ٹاپ تک تقریباً 36 انچ (91 سینٹی میٹر)۔ جو زیادہ کھانا بناتے ہیں ان کے قد کے مطابق، بنیاد بننے سے پہلے، اسے چند سینٹی میٹر کم یا زیادہ کیا جا سکتا ہے۔",
+        },
+      },
+      {
+        q: { en: "Is granite or marble better for a kitchen platform?", ur: "کچن پلیٹ فارم کے لیے گرینائٹ بہتر ہے یا ماربل؟" },
+        a: {
+          en: "Granite is harder and copes better with heat, scratches and acidic spills, so it is the more practical top for daily cooking. Marble looks softer and more elegant but needs sealing and careful cleaning.",
+          ur: "گرینائٹ زیادہ سخت ہے اور گرمی، خراشوں اور تیزابی چیزوں کو بہتر سہتا ہے، اس لیے روزانہ کھانا بنانے کے لیے زیادہ عملی ہے۔ ماربل زیادہ نفیس لگتا ہے مگر اسے سیلنگ اور احتیاط سے صفائی چاہیے۔",
+        },
+      },
+      {
+        q: { en: "How high should the kitchen splashback be?", ur: "کچن کا اسپلیش بیک کتنا اونچا ہونا چاہیے؟" },
+        a: {
+          en: "It usually fills the whole gap between the worktop and the wall cabinets, which is commonly about 18 inches (45 cm). Without wall cabinets, tiling higher behind the hob protects the wall from grease.",
+          ur: "عموماً ٹاپ اور اوپری کیبنٹس کے درمیان پوری جگہ بھرتا ہے، جو اکثر تقریباً 18 انچ (45 سینٹی میٹر) ہوتی ہے۔ اوپری کیبنٹس نہ ہوں تو چولہے کے پیچھے زیادہ اونچائی تک ٹائل دیوار کو چکنائی سے بچاتی ہے۔",
+        },
+      },
+    ],
+  },
+  {
+    slug: "chips-flooring-vs-marble-flooring",
+    category: "choosing",
+    published: "2026-12-11",
+    readingMinutes: 5,
+    cover: "illoChipsFlooring",
+    relatedServices: ["marble-flooring", "marble-polishing-and-restoration", "tile-installation"],
+    title: { en: "Chips Flooring vs Marble Flooring: Which Should You Choose?", ur: "چپس فلورنگ یا ماربل فلورنگ: کون سا بہتر ہے؟" },
+    seoTitle: { en: "Chips Flooring vs Marble: Terrazzo Pros and Cons", ur: "چپس فلورنگ بمقابلہ ماربل: فائدے اور نقصان" },
+    excerpt: {
+      en: "What chips (terrazzo) flooring is, how it is laid, and how it compares with marble on looks, durability, upkeep and repairs in Pakistani homes.",
+      ur: "چپس (ٹیرازو) فلورنگ کیا ہے، کیسے بنتی ہے، اور پاکستانی گھروں میں شکل، پائیداری، دیکھ بھال اور مرمت میں ماربل سے اس کا موازنہ۔",
+    },
+    content: {
+      en: [
+        { p: "Chips flooring, known internationally as terrazzo, has been used in Pakistani homes, verandas and public buildings for decades. It is made from small chips of marble or other stone set in cement (or a resin), laid on site, then ground and polished. Marble flooring, by contrast, is laid as cut slabs or tiles of natural stone. This guide compares the two so you can decide which suits your floor." },
+        { image: "illoChipsFlooring", caption: "1 Concrete base. 2 Bed layer. 3 Chips topping, ground and polished. 4 Divider strip. 5 The finished floor from above, with divider strips forming panels. Illustration, thicknesses not to scale." },
+        { h2: "How chips flooring is made" },
+        {
+          ul: [
+            "The base is prepared and divider strips (brass, aluminium, glass or plastic) are set out in panels. The strips help control cracking and can also form patterns.",
+            "A mix of stone chips and cement, often with colour, is laid into the panels and levelled.",
+            "Once it has cured, the floor is ground wet with machines to expose the chips, gaps and pinholes are filled with a cement slurry, and it is ground again with finer stones and polished.",
+          ],
+        },
+        { p: "Because it is made on site, the colour and chip mix can be chosen, but the work is wet and messy and the floor needs curing time before it can be ground." },
+        { h2: "Chips vs marble at a glance" },
+        {
+          table: {
+            head: ["Point", "Chips (terrazzo)", "Marble"],
+            rows: [
+              ["Look", "Speckled, even pattern; colour of chips and cement can be chosen", "Natural veining that varies from slab to slab"],
+              ["Joints", "Few, only at divider strips", "Joints between every slab or tile"],
+              ["Laying", "Made on site; wet grinding and curing take time", "Slabs or tiles fixed, then often ground and polished"],
+              ["Cracks", "Can crack if the base moves; strips help control this", "Single pieces can crack or sound hollow if the bed is poor"],
+              ["Upkeep", "Re-grinding and polishing brings back the shine; cement-based floors benefit from sealing", "Re-grinding and polishing as well; acids dull polished marble"],
+              ["Repairs", "Patches are hard to match exactly in colour", "A broken piece can be replaced, but matching the veining is hard"],
+            ],
+          },
+        },
+        { h2: "Where each one makes sense" },
+        {
+          ul: [
+            "Chips: large, busy areas where few joints and a uniform look matter, such as corridors, verandas and stairs in older-style homes.",
+            "Marble: lounges, drawing rooms and entrances where the natural stone is meant to be the feature. See [types of marble in Pakistan](/blog/types-of-marble-in-pakistan).",
+            "Outdoors and on porches: a polished surface of either kind is slippery when wet, so ask for a honed or textured finish. Our [porch, terrace and roof tiles guide](/blog/porch-terrace-roof-tiles) covers outdoor options.",
+            "On a roof, the chips layer is a wearing surface; it is not a replacement for proper waterproofing underneath.",
+          ],
+        },
+        { h2: "Cost: what to compare" },
+        { p: "Prices change with the stone chips or marble chosen, the area, the design and the number of grinding and polishing passes. When you compare quotes for chips and marble, ask for each one per square foot and check that both include the base preparation, the material, the laying, the grinding and the final polish. Our [marble flooring cost guide](/blog/marble-flooring-cost-karachi) explains the cost items for marble." },
+        { h2: "Old chips floor: restore or replace?" },
+        { p: "A dull or stained chips floor can often be brought back by grinding and re-polishing, the same way as marble. Wide cracks, hollow areas or a floor that has sunk point to a problem in the base, which polishing will not fix. Some owners lay marble or tiles over an old floor; that is only possible if the old floor is sound and the extra height works with doors and steps." },
+        { h2: "Talk to us" },
+        { p: "Nadeem Marbles lays [marble flooring](/services/marble-flooring) and offers [marble polishing and restoration](/services/marble-polishing-and-restoration) in Karachi. If you are weighing chips against marble for your floor, [send us the area and photos](/contact) and we will tell you honestly what we can take on." },
+      ],
+      ur: [
+        { p: "چپس فلورنگ، جسے دنیا میں ٹیرازو کہتے ہیں، دہائیوں سے پاکستانی گھروں، برآمدوں اور عوامی عمارتوں میں استعمال ہو رہی ہے۔ یہ ماربل یا دوسرے پتھر کی چھوٹی چپس کو سیمنٹ (یا ریزن) میں ملا کر موقع پر بچھائی جاتی ہے، پھر اس کی گھسائی اور پالش ہوتی ہے۔ ماربل فلورنگ اس کے برعکس قدرتی پتھر کے کٹے ہوئے سلیب یا ٹائلوں سے بنتی ہے۔ یہ گائیڈ دونوں کا موازنہ کرتی ہے تاکہ آپ طے کر سکیں کہ آپ کے فرش کے لیے کیا بہتر ہے۔" },
+        { image: "illoChipsFlooring", caption: "1 نیچے کنکریٹ۔ 2 بیڈ کی تہہ۔ 3 چپس کی اوپری تہہ، گھسائی اور پالش کے بعد۔ 4 ڈیوائیڈر پٹی۔ 5 اوپر سے تیار فرش، جس میں پٹیاں خانے بناتی ہیں۔ یہ خاکہ ہے، موٹائی پیمانے پر نہیں۔" },
+        { h2: "چپس فلورنگ کیسے بنتی ہے" },
+        {
+          ul: [
+            "بنیاد تیار کی جاتی ہے اور ڈیوائیڈر پٹیاں (پیتل، ایلومینیم، شیشہ یا پلاسٹک) خانوں کی صورت میں لگائی جاتی ہیں۔ یہ پٹیاں دراڑوں کو قابو میں رکھتی ہیں اور ڈیزائن بھی بنا سکتی ہیں۔",
+            "پتھر کی چپس اور سیمنٹ کا مسالہ، اکثر رنگ ملا کر، خانوں میں بھرا اور برابر کیا جاتا ہے۔",
+            "سوکھنے کے بعد مشینوں سے پانی کے ساتھ گھسائی کر کے چپس نمایاں کی جاتی ہیں، خالی جگہیں اور باریک سوراخ سیمنٹ کی سلری سے بھرے جاتے ہیں، پھر باریک پتھروں سے دوبارہ گھسائی اور پالش ہوتی ہے۔",
+          ],
+        },
+        { p: "یہ موقع پر بنتی ہے اس لیے رنگ اور چپس کا امتزاج اپنی مرضی کا ہو سکتا ہے، مگر کام گیلا اور گندا ہوتا ہے اور گھسائی سے پہلے فرش کو سوکھنے کا وقت چاہیے۔" },
+        { h2: "چپس اور ماربل کا فوری موازنہ" },
+        {
+          table: {
+            head: ["پہلو", "چپس (ٹیرازو)", "ماربل"],
+            rows: [
+              ["شکل", "دانے دار، یکساں پیٹرن؛ چپس اور سیمنٹ کا رنگ چنا جا سکتا ہے", "قدرتی دھاریاں جو ہر سلیب میں الگ ہوتی ہیں"],
+              ["جوڑ", "کم، صرف ڈیوائیڈر پٹیوں پر", "ہر سلیب یا ٹائل کے درمیان جوڑ"],
+              ["بچھائی", "موقع پر بنتی ہے؛ گیلی گھسائی اور سوکھنے میں وقت لگتا ہے", "سلیب یا ٹائل لگتی ہیں، پھر اکثر گھسائی اور پالش"],
+              ["دراڑیں", "بنیاد ہلے تو دراڑ آ سکتی ہے؛ پٹیاں اسے قابو میں رکھتی ہیں", "نیچے کا مسالہ کمزور ہو تو کوئی ٹکڑا ٹوٹ سکتا ہے یا کھوکھلا بول سکتا ہے"],
+              ["دیکھ بھال", "دوبارہ گھسائی اور پالش سے چمک واپس آتی ہے؛ سیمنٹ والے فرش کو سیلنگ سے فائدہ ہوتا ہے", "یہاں بھی گھسائی اور پالش؛ تیزاب پالش شدہ ماربل کو مدھم کر دیتا ہے"],
+              ["مرمت", "پیوند کا رنگ ہوبہو ملانا مشکل ہے", "ٹوٹا ٹکڑا بدلا جا سکتا ہے، مگر دھاریاں ملانا مشکل ہے"],
+            ],
+          },
+        },
+        { h2: "کہاں کیا بہتر ہے" },
+        {
+          ul: [
+            "چپس: بڑی اور مصروف جگہیں جہاں کم جوڑ اور یکساں شکل اہم ہو، جیسے پرانے طرز کے گھروں کی راہداریاں، برآمدے اور سیڑھیاں۔",
+            "ماربل: ڈرائنگ روم، لاؤنج اور داخلہ جہاں قدرتی پتھر خود خوبصورتی کا مرکز ہو۔ [پاکستان میں ماربل کی اقسام](/blog/types-of-marble-in-pakistan) دیکھیں۔",
+            "باہر اور پورچ میں: دونوں میں سے کسی کی بھی پالش شدہ سطح گیلی ہونے پر پھسلتی ہے، اس لیے ہونڈ یا کھردرا فنش مانگیں۔ باہر کے انتخاب کے لیے ہماری [پورچ، ٹیرس اور چھت کی ٹائلوں کی گائیڈ](/blog/porch-terrace-roof-tiles) دیکھیں۔",
+            "چھت پر چپس کی تہہ صرف اوپری سطح ہے؛ یہ نیچے مناسب واٹر پروفنگ کا متبادل نہیں۔",
+          ],
+        },
+        { h2: "لاگت: کس چیز کا موازنہ کریں" },
+        { p: "قیمت چنی گئی چپس یا ماربل، رقبے، ڈیزائن اور گھسائی اور پالش کے مراحل کی تعداد سے بدلتی ہے۔ چپس اور ماربل کی کوٹیشن کا موازنہ کرتے وقت دونوں فی مربع فٹ مانگیں اور دیکھیں کہ دونوں میں بنیاد کی تیاری، مٹیریل، بچھائی، گھسائی اور آخری پالش شامل ہو۔ ماربل کی لاگت کے اجزا ہماری [ماربل فلورنگ لاگت گائیڈ](/blog/marble-flooring-cost-karachi) میں ہیں۔" },
+        { h2: "پرانا چپس فرش: بحال کریں یا بدلیں؟" },
+        { p: "مدھم یا داغدار چپس فرش اکثر ماربل کی طرح گھسائی اور دوبارہ پالش سے واپس چمک جاتا ہے۔ چوڑی دراڑیں، کھوکھلے حصے یا بیٹھا ہوا فرش بنیاد میں مسئلے کی علامت ہیں، جو پالش سے ٹھیک نہیں ہوتا۔ کچھ لوگ پرانے فرش پر ماربل یا ٹائل لگواتے ہیں؛ یہ صرف تب ممکن ہے جب پرانا فرش مضبوط ہو اور بڑھی ہوئی اونچائی دروازوں اور سیڑھیوں کے ساتھ ٹھیک رہے۔" },
+        { h2: "ہم سے بات کریں" },
+        { p: "ندیم ماربلز کراچی میں [ماربل فلورنگ](/services/marble-flooring) بچھاتا ہے اور [ماربل پالش اور بحالی](/services/marble-polishing-and-restoration) کرتا ہے۔ اگر آپ اپنے فرش کے لیے چپس اور ماربل میں سوچ رہے ہیں تو [رقبہ اور تصویریں بھیجیں](/contact)، ہم دیانتداری سے بتائیں گے کہ ہم کیا کام لے سکتے ہیں۔" },
+      ],
+    },
+    faqs: [
+      {
+        q: { en: "Is chips flooring the same as terrazzo?", ur: "کیا چپس فلورنگ اور ٹیرازو ایک ہی چیز ہیں؟" },
+        a: {
+          en: "Yes. Chips flooring is the common name in Pakistan for terrazzo: stone chips set in cement or resin, laid on site, then ground and polished.",
+          ur: "جی ہاں۔ پاکستان میں ٹیرازو کو عام طور پر چپس فلورنگ کہتے ہیں: سیمنٹ یا ریزن میں پتھر کی چپس، جو موقع پر بچھائی جاتی ہیں اور پھر ان کی گھسائی اور پالش ہوتی ہے۔",
+        },
+      },
+      {
+        q: { en: "Which lasts longer, chips or marble?", ur: "چپس زیادہ چلتی ہے یا ماربل؟" },
+        a: {
+          en: "Both can last for decades when the base is sound, and both can be re-ground and re-polished. How long a floor lasts depends more on the base, the workmanship and the care than on the material alone.",
+          ur: "بنیاد مضبوط ہو تو دونوں دہائیوں تک چل سکتے ہیں، اور دونوں کی دوبارہ گھسائی اور پالش ہو سکتی ہے۔ فرش کی عمر صرف مٹیریل سے زیادہ بنیاد، کاریگری اور دیکھ بھال پر منحصر ہے۔",
+        },
+      },
+      {
+        q: { en: "Why does chips flooring crack?", ur: "چپس فلورنگ میں دراڑیں کیوں آتی ہیں؟" },
+        a: {
+          en: "Usually because the base moved or shrank, or the panels between divider strips were too large. Fine surface cracks can often be filled and polished; wide or growing cracks need the base checked first.",
+          ur: "عموماً اس لیے کہ بنیاد ہلی یا سکڑی، یا ڈیوائیڈر پٹیوں کے درمیان خانے بہت بڑے تھے۔ باریک سطحی دراڑیں اکثر بھر کر پالش ہو جاتی ہیں؛ چوڑی یا بڑھتی دراڑوں میں پہلے بنیاد چیک کرنی چاہیے۔",
         },
       },
     ],

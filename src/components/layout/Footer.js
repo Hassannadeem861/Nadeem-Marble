@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone, Star } from "lucide-react";
 import { Logo } from "@/components/shared/Logo";
 import { mainNavigation } from "@/data/navigation";
 import { verifiedServices } from "@/data/services";
@@ -35,6 +35,18 @@ export function Footer({ locale, dict }) {
           >
             {pick(site.tagline, "en")}
           </p>
+          <p className="mt-8 max-w-xs text-sm leading-relaxed text-mist">
+            {dict.footer.reviewPrompt}
+          </p>
+          <a
+            href={mapsHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-flex items-center gap-2 rounded-full border border-gold/60 px-5 py-2.5 text-sm font-semibold text-gold transition-colors hover:bg-gold hover:text-charcoal"
+          >
+            <Star aria-hidden="true" className="size-4" />
+            {dict.footer.reviewCta}
+          </a>
         </div>
 
         <div className="lg:col-span-2">

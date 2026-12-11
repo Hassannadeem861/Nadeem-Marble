@@ -24,7 +24,7 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`, 
 | Business facts (name, phone, WhatsApp, email, address, hours, GBP, social) | `src/data/site.js` |
 | UI text | `src/dictionaries/en.js`, `ur.js` (same key shape) |
 | Services (15, all `verified`) / service page bodies | `src/data/services.js`, `src/data/serviceLandings.js` |
-| Blog: 4 starter posts + categories / 26 guides | `src/data/blogPosts.js`, `src/data/blogGuides.js` |
+| Blog: 4 starter posts + categories / 29 guides | `src/data/blogPosts.js`, `src/data/blogGuides.js` |
 | Area pages (14) / area directory (124 names, owner-supplied) | `src/data/areaPages.js`, `src/data/serviceAreas.js` |
 | Design Ideas (6 stock-photo projects) | `src/data/projects.js` |
 | Process, pillars, reasons / FAQs / stats (testimonials, events empty) | `company.js`, `processShowcase.js` / `faqs.js` / `socialProof.js` |
@@ -65,7 +65,7 @@ npm run images:audit | images:preview | images:optimize | images:verify   # shar
 ```
 
 ## Do not break
-Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with no language cookie (crawlers), 307 when a cookie is set. Also hreflang/canonical, sitemap (152 URLs on 2026-12-09), contact form fallback (works without EmailJS env vars via WhatsApp/email), RTL layout, image credits page, `verified` gating of services.
+Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with no language cookie (crawlers), 307 when a cookie is set. Also hreflang/canonical, sitemap (158 URLs on 2026-12-11), contact form fallback (works without EmailJS env vars via WhatsApp/email), RTL layout, image credits page, `verified` gating of services.
 
 ## Security: malware on GitHub (happened 5 times)
 - Attacker pushes with a stolen token of account `Hassannadeem861` (not from this PC). Each time: the owner's real commit + an `init` file with hidden obfuscated JS, `"build": "node init && next build"` (also dev/start) in `package.json`, hidden code after spaces at the end of `eslint.config.mjs`, and `.gitignore` drops `.env*`. Earlier attacks also used `.vscode/tasks.json` and `*.orc` "font" files under `src/app/.../public/fonts`. Bad commits: 2399216, 7ebf010, 3d7dee5, 5d813ad, e75faac, 662f8cb, b602439, 4a39a77. Vercel built and deployed several of them.
@@ -84,7 +84,7 @@ Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with n
 - Contact: `site.js` is the source (phone, WhatsApp, email, GBP, Facebook, Instagram `https://www.instagram.com/nadeemmarbles`).
 
 ## Content and SEO rules
-- Never invent prices, rates, reviews, ratings, testimonials, projects, project counts, guarantees, experience, coverage, response times or "best in Karachi". `testimonials`/`events` stay empty. Cost pages explain cost factors and quantities only, unless the owner supplies real rates.
+- Never invent prices, rates, reviews, ratings, testimonials, projects, project counts, guarantees, experience, coverage, response times or "best in Karachi". `testimonials`/`events` stay empty. Cost pages explain cost factors and quantities only, unless the owner supplies real rates. Exception (owner-approved 2026-12-11): `marble-flooring-cost-karachi` shows market rates published by other sites, copied exactly with source, city basis and date, marked "not Nadeem Marbles' rates"; refresh or remove when stale. Sample/placeholder reviews were refused: only real reviews with the customer's permission. Footer has a "Review us on Google" button (`mapsHref`).
 - Services with `verified: false` render noindex and stay out of the sitemap.
 - Verify technical claims with sources before writing (and say what was not verifiable). Helpful-first writing.
 - No doorway pages: no new area/location pages, no one-page-per-keyword. Improve existing pages first.

@@ -641,6 +641,8 @@ const en = {
   },
   footer: {
     blurb: "Tile and marble design, 2D/3D modelling, pattern planning and proper fixing across Karachi and other cities in Pakistan.",
+    reviewPrompt: "Had work done by us? Your honest review on Google helps other families in Karachi choose.",
+    reviewCta: "Review us on Google",
     company: "Company",
     servicesTitle: "Services",
     contactTitle: "Contact",

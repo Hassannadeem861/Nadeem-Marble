@@ -39,7 +39,7 @@ Detailed docs: [docs/AI_CONTEXT/README.md](docs/AI_CONTEXT/README.md).
 
 ## Content rules (owner's standing rules)
 
-- Never invent facts: no prices, ratings, reviews, testimonials, project counts, guarantees, "best in Karachi", response times. `testimonials`/`events` are intentionally empty.
+- Never invent facts: no prices, ratings, reviews, testimonials, project counts, guarantees, "best in Karachi", response times. `testimonials`/`events` are intentionally empty. Only exception: the marble cost guide quotes other sites' published market rates, with source and date, marked as not our rates. Never add sample or placeholder reviews.
 - Services with `verified: false` render as noindex and stay out of the sitemap.
 - Karachi first; natural Urdu; helpful-first writing. Meta description <= 160 chars.
 - Blog inline links: `[text](/path)` inside `p` and `ul` items (not table cells or FAQs).
