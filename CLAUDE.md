@@ -67,9 +67,9 @@ npm run images:audit | images:preview | images:optimize | images:verify   # shar
 ## Do not break
 Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with no language cookie (crawlers), 307 when a cookie is set. Also hreflang/canonical, sitemap (158 URLs on 2026-12-11), contact form fallback (works without EmailJS env vars via WhatsApp/email), RTL layout, image credits page, `verified` gating of services.
 
-## Security: malware on GitHub (happened 5 times)
-- Attacker pushes with a stolen token of account `Hassannadeem861` (not from this PC). Each time: the owner's real commit + an `init` file with hidden obfuscated JS, `"build": "node init && next build"` (also dev/start) in `package.json`, hidden code after spaces at the end of `eslint.config.mjs`, and `.gitignore` drops `.env*`. Earlier attacks also used `.vscode/tasks.json` and `*.orc` "font" files under `src/app/.../public/fonts`. Bad commits: 2399216, 7ebf010, 3d7dee5, 5d813ad, e75faac, 662f8cb, b602439, 4a39a77. Vercel built and deployed several of them.
-- 2026-12-09: `origin/main` = bad `4a39a77` (force-pushed over clean `9b3f3b4`). Owner chose not to restore yet: still open.
+## Security: malware on GitHub (happened 6 times)
+- Attacker pushes with a stolen token of account `Hassannadeem861` (not from this PC). Each time: the owner's real commit + an `init` file with hidden obfuscated JS, `"build": "node init && next build"` (also dev/start) in `package.json`, hidden code after spaces at the end of `eslint.config.mjs`, and `.gitignore` drops `.env*`. Earlier attacks also used `.vscode/tasks.json` and `*.orc` "font" files under `src/app/.../public/fonts`. Bad commits: 2399216, 7ebf010, 3d7dee5, 5d813ad, e75faac, 662f8cb, b602439, 4a39a77, 1841c2e. Vercel built and deployed several of them.
+- 2026-12-09: bad `4a39a77` force-pushed over `9b3f3b4` (later replaced). 2026-12-11: bad `1841c2e` (copied the message of real commit `371c98a`) force-pushed; restored the same day with `--force-with-lease` to clean `cc6fc6b`, live site verified. The token is still not revoked, so expect more attacks.
 - **Before every push:** `git fetch origin` and compare `origin/main` with local. If remote has commits you didn't make, inspect read-only (`git diff`, `git show origin/main:init`); never pull, merge or run them.
 - Restore only with the owner's approval: `git push --force-with-lease=main:<exact bad sha> origin <clean sha>:main`, then confirm `init` is absent and `package.json` build is `next build`.
 - After push: wait for Vercel via `https://api.github.com/repos/Hassannadeem861/Nadeem-Marble/commits/<sha>/status` (returned 404 anonymously on 2026-12-09), then verify the live site.
@@ -101,8 +101,8 @@ Locale redirect + old-host 308 (`src/proxy.js`): `/` returns 308 to `/en` with n
 - Audit reports live in `SEO_AUDIT/`.
 
 ## Open items (as of 2026-12-09)
-- Malware commit `4a39a77` on `origin/main` (see Security).
+- Token still stolen: attacker force-pushed again on 2026-12-11 (`1841c2e`), restored to `cc6fc6b`. Owner must revoke tokens and protect `main`.
 - Owner actions: GBP website link to `/en`, GBP services/categories (Masonry contractor, Plasterer), real work photos; GSC Request indexing for `/en|ur/services/brick-masonry`, new guides and unknown Urdu pages.
 - Code nits found in audit (not changed): `package.json` name is still `haroon-marble`; home stat label "Tile and marble services" counts all 15 services incl. construction.
 - `next` upgraded 16.4.3 -> 16.4.6 on 2026-12-09 (owner-approved; 7 moderate advisories incl. Cache Components, `npm audit --omit=dev` now 0). 16.5.x exists: upgrade only if the owner asks. The in-terminal "Upgrade now" prompt is never used; upgrades go through `npm install next@x eslint-config-next@x --save-exact` + full checks.
-- `b73ec58` (and docs commit `69893f6`) were pushed but not live after 8 min (live sitemap 144, old cache): owner to check Vercel deployments / Git connection.
+- Live site verified on 2026-12-11 after the `cc6fc6b` push (sitemap 158, deploy took about 2 minutes).

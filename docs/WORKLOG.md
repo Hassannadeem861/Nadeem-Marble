@@ -2,6 +2,20 @@
 
 One entry per task, newest first. Format: date (YYYY-MM-DD), task, files changed, changes, verification. Add an entry after every task.
 
+## 2026-12-11: Commit, 6th malware attack found, force-push restore
+
+**Task:** Owner asked to commit and push. Committed `cc6fc6b` (all work of 2026-12-11; `seo-tools/gsc_full_report.md` left out, owner file). `git fetch` showed `origin/main` force-pushed from `371c98a` to bad `1841c2e`.
+
+**Bad commit `1841c2e` (read-only inspection):** same message as the real `371c98a` ("Upgrade Next.js 16.4.3 -> 16.4.6"), author `Hassannadeem861`; adds `init`, `package.json` dev/build/start = `node init && next ...`, a 31,573-char line in `eslint.config.mjs`, rewritten `.gitignore`. Nothing from it was pulled, merged or run.
+
+**Restore (owner approved "force push karo"):** `git push --force-with-lease=main:1841c2e origin cc6fc6b:main`. After: `origin/main` = `cc6fc6b`, no `init`, build = `next build`.
+
+**Live check (about 2 min after push):** sitemap 158; `/en`, `/ur`, new guides, cost guide (new title), tile sizes guide, new illustration, robots 200; review button present; `/` 308 -> `/en`; old host 308.
+
+**Docs:** `CLAUDE.md` (6 attacks, `1841c2e`, open items), `AI_INSTRUCTIONS.md`, this log. Not committed.
+
+**Owner must still:** revoke GitHub tokens / SSH keys / OAuth apps, check the Security log, protect `main` against force pushes, remove bad Vercel deployments, rotate EmailJS keys.
+
 ## 2026-12-11: Market rates, Google review button, GSC script fix
 
 **Task:** Owner approved: (B) add other sites' published rates with source and date; a "Review us on Google" button on every page; fix `seo-tools/gsc_full.mjs`. Owner's 20 "Sample Customer" reviews were refused (fabricated testimonials). Not committed.

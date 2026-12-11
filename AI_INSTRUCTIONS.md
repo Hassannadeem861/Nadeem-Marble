@@ -62,7 +62,7 @@ Locale redirect + old-host 308 (`src/proxy.js`); hreflang/canonical; sitemap; co
 
 ## Security
 
-- The repo was hit five times by unauthorized pushes (stolen token) that injected obfuscated malware: an `init` file, `package.json` scripts changed to `node init && next ...`, hidden code at the end of `eslint.config.mjs`, `.gitignore` dropping `.env*`; earlier also `.vscode/tasks.json` and `*.orc` "font" files under `src/app/.../public/fonts`. Latest bad commit: `4a39a77` (2026-12-09, full list in `CLAUDE.md`). Before any push or pull, `git fetch` and compare `origin/main` with local; inspect unknown commits read-only and never pull, merge or run them.
+- The repo was hit six times by unauthorized pushes (stolen token) that injected obfuscated malware: an `init` file, `package.json` scripts changed to `node init && next ...`, hidden code at the end of `eslint.config.mjs`, `.gitignore` dropping `.env*`; earlier also `.vscode/tasks.json` and `*.orc` "font" files under `src/app/.../public/fonts`. Latest bad commit: `1841c2e` (2026-12-11, restored to `cc6fc6b`, full list in `CLAUDE.md`). Before any push or pull, `git fetch` and compare `origin/main` with local; inspect unknown commits read-only and never pull, merge or run them.
 - Never commit `.env*` values or `seo-tools` credentials. EmailJS keys are server-only (no `NEXT_PUBLIC_`).
 
 ## Mandatory rules for AI assistants
